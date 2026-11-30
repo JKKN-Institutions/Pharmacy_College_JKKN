@@ -136,7 +136,7 @@ const faqSchema = {
 
 export const metadata: Metadata = {
   title: 'M.Pharm Colleges in Tamilnadu 2026: Fees, Seats, Entrance | JKKN',
-  description: 'M.Pharm in Tamil Nadu: 64 colleges on the TNMGRMU 2025-26 list, government-quota fees and entrance exam, and JKKN College of Pharmacy - six specialisations, 90 seats, Komarapalayam. Admissions 2026-27.',
+  description: 'M.Pharm colleges in Tamil Nadu: 64 on the TNMGRMU 2025-26 list, the entrance exam and fees. JKKN: six specialisations, 90 seats, Komarapalayam.',
   keywords: [
     'top m pharm colleges in tamilnadu',
     'm pharm colleges in tamilnadu',
@@ -147,7 +147,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'M.Pharm Colleges in Tamilnadu 2026: Fees, Seats, Entrance | JKKN',
-    description: 'M.Pharm in Tamil Nadu: 64 colleges on the TNMGRMU 2025-26 list, government-quota fees and entrance exam, and JKKN College of Pharmacy - six specialisations, 90 seats, Komarapalayam. Admissions 2026-27.',
+    description: 'M.Pharm colleges in Tamil Nadu: 64 on the TNMGRMU 2025-26 list, the entrance exam and fees. JKKN: six specialisations, 90 seats, Komarapalayam.',
     url: 'https://pharmacy.jkkn.ac.in/m-pharmacy/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -164,7 +164,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'M.Pharm Colleges in Tamilnadu 2026: Fees, Seats, Entrance | JKKN',
-    description: 'M.Pharm in Tamil Nadu: 64 colleges on the TNMGRMU 2025-26 list, government-quota fees and entrance exam, and JKKN College of Pharmacy - six specialisations, 90 seats, Komarapalayam. Admissions 2026-27.',
+    description: 'M.Pharm colleges in Tamil Nadu: 64 on the TNMGRMU 2025-26 list, the entrance exam and fees. JKKN: six specialisations, 90 seats, Komarapalayam.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

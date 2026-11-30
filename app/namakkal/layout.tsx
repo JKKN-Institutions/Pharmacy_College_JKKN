@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy Colleges in Namakkal District | JKKN College of Pharmacy, Komarapalayam',
+  title: 'Pharmacy Colleges in Namakkal District | JKKN, Komarapalayam',
   description: "JKKN College of Pharmacy, Komarapalayam: PCI-approved, NAAC 'A' college in Namakkal district. B.Pharm 100, M.Pharm 90, Pharm.D 30 seats; 97 of 124 placed.",
   keywords: [
     'pharmacy college in namakkal',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: 'https://pharmacy.jkkn.ac.in/namakkal/',
   },
   openGraph: {
-    title: 'Pharmacy Colleges in Namakkal District | JKKN College of Pharmacy, Komarapalayam',
+    title: 'Pharmacy Colleges in Namakkal District | JKKN, Komarapalayam',
     description: 'PCI-approved, NAAC-accredited (A) pharmacy college in Namakkal district (Komarapalayam). B.Pharm, M.Pharm & Pharm.D with 78% placements (2024-25). Admissions open 2026-27.',
     url: 'https://pharmacy.jkkn.ac.in/namakkal/',
     siteName: 'JKKN College of Pharmacy',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy Colleges in Namakkal District | JKKN College of Pharmacy, Komarapalayam',
+    title: 'Pharmacy Colleges in Namakkal District | JKKN, Komarapalayam',
     description: 'PCI-approved, NAAC-accredited (A) pharmacy college in Namakkal district (Komarapalayam). B.Pharm, M.Pharm & Pharm.D with 78% placements (2024-25).',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Salem (57 km) | JKKN College of Pharmacy, Komarapalayam',
+  title: 'Pharmacy College near Salem (57 km) | JKKN, Komarapalayam',
   description: 'Pharmacy college near Salem: JKKN College of Pharmacy, 57 km from Salem bus stand. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy colleges in salem',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: 'https://pharmacy.jkkn.ac.in/salem/',
   },
   openGraph: {
-    title: 'Pharmacy College near Salem (57 km) | JKKN College of Pharmacy, Komarapalayam',
+    title: 'Pharmacy College near Salem (57 km) | JKKN, Komarapalayam',
     description: 'Pharmacy college near Salem: JKKN College of Pharmacy, 57 km from Salem bus stand. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/salem/',
     siteName: 'JKKN College of Pharmacy',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Salem (57 km) | JKKN College of Pharmacy, Komarapalayam',
+    title: 'Pharmacy College near Salem (57 km) | JKKN, Komarapalayam',
     description: 'Pharmacy college near Salem: JKKN College of Pharmacy, 57 km from Salem bus stand. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
