@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title: 'B.Pharm Admission 2026-27 - Fees, Eligibility, Seats',
   description: 'Apply for B.Pharm 2026-27 at JKKN: 4-year PCI-approved degree, NAAC A. Eligibility: pass in 10+2 PCM/B. MQ fee ₹1,40,000; GQ via TN Selection Committee.',
   alternates: {
-    canonical: 'https://pharmacy.jkkn.ac.in/admissions/b.pharm/',
+    canonical: 'https://pharmacy.jkkn.ac.in/admissions/b.pharm',
   },
   openGraph: {
     type: 'website',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
-    url: 'https://pharmacy.jkkn.ac.in/admissions/b.pharm/',
+    url: 'https://pharmacy.jkkn.ac.in/admissions/b.pharm',
     title: 'B.Pharm Admission 2026-27 - Fees, Eligibility, Seats',
     description: 'Apply for B.Pharm admission at JKKN 2026. 4-year degree, PCI approved, NAAC A grade. Eligibility: pass in 10+2 PCM/B, fee ₹1,40,000 MQ.',
     images: [
@@ -39,7 +39,7 @@ export default function BPharmAdmissionLayout({ children }: { children: React.Re
         description="4-year undergraduate degree in Pharmacy at JKKN College of Pharmacy, PCI approved and NAAC A Grade institution. Admission for 2026-27."
         duration="P4Y"
         provider="JKKN College of Pharmacy"
-        url="https://pharmacy.jkkn.ac.in/admissions/b.pharm/"
+        url="https://pharmacy.jkkn.ac.in/admissions/b.pharm"
         educationalLevel="Undergraduate"
         courseMode="onsite"
         teaches={['Pharmaceutical Sciences', 'Pharmacology', 'Pharmaceutical Chemistry', 'Pharmaceutics', 'Pharmacognosy']}
@@ -59,7 +59,7 @@ export default function BPharmAdmissionLayout({ children }: { children: React.Re
       <SpeakableWebPageSchema
         name="B.Pharm Admission 2026 — JKKN College of Pharmacy"
         description="B.Pharm 4-year admission process at JKKN College of Pharmacy. Eligibility, fees, important dates, documents, and FAQs."
-        url="https://pharmacy.jkkn.ac.in/admissions/b.pharm/"
+        url="https://pharmacy.jkkn.ac.in/admissions/b.pharm"
         dateModified="2026-05-16"
       />
       {children}

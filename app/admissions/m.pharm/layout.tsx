@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title: 'M.Pharm Admission 2026 | All Specializations | JKKN',
   description: 'M.Pharm admission 2026 at JKKN: six specialisations incl. Regulatory Affairs, 15 seats each. TN government quota via the Selection Committee entrance exam.',
   alternates: {
-    canonical: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm/',
+    canonical: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm',
   },
   openGraph: {
     type: 'website',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
-    url: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm/',
+    url: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm',
     title: 'M.Pharm Admission 2026 | All Specializations | JKKN',
     description: 'Apply for M.Pharm 2026 at JKKN — six PCI-approved specialisations across 2 years.',
     images: [
@@ -39,7 +39,7 @@ export default function MPharmAdmissionLayout({ children }: { children: React.Re
         description="2-year postgraduate degree at JKKN College of Pharmacy across 6 specialisations — Pharmaceutics, Pharmacology, Pharmaceutical Chemistry, Pharmaceutical Analysis, Pharmacy Practice and Pharmaceutical Regulatory Affairs."
         duration="P2Y"
         provider="JKKN College of Pharmacy"
-        url="https://pharmacy.jkkn.ac.in/admissions/m.pharm/"
+        url="https://pharmacy.jkkn.ac.in/admissions/m.pharm"
         educationalLevel="Postgraduate"
         courseMode="onsite"
         teaches={['Advanced Pharmaceutics', 'Advanced Pharmacology', 'Medicinal Chemistry', 'Modern Pharmaceutical Analysis', 'Clinical Pharmacy']}
@@ -59,7 +59,7 @@ export default function MPharmAdmissionLayout({ children }: { children: React.Re
       <SpeakableWebPageSchema
         name="M.Pharm Admission 2026 — JKKN College of Pharmacy"
         description="M.Pharm admission process at JKKN for all six specialisations. Eligibility, fees, important dates, documents, and FAQs."
-        url="https://pharmacy.jkkn.ac.in/admissions/m.pharm/"
+        url="https://pharmacy.jkkn.ac.in/admissions/m.pharm"
         dateModified="2026-05-16"
       />
       {children}

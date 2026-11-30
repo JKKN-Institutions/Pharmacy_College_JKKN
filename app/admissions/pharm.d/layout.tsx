@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title: 'Pharm.D Admission 2027-28: Eligibility, Fees, Dates | JKKN',
   description: 'Pharm.D (6 years) and Pharm.D Post Baccalaureate (3 years) admission 2027-28 at JKKN: TN eligibility, fees, documents and official 2026-27 counselling dates.',
   alternates: {
-    canonical: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d/',
+    canonical: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d',
   },
   openGraph: {
     type: 'website',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
-    url: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d/',
+    url: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d',
     title: 'Pharm.D Admission 2027-28: Eligibility, Fees, Dates | JKKN',
     description: 'Pharm.D (6 years) and Pharm.D Post Baccalaureate (3 years) admission 2027-28 at JKKN: TN eligibility, fees, documents and official 2026-27 counselling dates.',
     images: [
@@ -39,7 +39,7 @@ export default function PharmDAdmissionLayout({ children }: { children: React.Re
         description="6-year Doctor of Pharmacy programme at JKKN College of Pharmacy, including 5 years of academics + 1 year internship. PCI approved, focuses on clinical pharmacy and pharmaceutical care."
         duration="P6Y"
         provider="JKKN College of Pharmacy"
-        url="https://pharmacy.jkkn.ac.in/admissions/pharm.d/"
+        url="https://pharmacy.jkkn.ac.in/admissions/pharm.d"
         educationalLevel="Doctoral"
         courseMode="onsite"
         teaches={['Clinical Pharmacy', 'Pharmacotherapeutics', 'Pharmacokinetics', 'Hospital Pharmacy', 'Patient Counselling', 'Clinical Research']}
@@ -59,7 +59,7 @@ export default function PharmDAdmissionLayout({ children }: { children: React.Re
       <SpeakableWebPageSchema
         name="Pharm.D Admission 2027-28 — JKKN College of Pharmacy"
         description="Pharm.D and Pharm.D Post Baccalaureate admission process at JKKN. Eligibility, fees, dates, documents, and FAQs."
-        url="https://pharmacy.jkkn.ac.in/admissions/pharm.d/"
+        url="https://pharmacy.jkkn.ac.in/admissions/pharm.d"
         dateModified="2026-11-02"
       />
       {children}
