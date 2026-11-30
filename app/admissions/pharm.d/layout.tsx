@@ -50,7 +50,7 @@ export default function PharmDAdmissionLayout({ children }: { children: React.Re
         description="Government-quota admission to Pharm.D and Pharm.D Post Baccalaureate through the Tamil Nadu Selection Committee, per the 2026-27 prospectus."
         steps={[
           { name: 'Check Eligibility', text: 'Native of Tamil Nadu; a pass in +2 with Physics and Chemistry plus Biology or Mathematics; 17 years by 31 December. Pharm.D PB: a pass in B.Pharm from a PCI-approved institution.' },
-          { name: 'Apply Online', text: 'Apply at tnmedicalselection.org in the notified window (2026-27: 21.06.2026 to 03.07.2026). Application fee ₹1,000. Upload the certificates with the form.' },
+          { name: 'Apply Online', text: 'Apply at tnmedicalselection.net in the notified window (2026-27: 21.06.2026 to 03.07.2026, extended to 12.07.2026). Application fee ₹1,000. Upload the certificates with the form.' },
           { name: 'Merit List', text: 'Rank on +2 science marks scaled to 200 for Pharm.D, and on B.Pharm marks scaled to 100 for Pharm.D PB.' },
           { name: 'Online Counselling', text: 'Pay the ₹500 processing fee, then fill and lock college choices in the scheduled window.' },
           { name: 'Report to College', text: 'Download the provisional allotment order and join the college with original certificates before the date and time printed on it.' },

@@ -38,7 +38,7 @@ export default function PharmDAdmissionPage() {
     },
     {
       name: 'Apply Online to the Selection Committee',
-      text: 'Apply at tnmedicalselection.org when the notification is out (2026-27: 21.06.2026 to 03.07.2026, 5 PM). The application fee is ₹1,000. Upload the certificates listed below with the form.',
+      text: 'Apply at tnmedicalselection.net when the notification is out (2026-27: 21.06.2026 to 03.07.2026, extended to 12.07.2026, 5 PM). The application fee is ₹1,000. Upload the certificates listed below with the form.',
     },
     {
       name: 'Merit List',
@@ -368,8 +368,8 @@ export default function PharmDAdmissionPage() {
             <div className="bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200">
               <div className="divide-y divide-gray-200">
                 {[
-                  { title: '2027-28 session', date: 'Not announced yet. The Selection Committee posts it on tnmedicalselection.org (the 2026-27 notification came on 21.06.2026).' },
-                  { title: '2026-27: Notification and online application', date: '21.06.2026 (12.01 PM) to 03.07.2026 (5.00 PM)' },
+                  { title: '2027-28 session', date: 'Not announced yet. The Selection Committee posts it on tnmedicalselection.net (the 2026-27 notification came on 21.06.2026).' },
+                  { title: '2026-27: Notification and online application (when pharmacy admission opened)', date: '21.06.2026 (12.01 PM) to 03.07.2026 (5.00 PM), extended to 12.07.2026 (5.00 PM)' },
                   { title: '2026-27: Provisional rank list', date: 'Notice posted 12.08.2026' },
                   { title: '2026-27 Round 1: Registration, payment, choice filling', date: '07.09.2026 (10 AM) to 09.09.2026 (5 PM)' },
                   { title: '2026-27 Round 1: Result and allotment order', date: 'Result 11.09.2026, allotment order 12.09.2026, report to college by 15.09.2026 (5 PM)' },
