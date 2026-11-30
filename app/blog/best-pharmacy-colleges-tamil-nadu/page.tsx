@@ -23,12 +23,13 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
+import { TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
 
 const faqs = [
   {
     question: 'What are the top pharmacy colleges in Tamil Nadu (tamilnadu)?',
     answer:
-      'NIRF 2025 ranks eleven Tamil Nadu institutions in its Pharmacy list: JSS College of Pharmacy, Ooty (#4 nationally), SRM Institute of Science and Technology, Chennai (#10), Amrita Vishwa Vidyapeetham, Coimbatore (#14), Sri Ramachandra Institute, Chennai (#36), Annamalai University (#42), Vels Institute, Chennai (#61), PSG College of Pharmacy, Coimbatore (#65), Nandha College of Pharmacy, Erode (#77), College of Pharmacy at Madras Medical College, Chennai (#94), Arulmigu Kalasalingam College of Pharmacy, Srivilliputtur (#96) and Vinayaka Mission’s Research Foundation, Salem (#99). JKKN College of Pharmacy, Komarapalayam, Namakkal district, is on NIRF’s list of participating institutions rather than in the rank list; it is PCI-approved, NAAC A Grade and affiliated to The Tamil Nadu Dr. M.G.R. Medical University. KMCH College of Pharmacy, Coimbatore is in the published 102-125 band. The Tamil Nadu Dr. M.G.R. Medical University\u2019s 2025-26 B.Pharm affiliation list alone carries 115 colleges, so a NIRF rank covers only a fraction of them.',
+      'NIRF 2025 ranks eleven Tamil Nadu institutions in its Pharmacy list: JSS College of Pharmacy, Ooty (#4 nationally), SRM Institute of Science and Technology, Chennai (#10), Amrita Vishwa Vidyapeetham, Coimbatore (#14), Sri Ramachandra Institute, Chennai (#36), Annamalai University (#42), Vels Institute, Chennai (#61), PSG College of Pharmacy, Coimbatore (#65), Nandha College of Pharmacy, Erode (#77), College of Pharmacy at Madras Medical College, Chennai (#94), Arulmigu Kalasalingam College of Pharmacy, Srivilliputtur (#96) and Vinayaka Mission’s Research Foundation, Salem (#99). JKKN College of Pharmacy, Komarapalayam, Namakkal district, is on NIRF’s list of participating institutions rather than in the rank list; it is PCI-approved, NAAC A Grade and affiliated to The Tamil Nadu Dr. M.G.R. Medical University. KMCH College of Pharmacy, Coimbatore is in the published 102-125 band. The Tamil Nadu Dr. M.G.R. Medical University\u2019s 2026-27 B.Pharm affiliation list alone carries 124 colleges, so a NIRF rank covers only a fraction of them.',
   },
   {
     question:
@@ -52,7 +53,7 @@ const faqs = [
     question:
       'Which is the best college for pharmacy in Tamil Nadu (tamilnadu)?',
     answer:
-      'No single college is "the best" for everyone, and no body awards that title. NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy, Ooty at #4 nationally - but the university’s 2025-26 B.Pharm list alone has 115 colleges and only eleven Tamil Nadu institutions carry a rank at all, so a rank cannot decide it for most applicants. Compare four published facts instead: PCI approval and university affiliation, NAAC or NBA accreditation, sanctioned seats per programme, and the placement figure the college files with NIRF. JKKN College of Pharmacy, Komarapalayam, is PCI-approved, NAAC A Grade, affiliated to The Tamil Nadu Dr. M.G.R. Medical University, and placed 97 of 124 placement-seeking graduates in 2024-25 (78%).',
+      'No single college is "the best" for everyone, and no body awards that title. NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy, Ooty at #4 nationally - but the university’s 2026-27 B.Pharm list alone has 124 colleges and only eleven Tamil Nadu institutions carry a rank at all, so a rank cannot decide it for most applicants. Compare four published facts instead: PCI approval and university affiliation, NAAC or NBA accreditation, sanctioned seats per programme, and the placement figure the college files with NIRF. JKKN College of Pharmacy, Komarapalayam, is PCI-approved, NAAC A Grade, affiliated to The Tamil Nadu Dr. M.G.R. Medical University, and placed 97 of 124 placement-seeking graduates in 2024-25 (78%).',
   },
   {
     question: 'Which colleges offer Pharm.D in Tamil Nadu?',
@@ -79,7 +80,7 @@ const faqs = [
   {
     question: 'How many B.Pharm colleges are there in Tamil Nadu (tamilnadu)?',
     answer:
-      'The Tamil Nadu Dr. M.G.R. Medical University\u2019s B.Pharm affiliation list for 2025-26 (published 11 August 2026) carries 115 colleges: 2 government colleges and 113 self-financing colleges. Deemed and state universities - among them JSS (Ooty), SRM, Amrita, Sri Ramachandra, Vels and Annamalai - run B.Pharm programmes of their own and are not on that list. JKKN College of Pharmacy, Komarapalayam, is on it with 100 sanctioned seats.',
+      'The Tamil Nadu Dr. M.G.R. Medical University\u2019s B.Pharm affiliation list for 2026-27 (published September 2026) carries 124 colleges: 2 government colleges and 122 self-financing colleges. Deemed and state universities - among them JSS (Ooty), SRM, Amrita, Sri Ramachandra, Vels and Annamalai - run B.Pharm programmes of their own and are not on that list. JKKN College of Pharmacy, Komarapalayam, is on it with 100 sanctioned seats.',
   },
   {
     question: 'How many government B.Pharm colleges are there in Tamil Nadu?',
@@ -89,7 +90,7 @@ const faqs = [
   {
     question: 'Where can I get the list of B.Pharm colleges in Tamil Nadu as a PDF?',
     answer:
-      'The official list is the Tamil Nadu Dr. M.G.R. Medical University\u2019s "B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2025-26" (dated 11 August 2026), published on tnmgrmu.ac.in. It gives every affiliated college with its institution code, the year it was first permitted and its sanctioned intake.',
+      'The official list is the Tamil Nadu Dr. M.G.R. Medical University\u2019s "B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2026-27" (published September 2026) on tnmgrmu.ac.in. It gives every affiliated college with its institution code, the year it was first permitted and its sanctioned intake. All 124 colleges are also in the table on this page, with a district filter.',
   },
 ];
 
@@ -201,7 +202,7 @@ export default function BestPharmacyCollegesTamilNadu() {
             Comprehensive comparison of top pharmacy colleges in Tamil Nadu
             based on NIRF 2025 rankings, NAAC accreditation grades, placement
             rates, and fee structures. Covers B.Pharm, M.Pharm, Pharm.D, and
-            D.Pharm programs, from the 115 B.Pharm colleges on the Tamil Nadu Dr. M.G.R. Medical University’s 2025-26 list to the state’s deemed universities.
+            D.Pharm programs, from the 124 B.Pharm colleges on the Tamil Nadu Dr. M.G.R. Medical University’s 2026-27 list to the state’s deemed universities.
           </p>
         </div>
       </section>
@@ -216,8 +217,8 @@ export default function BestPharmacyCollegesTamilNadu() {
           <div className="speakable-summary prose prose-lg max-w-none text-gray-700">
             <p>
               The Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm
-              affiliation list for 2025-26 carries 115 colleges - 2 government and
-              113 self-financing - and deemed and state universities such as JSS,
+              affiliation list for 2026-27 carries 124 colleges - 2 government and
+              122 self-financing - and deemed and state universities such as JSS,
               SRM, Amrita, Sri Ramachandra, Vels and Annamalai run pharmacy
               programmes of their own. Between them they offer Bachelor of Pharmacy
               (B.Pharm), Master of Pharmacy (M.Pharm), Doctor of Pharmacy (Pharm.D)
@@ -251,7 +252,7 @@ export default function BestPharmacyCollegesTamilNadu() {
 
           {/* Snippet paragraph — 40-60 word summary for featured snippet extraction */}
           <p className="snippet-answer text-gray-800 leading-relaxed mb-6">
-            NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14). The university&apos;s 2025-26 B.Pharm list alone has 115 colleges, so most — including JKKN College of Pharmacy, Komarapalayam, which placed 97 of 124 in 2024-25 — carry no NIRF rank. Rank is one signal; approval, accreditation, seats, fees and placement are the others.
+            NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14). The university&apos;s 2026-27 B.Pharm list alone has 124 colleges, so most — including JKKN College of Pharmacy, Komarapalayam, which placed 97 of 124 in 2024-25 — carry no NIRF rank. Rank is one signal; approval, accreditation, seats, fees and placement are the others.
           </p>
 
           {/* Snippet-optimized table — immediately below snippet paragraph */}
@@ -335,8 +336,8 @@ export default function BestPharmacyCollegesTamilNadu() {
           </div>
 
           <p className="mt-6 text-gray-700 leading-relaxed">
-            The Tamil Nadu Dr. M.G.R. Medical University lists 115 B.Pharm
-            colleges for 2025-26 (2 government, 113 self-financing). The top pharmacy colleges are ranked by
+            The Tamil Nadu Dr. M.G.R. Medical University lists 124 B.Pharm
+            colleges for 2026-27 (2 government, 122 self-financing). The top pharmacy colleges are ranked by
             NIRF (National Institutional Ranking Framework) and accredited by
             NAAC (National Assessment and Accreditation Council). JSS College
             of Pharmacy in Ooty leads with NIRF #4 nationally, followed by SRM
@@ -349,8 +350,8 @@ export default function BestPharmacyCollegesTamilNadu() {
             "b pharm colleges in tamilnadu" is 606 impressions in 90 days on this page alone, but no block here
             answered how many B.Pharm colleges there are, how many are government, what they charge, or
             where the official list is - the questions in Google's People Also Ask and related searches.
-            Sources: TNMGRMU B.Pharm affiliation list AY 2025-26 dated 11.08.2026 (115 rows: 2 government,
-            113 self-financing; JKKN = row 23, code 32, PA 1989-90, intake 100) and the DME Selection
+            Sources: TNMGRMU B.Pharm affiliation list AY 2026-27, published September 2026 (124 rows: 2 government,
+            122 self-financing; JKKN = row 23, code 32, PA 1989-90, intake 100; the 2025-26 list had 115) and the DME Selection
             Committee Prospectus for Paramedical Degree Courses 2025-26, clause 29 (fees not quoted on the site:
             As Per Government Norm, user 2026-11-13). */}
         <section id="bpharm-colleges-tamil-nadu" className="mb-12">
@@ -358,13 +359,13 @@ export default function BestPharmacyCollegesTamilNadu() {
             B.Pharm Colleges in Tamil Nadu (tamilnadu) — How Many, Government vs Private, Fees
           </h2>
           <p className="snippet-answer text-gray-800 leading-relaxed mb-6">
-            The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2025-26 list carries 115 B.Pharm colleges: 2 government colleges (Madras Medical College and Madurai Medical College, 60 seats each) and 113 self-financing colleges. Government-college fees and government-quota fees in self-financing colleges are As Per Government Norm. Deemed universities admit and charge on their own terms.
+            The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2026-27 list carries 124 B.Pharm colleges: 2 government colleges (Madras Medical College and Madurai Medical College, 60 seats each) and 122 self-financing colleges. Government-college fees and government-quota fees in self-financing colleges are As Per Government Norm. Deemed universities admit and charge on their own terms.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm sm:text-base">
               <caption className="text-left text-xs text-gray-500 mb-2">
                 Table: B.Pharm in Tamil Nadu by type of college. Sources:{' '}
-                <a href="https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/B.Pharm-Affl.Inst-11.08.2026.pdf" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">TNMGRMU B.Pharm affiliation list 2025-26</a>{' '}and{' '}
+                <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">TNMGRMU B.Pharm affiliation list 2026-27</a>{' '}and{' '}
                 <a href="https://tnmedicalselection.net/archives/22052026023111432.pdf" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">Tamil Nadu Selection Committee prospectus 2025-26</a>, clause 29.
               </caption>
               <thead>
@@ -384,7 +385,7 @@ export default function BestPharmacyCollegesTamilNadu() {
                 </tr>
                 <tr className="border-b border-gray-200 bg-gray-50">
                   <td className="px-4 py-3 font-medium">Self-financing — government quota</td>
-                  <td className="px-4 py-3 text-gray-700" rowSpan={2}>113 on the university list, including JKKN College of Pharmacy (100 seats)</td>
+                  <td className="px-4 py-3 text-gray-700" rowSpan={2}>122 on the university list, including JKKN College of Pharmacy (100 seats)</td>
                   <td className="px-4 py-3 text-gray-700">Same Selection Committee counselling</td>
                   <td className="px-4 py-3 text-gray-700">As Per Government Norm</td>
                 </tr>
@@ -513,8 +514,8 @@ export default function BestPharmacyCollegesTamilNadu() {
               },
               {
                 label: 'B.Pharm colleges, TNMGRMU list',
-                value: '115',
-                sub: 'Tamil Nadu 2025-26 (2 government)',
+                value: '124',
+                sub: 'Tamil Nadu 2026-27 (2 government)',
               },
             ].map((stat) => (
               <div
