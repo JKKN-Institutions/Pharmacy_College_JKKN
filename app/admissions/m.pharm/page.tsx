@@ -60,7 +60,7 @@ export default function MPharmAdmissionPage() {
   const admissionSteps = [
     {
       name: 'Check Eligibility',
-      text: 'Confirm you hold a B.Pharm (4-year degree under 10+2+4 pattern) from a PCI-approved institution with minimum 55% aggregate (50% for SC/ST). Valid GPAT/university entrance exam score is preferred.',
+      text: 'Confirm you hold a B.Pharm (4-year degree under 10+2+4 pattern) from a PCI-approved institution with minimum 55% aggregate (50% for SC, SCA and ST). Government-quota seats are filled through the Tamil Nadu Selection Committee entrance examination - GPAT is not used.',
     },
     {
       name: 'Fill Application Form',
@@ -68,15 +68,15 @@ export default function MPharmAdmissionPage() {
     },
     {
       name: 'Submit Required Documents',
-      text: 'Upload self-attested photocopies of B.Pharm mark sheets, degree certificate, GPAT scorecard (if available), State Pharmacy Council registration, and other documents listed in the checklist.',
+      text: 'Upload self-attested photocopies of B.Pharm mark sheets, degree certificate, State Pharmacy Council registration, and other documents listed in the checklist.',
     },
     {
       name: 'Application Screening',
-      text: 'Admission Committee screens applications. Preference is given to GPAT-qualified candidates. Selection is based on merit and roster method as per Tamil Nadu Government norms.',
+      text: 'For management-quota seats, the Admission Committee screens applications. Selection is based on merit and roster method as per Tamil Nadu Government norms.',
     },
     {
       name: 'Counselling & Selection',
-      text: 'Attend Tamil Nadu State Counselling for Government Quota or college counselling for Management Quota. Specialisation allocated based on merit and preference.',
+      text: 'Government Quota: Selection Committee online counselling on tnmedicalselection.net, ranked on the entrance examination. Management Quota: college counselling. Specialisation allocated based on merit and preference.',
     },
     {
       name: 'Fee Payment & Enrolment',
@@ -93,12 +93,12 @@ export default function MPharmAdmissionPage() {
     {
       question: 'What is the eligibility for M.Pharm at JKKN?',
       answer:
-        'Candidates must hold a B.Pharm degree (4 years under 10+2+4 pattern) from a PCI-approved institution with a minimum of 55% aggregate (50% for SC/ST). Candidates must be registered with the State Pharmacy Council. A valid GPAT score is preferred for Government Quota; non-GPAT candidates can apply through Management Quota counselling.',
+        'Candidates must hold a B.Pharm degree (4 years under 10+2+4 pattern) from a PCI-approved institution with a minimum of 55% aggregate (50% for SC, SCA and ST), as in the Tamil Nadu M.Pharm prospectus 2026-27. Candidates must be registered with the State Pharmacy Council. Government-quota seats need the Selection Committee entrance examination; management-quota seats are filled on B.Pharm marks.',
     },
     {
       question: 'Is GPAT mandatory for M.Pharm admission?',
       answer:
-        'GPAT is preferred but not strictly mandatory at JKKN. GPAT-qualified candidates receive priority in Government Quota counselling and may also be eligible for GPAT scholarship. Non-GPAT candidates can secure admission through Management Quota based on B.Pharm aggregate marks and university entrance exam scores.',
+        'No. In Tamil Nadu, government-quota M.Pharm seats - in government colleges and in self-financing colleges such as JKKN - are filled by the Selection Committee through its own offline entrance examination; the 2026-27 prospectus (G.O.(D) No.952, 10.08.2026) does not use GPAT. The 2026-27 examination was held in Chennai on 23.08.2026, with marks out of 90. Management-quota seats at JKKN are filled on B.Pharm aggregate marks.',
     },
     {
       question: 'What is the M.Pharm fee structure at JKKN for 2026?',
@@ -250,7 +250,7 @@ export default function MPharmAdmissionPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
-                  <span>Minimum 55% aggregate in B.Pharm (50% for SC/ST candidates, and for candidates with 5+ years professional experience after B.Pharm).</span>
+                  <span>Minimum 55% aggregate in B.Pharm (50% for SC, SCA and ST candidates) - Tamil Nadu M.Pharm prospectus 2026-27, clause 4.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
@@ -258,11 +258,11 @@ export default function MPharmAdmissionPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
-                  <span>Valid GPAT score is preferred for Government Quota counselling.</span>
+                  <span>Government Quota: the Tamil Nadu Selection Committee&rsquo;s own entrance examination - GPAT is not used (2026-27 examination: 23.08.2026, Chennai).</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
-                  <span>Non-GPAT candidates may apply through Management Quota counselling based on B.Pharm aggregate.</span>
+                  <span>Management Quota: apply to JKKN; selection on B.Pharm aggregate as per Tamil Nadu Government norms.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
@@ -361,7 +361,7 @@ export default function MPharmAdmissionPage() {
                 {[
                   { title: 'B.Pharm Mark Sheets', desc: 'All-semester mark sheets (originals during counselling)' },
                   { title: 'B.Pharm Degree Certificate', desc: 'Provisional / Final degree certificate' },
-                  { title: 'GPAT Scorecard', desc: 'If applicable — preferred for Government Quota' },
+                  { title: 'Selection Committee Allotment Order', desc: 'For Government Quota seats' },
                   { title: 'State Pharmacy Council Registration', desc: 'Compulsory for all candidates' },
                   { title: '+2 Mark Sheet', desc: 'For academic record verification' },
                   { title: '10th Mark Sheet', desc: 'For date of birth proof' },
@@ -394,20 +394,19 @@ export default function MPharmAdmissionPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <Calendar className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Important Dates 2026
+              M.Pharm Admission Dates (Official, 2026-27)
             </h2>
 
             <div className="bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200">
               <div className="divide-y divide-gray-200">
                 {[
-                  { title: 'Application Form Release', date: 'May 2026 — after GPAT results announcement' },
-                  { title: 'Application Submission Window', date: 'May to July 2026 (after B.Pharm result publication)' },
-                  { title: 'Last Date to Apply', date: 'To be announced (late applications accepted subject to seat availability)' },
-                  { title: 'Tamil Nadu State M.Pharm Counselling', date: 'Expected July-August 2026' },
-                  { title: 'Management Quota Counselling', date: 'July-August 2026 (announced via website and SMS)' },
+                  { title: '2027-28 session', date: 'Not announced yet. The Selection Committee posts it on tnmedicalselection.net (the 2026-27 notification came on 12.08.2026).' },
+                  { title: '2026-27 online application (Government Quota)', date: '12.08.2026 to 17.08.2026, 5:00 PM' },
+                  { title: '2026-27 entrance examination', date: '23.08.2026, Chennai (offline, marks out of 90)' },
+                  { title: '2026-27 allotment lists', date: 'Round 1: 15.09.2026 · Round 2: 28.09.2026 · Round 3: 29.10.2026' },
+                  { title: 'Management Quota', date: 'Apply to JKKN - our admission team confirms the dates' },
                   { title: 'Document Verification', date: 'During counselling — bring all original documents' },
                   { title: 'Fee Payment Deadline', date: 'Within 7 days of seat allotment' },
-                  { title: 'Classes Commencement', date: 'Expected August 2026 (per academic calendar)' },
                 ].map((d, idx) => (
                   <div key={idx} className="p-4 sm:p-6 hover:bg-[#F5F1E8] transition-colors">
                     <div className="flex items-start gap-4">
@@ -424,7 +423,8 @@ export default function MPharmAdmissionPage() {
 
             <div className="mt-4 p-4 bg-[#fbfbee] border-l-4 border-[#0f8f56] rounded">
               <p className="text-[10px] sm:text-xs md:text-sm text-gray-700">
-                <strong>Note:</strong> Exact dates will be announced through newspapers, the official website, and SMS to registered applicants. Please check pharmacy.jkkn.ac.in regularly for updates.
+                <strong>Source:</strong> Tamil Nadu M.Pharm prospectus 2026-27 (G.O.(D) No.952, 10.08.2026) and the Selection Committee&rsquo;s allotment notices on{' '}
+                <a href="https://tnmedicalselection.net/" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">tnmedicalselection.net</a>.
               </p>
             </div>
           </div>
@@ -576,7 +576,7 @@ export default function MPharmAdmissionPage() {
               <span className="lg:hidden">Apply Now</span>
               <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
             </a>
-            <p className="mt-6 text-xs sm:text-sm">Admissions Open | GPAT Preferred | NAAC Accredited (A) · PCI Approved</p>
+            <p className="mt-6 text-xs sm:text-sm">Admissions Open | NAAC Accredited (A) · PCI Approved</p>
           </div>
         </div>
       </main>
