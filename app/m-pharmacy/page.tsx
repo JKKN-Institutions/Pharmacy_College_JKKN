@@ -147,6 +147,17 @@ export default function MPharmacyPage() {
         <p className="snippet-answer text-sm sm:text-base text-gray-800 leading-relaxed mb-6">
           The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2025-26 list carries 64 M.Pharm colleges: 2 government and 62 self-financing. Government-quota seats in both are filled through the Tamil Nadu Selection Committee&apos;s own entrance exam (not GPAT); the fee in both is As Per Government Norm (2026-27 prospectus).
         </p>
+        {/* 2026-11-30: "m pharm colleges in tamilnadu" - the full list is the university's PDF; make it one tap away. */}
+        <p className="mb-6">
+          <a
+            href="https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/M.Pharm-Affl.Inst-11.08.2026.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
+          >
+            Download the official M.Pharm college list (TNMGRMU PDF, all 64 colleges)
+          </a>
+        </p>
         <div className="overflow-x-auto mb-6">
           <table className="w-full border-collapse text-xs sm:text-sm">
             <caption className="text-left text-xs text-gray-500 mb-2">
