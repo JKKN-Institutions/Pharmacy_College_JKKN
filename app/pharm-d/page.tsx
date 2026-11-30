@@ -2392,6 +2392,17 @@ export default function PharmDPage() {
           {/* Full official list - TNMGRMU Pharm.D list 2025-26 (11.08.2026) + DME 2026-27 round-1 seat matrix
               (07.09.2026). Data and source notes: lib/pharmd-colleges-tn.ts */}
           <h3 id="pharmd-colleges-list" className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">All 52 Pharm.D Colleges in Tamil Nadu (Official List)</h3>
+          {/* 2026-11-30: "pharm d colleges in tamilnadu list pdf" - people ask for the PDF itself; a Scribd copy ranks #2. */}
+          <p className="mb-3">
+            <a
+              href={TNMGRMU_PHARMD_LIST_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
+            >
+              Download the official Pharm.D college list (TNMGRMU PDF)
+            </a>
+          </p>
           <div className="flex flex-wrap items-center gap-2 mb-3">
             <label htmlFor="pd-district" className="text-xs sm:text-sm font-semibold text-[#032816]">District</label>
             <select
