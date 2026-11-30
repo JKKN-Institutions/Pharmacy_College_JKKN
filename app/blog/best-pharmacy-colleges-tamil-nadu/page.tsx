@@ -47,7 +47,7 @@ const faqs = [
     question:
       'What is the eligibility for pharmacy college admission in Tamil Nadu?',
     answer:
-      'B.Pharm eligibility requires 10+2 with Physics, Chemistry, and Biology or Mathematics - a pass; the PCI regulations and the Selection Committee prospectus set no minimum percentage. NEET is not required for B.Pharm in Tamil Nadu. Pharm.D requires the same 10+2 qualification. M.Pharm requires a B.Pharm degree with minimum 55% and GPAT score is preferred. D.Pharm (Diploma) requires 10+2 pass in science stream. All programs must be from PCI-approved institutions.',
+      'B.Pharm eligibility requires 10+2 with Physics, Chemistry, and Biology or Mathematics - a pass; the PCI regulations and the Selection Committee prospectus set no minimum percentage. NEET is not required for B.Pharm in Tamil Nadu. Pharm.D requires the same 10+2 qualification. M.Pharm requires a B.Pharm degree with minimum 55% (50% for SC, SCA and ST); in Tamil Nadu, government-quota M.Pharm seats are filled through the Selection Committee\u2019s own entrance examination, not GPAT. D.Pharm (Diploma) requires 10+2 pass in science stream. All programs must be from PCI-approved institutions.',
   },
   {
     question:
@@ -58,24 +58,24 @@ const faqs = [
   {
     question: 'Which colleges offer Pharm.D in Tamil Nadu?',
     answer:
-      'JKKN College of Pharmacy, Komarapalayam, Namakkal district, offers Pharm.D (Doctor of Pharmacy). It has 30 Pharm.D seats and is one of 30+ colleges in Tamil Nadu that offer the course, including JSS College of Pharmacy (Ooty), SRM College of Pharmacy (Chennai), PSG College of Pharmacy (Coimbatore), and KMCH College of Pharmacy (Coimbatore). Pharm.D is a 6-year program (5 academic years + 1 year clinical clerkship) approved by PCI and affiliated to Tamil Nadu Dr. M.G.R. Medical University.',
+      'JKKN College of Pharmacy, Komarapalayam, Namakkal district, offers Pharm.D (Doctor of Pharmacy). It has 30 Pharm.D seats and is one of 52 colleges on the Tamil Nadu Dr. M.G.R. Medical University\u2019s 2025-26 Pharm.D list (all self-financing, 30 seats each), alongside colleges such as PSG College of Pharmacy and KMCH College of Pharmacy (Coimbatore). Deemed universities such as JSS (Ooty) and SRM (Chennai) run Pharm.D on their own. Pharm.D is a 6-year program (5 academic years + 1 year clinical clerkship) approved by PCI and affiliated to Tamil Nadu Dr. M.G.R. Medical University.',
   },
   {
     question: 'Which pharmacy college is near Salem or Namakkal?',
     answer:
-      'JKKN College of Pharmacy is located in Komarapalayam, Namakkal district, on NH-544 (Salem-Coimbatore Highway), about an hour from Salem city (57 km). Established in 1985, JKKN is PCI-approved, NAAC A Grade accredited, and affiliated to Tamil Nadu Dr. M.G.R. Medical University. Other Namakkal pharmacy colleges include JKK Munirajah Medical Research Foundation and Senghundhar College of Pharmacy.',
+      'JKKN College of Pharmacy is located in Komarapalayam, Namakkal district, on NH-544 (Salem-Coimbatore Highway), about an hour from Salem city (57 km). Established in 1985, JKKN is PCI-approved, NAAC A Grade accredited, and affiliated to Tamil Nadu Dr. M.G.R. Medical University. The university\u2019s 2026-27 B.Pharm list has ten colleges in Namakkal district: JKKN and Annai J.K.K. Sampoorani Ammal (both Komarapalayam), Excel, P.G.P., Paavai, Senghundhar, Swamy Vivekanandha, K.S. Rangasamy, Kasthooribha Gandhi and Mahendra.',
   },
   {
     question:
       'How to apply for pharmacy college admission 2026 in Tamil Nadu?',
     answer:
-      'Pharmacy college admission 2026 in Tamil Nadu follows this process: (1) Complete 10+2 with Physics and Chemistry plus Biology or Mathematics - no entrance exam is required in Tamil Nadu. (2) Register with the TN Selection Committee (government quota) or the college admission portal (management quota) after the +2 results. (3) Attend counselling (June-July 2026). (4) Pay admission fees and secure the seat. Direct admission through management quota is available at private colleges. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
+      'Pharmacy college admission 2026 in Tamil Nadu follows this process: (1) Complete 10+2 with Physics and Chemistry plus Biology or Mathematics - no entrance exam is required in Tamil Nadu. (2) Register with the TN Selection Committee (government quota) or the college admission portal (management quota) after the +2 results. (3) Attend the Selection Committee\u2019s online counselling - in 2026-27 the B.Pharm prospectus came out on 20.06.2026, applications closed on 12.07.2026 after an extension, and the first allotment list was published on 03.09.2026; 2027-28 dates are not announced yet. (4) Pay admission fees and secure the seat. Direct admission through management quota is available at private colleges. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
   },
   {
     question:
       'What is the cutoff for pharmacy colleges in Tamil Nadu?',
     answer:
-      'B.Pharm admission in Tamil Nadu requires a pass in 10+2 with the required subjects; the PCI regulations and the Selection Committee prospectus set no minimum percentage. NEET is not required. Government-quota seats are allotted by the TN Selection Committee on +2 marks in Physics, Chemistry and Mathematics or Biology, so B.Pharm has no separate entrance-exam cutoff — the merit list is built from your +2 marks and category rank. Management quota seats have separate cutoff criteria. In 2025 the Selection Committee took applications from 17 June to 7 July and began online counselling on 30 July.',
+      'B.Pharm admission in Tamil Nadu requires a pass in 10+2 with the required subjects; the PCI regulations and the Selection Committee prospectus set no minimum percentage. NEET is not required. Government-quota seats are allotted by the TN Selection Committee on +2 marks in Physics, Chemistry and Mathematics or Biology, so B.Pharm has no separate entrance-exam cutoff — the merit list is built from your +2 marks and category rank. Management quota seats have separate cutoff criteria. In 2026 the Selection Committee published the B.Pharm prospectus on 20.06.2026, closed applications on 12.07.2026 after an extension, and published the first allotment list (government colleges) on 03.09.2026; the Round 2 schedule, the first round for government-quota seats in self-financing colleges, came out on 10.09.2026.',
   },
   {
     question: 'How many B.Pharm colleges are there in Tamil Nadu (tamilnadu)?',
@@ -136,7 +136,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         description="Comprehensive comparison of the top pharmacy colleges in Tamil Nadu (tamilnadu) based on NIRF 2025 rankings, NAAC grades, placement rates, and fees. Includes B.Pharm, M.Pharm, and Pharm.D programs."
         url="https://pharmacy.jkkn.ac.in/blog/best-pharmacy-colleges-tamil-nadu/"
         datePublished="2026-03-18"
-        dateModified="2026-10-01"
+        dateModified="2026-11-30"
         image="https://pharmacy.jkkn.ac.in/images/logo.png"
         wordCount={2200}
       />
@@ -145,7 +145,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         name="Best Pharmacy Colleges in Tamil Nadu 2026 — Rankings, Fees, Placements"
         description="Compare top pharmacy colleges in Tamil Nadu by NIRF ranking, NAAC grade, fees and placements."
         url="https://pharmacy.jkkn.ac.in/blog/best-pharmacy-colleges-tamil-nadu/"
-        dateModified="2026-10-01"
+        dateModified="2026-11-30"
         speakableCssSelectors={[
           '.speakable-summary',
           '.voice-answer',
@@ -240,8 +240,8 @@ export default function BestPharmacyCollegesTamilNadu() {
               University. Pharmacy admission needs 10+2 with Physics, Chemistry,
               and Biology or Mathematics - NEET is not required - and
               government-quota seats are allotted by the Tamil Nadu Selection
-              Committee&apos;s online counselling after the +2 results (in 2025:
-              applications 17 June to 7 July, counselling from 30 July).
+              Committee&apos;s online counselling after the +2 results (in 2026:
+              prospectus 20.06.2026, applications closed 12.07.2026 after an extension, first allotment list 03.09.2026).
             </p>
           </div>
         </section>
@@ -348,8 +348,7 @@ export default function BestPharmacyCollegesTamilNadu() {
             NIRF (National Institutional Ranking Framework) and accredited by
             NAAC (National Assessment and Accreditation Council). JSS College
             of Pharmacy in Ooty leads with NIRF #4 nationally, followed by SRM
-            College of Pharmacy at #10. Eight colleges hold NAAC A grade or
-            above.
+            College of Pharmacy at #10.
           </p>
         </section>
 
@@ -751,12 +750,12 @@ export default function BestPharmacyCollegesTamilNadu() {
               {
                 step: '3',
                 title: 'Registration',
-                text: 'Register with the TN Selection Committee (tnmedicalselection.net) or individual college admission portals by April-May 2026.',
+                text: 'Register with the TN Selection Committee (tnmedicalselection.net) for government-quota seats, or apply to the college for management quota. In 2026-27 the Selection Committee took applications from its 20.06.2026 prospectus until 12.07.2026 (extended).',
               },
               {
                 step: '4',
                 title: 'Counselling',
-                text: 'Attend counselling sessions conducted from May to July 2026. Select preferred college and program during counselling.',
+                text: 'Attend the Selection Committee online counselling and lock your choices. In 2026-27 the first allotment list came out on 03.09.2026 and the rounds ran into late October; 2027-28 dates are not announced yet.',
               },
               {
                 step: '5',
