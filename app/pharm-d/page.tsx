@@ -2096,44 +2096,58 @@ export default function PharmDPage() {
             <h2 className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-[#032816]">Pharm.D Fee Structure & Financial Planning</h2>
           </div>
 
+          {/* 2026-11-30: the old tables called JSS Ooty a "government college" (it is a deemed university, and the
+              university's Pharm.D list has no government college) and carried "Tier-1 / Tier-2 / Deemed" ranges with
+              no source. Replaced with the seat types that exist in Tamil Nadu and JKKN's own published fees
+              (pharmacy.jkkn.ac.in/fee-structure/, read 30.11.2026). Government-quota fees stay "As Per Government Norm"
+              (the 13.11.2026 fee rule). */}
+          <div className="bg-white border-l-4 border-[#0b6d41] rounded-lg p-4 mb-6 shadow-sm">
+            <p className="text-xs sm:text-sm text-[#032816]">
+              <strong>Quick answer:</strong> At JKKN College of Pharmacy the Pharm.D management-quota fee for 2026-27 is
+              ₹2,75,000 a year for day scholars and ₹3,25,000 a year with hostel. Government-quota seats, allotted by the
+              Selection Committee, are As Per Government Norm. Tamil Nadu has no government Pharm.D college on the
+              university&rsquo;s 2025-26 Pharm.D list. Full table: <a href="/fee-structure/" className="text-[#0b6d41] underline">fee structure</a>.
+            </p>
+          </div>
+
           {/* Fee Structure for 6-Year Pharm.D */}
           <div className="mb-4">
-            <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">Pharm.D (6 Years) - Complete Programme Cost</h3>
+            <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">Pharm.D (6 Years) Fees in Tamil Nadu, 2026-27</h3>
 
             <div className="overflow-x-auto">
               <table className="w-full bg-white rounded-lg shadow-lg">
                 <thead>
                   <tr className="bg-gradient-to-r from-[#0b6d41] to-[#0f8f56] text-white">
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Institution Type</th>
+                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Seat type</th>
                     <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Annual Tuition Fee</th>
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Total Programme Cost (6 Years)</th>
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Examples</th>
+                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Source</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Government Colleges</td>
-                    <td className="px-6 py-4">As Per Government Norm</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">As Per Government Norm</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">JSS Ooty, Govt colleges in TN, Karnataka</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Government college</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">None in Tamil Nadu - the university&rsquo;s 2025-26 Pharm.D list has no government college</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm"><a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">TNMGRMU Pharm.D list (PDF)</a></td>
                   </tr>
                   <tr className="bg-[#FBFBEE] border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Deemed Universities</td>
-                    <td className="px-6 py-4">₹2,00,000 - ₹3,50,000</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹12,00,000 - ₹21,00,000</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Manipal, JSS Mysore, MAHE</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Government quota in a self-financing college (incl. JKKN)</td>
+                    <td className="px-6 py-4 text-[#0b6d41] font-bold">As Per Government Norm</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">Selection Committee, Pharm.D prospectus 2026-27</td>
                   </tr>
                   <tr className="border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Private Colleges (Tier-1)</td>
-                    <td className="px-6 py-4">₹1,50,000 - ₹2,50,000</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹9,00,000 - ₹15,00,000</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Top private colleges with good hospitals</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Management quota at JKKN - day scholar</td>
+                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹2,75,000</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm"><a href="/fee-structure/" className="text-[#0b6d41] underline">JKKN fee structure 2026-27</a></td>
                   </tr>
                   <tr className="bg-[#FBFBEE] border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Private Colleges (Tier-2)</td>
-                    <td className="px-6 py-4">₹80,000 - ₹1,50,000</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹4,80,000 - ₹9,00,000</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Regional private institutions</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Management quota at JKKN - with hostel</td>
+                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹3,25,000</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm"><a href="/fee-structure/" className="text-[#0b6d41] underline">JKKN fee structure 2026-27</a></td>
+                  </tr>
+                  <tr className="border-b border-[#0f8f56]/20">
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Deemed universities (JSS, SRM, Sri Ramachandra and others)</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">Set by each university</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">The university&rsquo;s own website</td>
                   </tr>
                 </tbody>
               </table>
@@ -2142,36 +2156,37 @@ export default function PharmDPage() {
 
           {/* Fee Structure for Pharm.D PB */}
           <div className="mb-4">
-            <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">Pharm.D (Post Baccalaureate) - Complete Programme Cost</h3>
+            <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">Pharm.D (Post Baccalaureate) Fees, 2026-27</h3>
 
             <div className="overflow-x-auto">
               <table className="w-full bg-white rounded-lg shadow-lg">
                 <thead>
                   <tr className="bg-gradient-to-r from-[#0b6d41] to-[#0f8f56] text-white">
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Institution Type</th>
+                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Seat type</th>
                     <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Annual Tuition Fee</th>
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Total Programme Cost (3 Years)</th>
-                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Examples</th>
+                    <th className="px-6 py-4 text-left text-xs sm:text-sm font-bold">Source</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Government Colleges</td>
-                    <td className="px-6 py-4">As Per Government Norm</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Government quota (Selection Committee)</td>
                     <td className="px-6 py-4 text-[#0b6d41] font-bold">As Per Government Norm</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Govt pharmacy colleges</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">Selection Committee, Pharm.D prospectus 2026-27</td>
                   </tr>
                   <tr className="bg-[#FBFBEE] border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Deemed Universities</td>
-                    <td className="px-6 py-4">₹1,50,000 - ₹2,50,000</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹4,50,000 - ₹7,50,000</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Manipal, JSS, MAHE</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Management quota at JKKN - day scholar</td>
+                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹70,000</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm"><a href="/fee-structure/" className="text-[#0b6d41] underline">JKKN fee structure 2026-27</a></td>
                   </tr>
                   <tr className="border-b border-[#0f8f56]/20">
-                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Private Colleges</td>
-                    <td className="px-6 py-4">₹1,00,000 - ₹1,80,000</td>
-                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹3,00,000 - ₹5,40,000</td>
-                    <td className="px-6 py-4 text-xs sm:text-sm">Private institutions nationwide</td>
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Management quota at JKKN - with hostel</td>
+                    <td className="px-6 py-4 text-[#0b6d41] font-bold">₹1,50,000</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm"><a href="/fee-structure/" className="text-[#0b6d41] underline">JKKN fee structure 2026-27</a></td>
+                  </tr>
+                  <tr className="bg-[#FBFBEE] border-b border-[#0f8f56]/20">
+                    <td className="px-6 py-4 font-semibold text-xs sm:text-sm text-[#032816]">Deemed universities</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">Set by each university</td>
+                    <td className="px-6 py-4 text-xs sm:text-sm">The university&rsquo;s own website</td>
                   </tr>
                 </tbody>
               </table>
