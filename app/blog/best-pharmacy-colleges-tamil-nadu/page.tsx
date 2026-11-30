@@ -23,7 +23,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
-import { TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
+import { BPHARM_COLLEGES_TN, BPHARM_DISTRICTS, TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
 
 const faqs = [
   {
@@ -92,6 +92,11 @@ const faqs = [
     answer:
       'The official list is the Tamil Nadu Dr. M.G.R. Medical University\u2019s "B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2026-27" (published September 2026) on tnmgrmu.ac.in. It gives every affiliated college with its institution code, the year it was first permitted and its sanctioned intake. All 124 colleges are also in the table on this page, with a district filter.',
   },
+  {
+    question: 'Is there an official list of the top 20 pharmacy colleges in Tamil Nadu?',
+    answer:
+      'No. No government body publishes a "top 20" for Tamil Nadu. The government ranking, NIRF 2025, ranks eleven Tamil Nadu institutions in Pharmacy (1-100), plus KMCH College of Pharmacy in its published 102-125 band; any longer "top 20" list is a website\u2019s own choice. The full official list - 124 B.Pharm colleges for 2026-27 - is on this page with a district filter.',
+  },
 ];
 
 const collegeRankings = [
@@ -120,6 +125,8 @@ const collegeRankings = [
 
 export default function BestPharmacyCollegesTamilNadu() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [bpDistrict, setBpDistrict] = useState('All');
+  const bpShown = bpDistrict === 'All' ? BPHARM_COLLEGES_TN : BPHARM_COLLEGES_TN.filter((c) => c.district === bpDistrict);
 
   return (
     <main className="min-h-screen bg-white">
@@ -408,6 +415,86 @@ export default function BestPharmacyCollegesTamilNadu() {
             <Link href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2026-27</Link>
             {' '}·{' '}
             <Link href="/b-pharmacy/" className="text-[#0b6d41] font-semibold underline">B.Pharm course details</Link>.
+          </p>
+        </section>
+
+        {/* Full official B.Pharm list (added 2026-11-30). "b pharm colleges in tamilnadu", "list of pharmacy colleges
+            in tamilnadu pdf" and "government pharmacy colleges in tamilnadu" land on this page; Google's top results for
+            them are full lists and a PDF copy, and this page only gave counts. Data and source notes:
+            lib/bpharm-colleges-tn.ts (TNMGRMU B.Pharm list 2026-27, 124 rows). */}
+        <section id="bpharm-colleges-list" className="mb-12">
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            All 124 B.Pharm Colleges in Tamil Nadu (tamilnadu) - Official List 2026-27
+          </h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Every college on the Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm affiliation list for 2026-27, in
+            the university&apos;s order, with the district printed in its address and its sanctioned seats. Choose a district
+            to see only that district.
+          </p>
+          <p className="mb-4">
+            <a
+              href={TNMGRMU_BPHARM_LIST_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-sm font-semibold hover:bg-[#085032]"
+            >
+              Download the official B.Pharm college list (TNMGRMU PDF)
+            </a>
+          </p>
+          <div className="flex flex-wrap items-center gap-2 mb-3">
+            <label htmlFor="bp-district" className="text-sm font-semibold text-gray-800">District</label>
+            <select
+              id="bp-district"
+              value={bpDistrict}
+              onChange={(e) => setBpDistrict(e.target.value)}
+              className="border border-[#0f8f56] rounded-md px-3 py-2 text-sm bg-white text-gray-800 min-h-[40px]"
+            >
+              <option value="All">All districts ({BPHARM_COLLEGES_TN.length})</option>
+              {BPHARM_DISTRICTS.map((d) => (
+                <option key={d.name} value={d.name}>{d.name} ({d.count})</option>
+              ))}
+            </select>
+            <span className="text-xs sm:text-sm text-gray-600">
+              {bpShown.length} {bpShown.length === 1 ? 'college' : 'colleges'} &middot; {bpShown.reduce((a, c) => a + c.seats, 0).toLocaleString('en-IN')} B.Pharm seats
+            </span>
+          </div>
+          <div className="overflow-x-auto max-h-[480px] overflow-y-auto border border-gray-200 rounded-lg">
+            <table className="min-w-full text-left text-xs sm:text-sm bg-white">
+              <thead className="bg-[#0b6d41] text-white sticky top-0">
+                <tr>
+                  <th className="px-3 py-2.5 font-semibold">College</th>
+                  <th className="px-3 py-2.5 font-semibold">District</th>
+                  <th className="px-3 py-2.5 font-semibold">B.Pharm seats</th>
+                  <th className="px-3 py-2.5 font-semibold">Since*</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 text-gray-800">
+                {bpShown.map((c) => (
+                  <tr key={c.name + c.district} className={c.jkkn ? 'bg-[#FBFBEE] font-semibold' : ''}>
+                    <td className="px-3 py-2 align-top">{c.name}{c.govt ? ' (Government)' : ''}</td>
+                    <td className="px-3 py-2 align-top">{c.district}</td>
+                    <td className="px-3 py-2 align-top">{c.seats}</td>
+                    <td className="px-3 py-2 align-top">{c.since}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-2">
+            Source: The Tamil Nadu Dr. M.G.R. Medical University,{' '}
+            <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2026-27</a>{' '}
+            (published September 2026). *The list&apos;s &ldquo;Year of PA issued&rdquo;. Deemed and state universities (JSS, SRM,
+            Amrita, Sri Ramachandra, Vels, Annamalai and others) admit on their own and are not on this list.
+          </p>
+
+          <h3 className="text-lg sm:text-xl font-bold text-[#085032] mt-8 mb-3">Government pharmacy colleges in Tamil Nadu</h3>
+          <p className="text-gray-700 leading-relaxed">
+            For B.Pharm there are two: the College of Pharmacy at Madras Medical College, Chennai and the College of Pharmacy
+            at Madurai Medical College, with 60 sanctioned seats each; their fee is As Per Government Norm. For Pharm.D there
+            are none - the university&apos;s Pharm.D list has no government college (see the{' '}
+            <Link href="/pharm-d/" className="text-[#0b6d41] font-semibold underline">Pharm.D college list</Link>). Annamalai
+            University, a state university, runs its own pharmacy faculty outside these lists. Government-quota seats in the
+            self-financing colleges, JKKN included, are allotted by the Selection Committee at the same As Per Government Norm fee.
           </p>
         </section>
 
