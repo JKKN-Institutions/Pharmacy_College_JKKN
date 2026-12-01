@@ -7,9 +7,12 @@ import { GraduationCap, Landmark, Microscope, Scale, Target, ClipboardList, Ligh
 import Header from '@/components/Header'
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
+import { MPHARM_COLLEGES_TN, MPHARM_DISTRICTS, TNMGRMU_MPHARM_LIST_URL } from '@/lib/mpharm-colleges-tn';
 
 export default function MPharmacyPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null);
+  const [mpDistrict, setMpDistrict] = useState('All');
+  const mpShown = mpDistrict === 'All' ? MPHARM_COLLEGES_TN : MPHARM_COLLEGES_TN.filter((c) => c.district === mpDistrict);
 
   const toggleFAQ = (index: number) => {
     setExpandedFAQ(expandedFAQ === index ? null : index);
@@ -204,6 +207,61 @@ export default function MPharmacyPage() {
           <strong>JKKN College of Pharmacy, Komarapalayam:</strong> 90 M.Pharm seats across six specialisations, 15 each, from 2026-27. The university&apos;s 2025-26 list shows 60 seats across five branches because Pharmaceutical Regulatory Affairs is new for 2026-27. Government-quota eligibility (2026-27 prospectus): 55% in B.Pharm for OC, BC, BCM, MBC and DNC candidates, 50% for SC, SCA and ST candidates. In the 2026-27 counselling the Selection Committee listed 8 government-quota seats in each of JKKN&apos;s six specialisations, including Pharmaceutical Regulatory Affairs (tentative list, 7 September 2026). The full NIRF 2025 table for Tamil Nadu is in our{' '}
           <Link href="/blog/best-pharmacy-colleges-tamil-nadu/" className="text-[#0b6d41] font-semibold underline">Tamil Nadu pharmacy colleges guide</Link>; admission steps are on the{' '}
           <Link href="/admissions/m.pharm" className="text-[#0b6d41] font-semibold underline">M.Pharm admission 2026-27</Link> page.
+        </p>
+
+        {/* Full official M.Pharm list (added 2026-12-01) - "m pharm colleges in tamilnadu" and its two spellings land here.
+            Data and source notes: lib/mpharm-colleges-tn.ts (TNMGRMU M.Pharm list 2025-26, 64 colleges, branch-wise seats).
+            JKKN shows the college office figure (90 = 6 x 15, user decision 2026-10-01); the list's 60 is said in the note. */}
+        <h3 id="mpharm-colleges-list" className="text-sm sm:text-base lg:text-lg font-bold text-[#0b6d41] mt-2 mb-3">All 64 M.Pharm Colleges in Tamil Nadu (Official List)</h3>
+        <div className="flex flex-wrap items-center gap-2 mb-3">
+          <label htmlFor="mp-district" className="text-xs sm:text-sm font-semibold text-gray-800">District</label>
+          <select
+            id="mp-district"
+            value={mpDistrict}
+            onChange={(e) => setMpDistrict(e.target.value)}
+            className="border border-[#0f8f56] rounded-md px-3 py-2 text-xs sm:text-sm bg-white text-gray-800 min-h-[40px]"
+          >
+            <option value="All">All districts ({MPHARM_COLLEGES_TN.length})</option>
+            {MPHARM_DISTRICTS.map((d) => (
+              <option key={d.name} value={d.name}>{d.name} ({d.count})</option>
+            ))}
+          </select>
+          <span className="text-[11px] sm:text-xs text-gray-600">
+            {mpShown.length} {mpShown.length === 1 ? 'college' : 'colleges'}
+          </span>
+        </div>
+        <div className="overflow-x-auto max-h-[480px] overflow-y-auto border border-gray-200 rounded-lg mb-2">
+          <table className="min-w-full text-left text-xs sm:text-sm bg-white">
+            <thead className="bg-[#0b6d41] text-white sticky top-0">
+              <tr>
+                <th className="px-3 py-2.5 font-semibold">College</th>
+                <th className="px-3 py-2.5 font-semibold">District</th>
+                <th className="px-3 py-2.5 font-semibold">Specialisations (seats)</th>
+                <th className="px-3 py-2.5 font-semibold">Total</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100 text-gray-800">
+              {mpShown.map((c) => (
+                <tr key={c.name} className={c.jkkn ? 'bg-[#FBFBEE] font-semibold' : ''}>
+                  <td className="px-3 py-2 align-top">{c.name}{c.govt ? ' (Government)' : ''}</td>
+                  <td className="px-3 py-2 align-top">{c.district}</td>
+                  <td className="px-3 py-2 align-top">
+                    {c.jkkn
+                      ? 'Pharmaceutics, Pharmacology, Pharmaceutical Chemistry, Pharmaceutical Analysis, Pharmacy Practice, Pharmaceutical Regulatory Affairs - 15 each*'
+                      : c.branches.map((b) => `${b.name} ${b.seats}`).join(', ')}
+                  </td>
+                  <td className="px-3 py-2 align-top">{c.jkkn ? '90*' : c.branches.reduce((a, b) => a + b.seats, 0)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[11px] sm:text-xs text-gray-500 mb-6">
+          Source: The Tamil Nadu Dr. M.G.R. Medical University,{' '}
+          <a href={TNMGRMU_MPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">M.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2025-26</a>{' '}
+          (dated 11.08.2026) - college, district in the printed address, sanctioned seats per specialisation; branches the list
+          marks disaffiliated are left out. *JKKN: the college office figure for 2026-27; the university&apos;s 2025-26 list shows 60
+          seats across five specialisations (see above).
         </p>
         <div className="space-y-3">
             <div className="border border-gray-200 rounded-lg p-4 sm:p-5 bg-white">
