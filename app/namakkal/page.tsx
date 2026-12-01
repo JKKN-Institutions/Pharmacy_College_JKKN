@@ -100,7 +100,7 @@ export default function NamakkalPage() {
     {
       question: 'Which pharmacy colleges are in Namakkal district?',
       answer:
-        'JKKN College of Pharmacy is in Komarapalayam, Namakkal district, on NH-544. Other pharmacy colleges in Namakkal district include Annai JKK Sampoorani Ammal College of Pharmacy (Komarapalayam), Excel College of Pharmacy (Komarapalayam), Swamy Vivekanandha College of Pharmacy (Tiruchengode), K.S. Rangasamy College of Pharmacy (Tiruchengode), Senghundhar College of Pharmacy (Tiruchengode), PGP College of Pharmaceutical Science and Research (Namakkal), Paavai College of Pharmacy and Research (Namakkal) and Kasthooribha Gandhi Pharmacy College (Rasipuram).',
+        'JKKN College of Pharmacy is in Komarapalayam, Namakkal district, on NH-544. Other pharmacy colleges in Namakkal district include Annai JKK Sampoorani Ammal College of Pharmacy (Komarapalayam), Excel College of Pharmacy (Komarapalayam), Swamy Vivekanandha College of Pharmacy (Tiruchengode), K.S. Rangasamy College of Pharmacy (Tiruchengode), Senghundhar College of Pharmacy (Tiruchengode), PGP College of Pharmaceutical Science and Research (Namakkal), Paavai College of Pharmacy and Research (Namakkal), Kasthooribha Gandhi Pharmacy College (Rasipuram) and Mahendra Institute of Medical and Pharmaceutical Sciences (Mallasamudram, Tiruchengode) - ten in all on The Tamil Nadu Dr. M.G.R. Medical University\u2019s 2026-27 B.Pharm list.',
     },
     {
       question: 'How far is JKKN College of Pharmacy from Namakkal town?',
@@ -329,7 +329,7 @@ export default function NamakkalPage() {
             Why Students from Namakkal District Choose JKKN College of Pharmacy
           </h2>
           <p className="text-xs sm:text-sm md:text-base text-gray-500 mb-2 max-w-2xl mx-auto leading-relaxed">
-            JKKN College of Pharmacy is one of nine pharmacy colleges listed for Namakkal district, and one of the three around Komarapalayam. It is 65 km from Namakkal town, so students from the town side usually take the hostel, while students from Tiruchengode, Komarapalayam, Rasipuram and Sankagiri commute daily. Below is what a student from the district actually gets — and an honest table of every pharmacy college in the district.
+            JKKN College of Pharmacy is one of ten B.Pharm colleges in Namakkal district on the university&apos;s 2026-27 list, and one of the three around Komarapalayam. It is 65 km from Namakkal town, so students from the town side usually take the hostel, while students from Tiruchengode, Komarapalayam, Rasipuram and Sankagiri commute daily. Below is what a student from the district actually gets — and an honest table of every pharmacy college in the district.
           </p>
           <div className="w-12 h-0.5 bg-[#ffde59] rounded-full mx-auto mb-7 sm:mb-9" />
 
@@ -742,6 +742,8 @@ export default function NamakkalPage() {
             PGP CoP  - Collegedunia + Collegedekho + Shiksha Namakkal lists; pgpcollegeofpharmacy.com unreachable 2026-09-22 - programmes not read
             Paavai CoP - Shiksha list + Google local listing (Kalyani / Pachal, Namakkal); paavai.edu.in has no reachable pharmacy page 2026-09-22 - programmes not read
             KGPC     - kgpc.edu.in (B.Pharm, 100 seats, since 2019-20; PCI, TNMGRMU)
+            Mahendra - added 2026-12-01 from the TNMGRMU B.Pharm list 2026-27 (row 109, code 1093: Mallasamudram,
+                       Tiruchengode, Namakkal District; PA 2025-26; 60 seats). Own site not read - list facts only.
           The only distance printed is the one the user measured (JKKN -> Namakkal Bus Stand). */}
       <section id="namakkal-comparison" className="bg-white py-8 sm:py-12 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto text-center">
@@ -749,7 +751,7 @@ export default function NamakkalPage() {
             Pharmacy Colleges in Namakkal District — an Honest Comparison
           </h2>
           <p className="text-xs sm:text-sm text-gray-500 mb-2 max-w-2xl mx-auto">
-            JKKN College of Pharmacy is in Komarapalayam, on NH-544, 65 km from Namakkal Bus Stand. It is one of nine pharmacy colleges that carry a Namakkal-district address in public listings (September 2026); six of them are on the Komarapalayam–Tiruchengode side, about 60–65 km from Namakkal town. Here is the whole picture, so you can choose with open eyes.
+            JKKN College of Pharmacy is in Komarapalayam, on NH-544, 65 km from Namakkal Bus Stand. It is one of ten B.Pharm colleges with a Namakkal-district address on The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2026-27 list; seven of them are on the Komarapalayam–Tiruchengode side, and the newest, Mahendra at Mallasamudram, was first permitted in 2025-26. Here is the whole picture, so you can choose with open eyes.
           </p>
           <div className="w-12 h-0.5 bg-[#ffde59] rounded-full mx-auto mb-7 sm:mb-9" />
 
@@ -808,11 +810,16 @@ export default function NamakkalPage() {
                   <td className="p-3 sm:p-4">Masakalipatti, Rasipuram</td>
                   <td className="p-3 sm:p-4">B.Pharm (100 seats, since 2019-20) — PCI approved, TNMGRMU affiliated</td>
                 </tr>
+                <tr>
+                  <td className="p-3 sm:p-4 font-semibold text-gray-900">Mahendra Institute of Medical and Pharmaceutical Sciences</td>
+                  <td className="p-3 sm:p-4">Mallasamudram, Tiruchengode</td>
+                  <td className="p-3 sm:p-4">B.Pharm (60 seats, first permitted 2025-26) — on the TNMGRMU 2026-27 B.Pharm list</td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p className="text-[10px] sm:text-xs text-gray-400 mt-3 max-w-2xl mx-auto leading-relaxed">
-            Programme lists for other colleges are taken from their own websites or public listings as of September 2026 and can change — confirm with the college. The JKKN distance is a Google Maps measurement from Namakkal Bus Stand to the campus (65.3 km, 1 hr 19 min, 22 September 2026).
+            Programme lists for other colleges are taken from their own websites or public listings as of September 2026 (Mahendra: the university&apos;s 2026-27 B.Pharm list, read December 2026) and can change — confirm with the college. The JKKN distance is a Google Maps measurement from Namakkal Bus Stand to the campus (65.3 km, 1 hr 19 min, 22 September 2026).
           </p>
 
           <div className="mt-6 sm:mt-8">
