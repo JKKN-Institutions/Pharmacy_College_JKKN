@@ -258,8 +258,9 @@ export function generateBreadcrumbs(pathname: string): BreadcrumbItem[] {
     } else if (segments[1] === 'campus' && segments.length > 2) {
       // /blog/campus/[slug]
       breadcrumbs.push({ name: 'Blog', url: '/blog/' })
-      // /blog/campus/ is not a page (404, measured 2026-09-18) - no link on that crumb.
-      breadcrumbs.push({ name: 'Campus News' })
+      // /blog/campus/ is not a page (404, measured 2026-09-18). A middle crumb with no link made
+      // Google's BreadcrumbList check fail ("Missing field item", GSC URL Inspection 2026-12-01),
+      // so the "Campus News" crumb is left out: Home > Blog > post.
       breadcrumbs.push({ name: formatSlug(segments[2]) })
     } else {
       // /blog/[slug]
@@ -276,9 +277,10 @@ export function generateBreadcrumbs(pathname: string): BreadcrumbItem[] {
     // Add parent pages
     hierarchy.forEach((parentSlug) => {
       const url = parentUrl(parentSlug)
-      breadcrumbs.push(url
-        ? { name: pageNameMap[parentSlug] || parentSlug, url }
-        : { name: pageNameMap[parentSlug] || parentSlug })
+      // A parent with no page (today only "Programmes Offered") is left out. Google requires an
+      // `item` URL on every crumb except the last, and /pharm-d/, /m-pharmacy/, /b-pharmacy/ failed
+      // its Breadcrumbs check for exactly this crumb (GSC URL Inspection, 2026-12-01).
+      if (url) breadcrumbs.push({ name: pageNameMap[parentSlug] || parentSlug, url })
     })
   }
 
