@@ -70,7 +70,7 @@ export default function NamakkalPage() {
     {
       question: 'How do I choose a B.Pharm college in Namakkal district?',
       answer:
-        'Check five things. 1. PCI approval - JKKN College of Pharmacy is PCI approved. 2. University affiliation - JKKN is affiliated to The Tamil Nadu Dr. M.G.R. Medical University. 3. NAAC accreditation - JKKN is NAAC accredited (A), CGPA 3.09, first cycle. 4. Published placement data - 97 of 124 JKKN students were placed in 2024-25 (NIRF). 5. Travel and hostel - JKKN is on NH-544 at Komarapalayam with hostels on campus.',
+        'Check five things. 1. PCI approval - JKKN College of Pharmacy is PCI approved. 2. University affiliation - JKKN is affiliated to The Tamil Nadu Dr. M.G.R. Medical University. 3. NAAC accreditation - JKKN is NAAC accredited (A), CGPA 3.09, first cycle. 4. Published placement data - 78% of JKKN graduates who sought placement in 2024-25 were placed (97 of 124). 5. Travel and hostel - JKKN is on NH-544 at Komarapalayam with hostels on campus.',
     },
     {
       question: 'What is the B.Pharm fee at JKKN College of Pharmacy?',
@@ -229,7 +229,7 @@ export default function NamakkalPage() {
 
           {/* Snippet-optimized paragraph — AEO target */}
           <p className="snippet-answer text-xs sm:text-sm md:text-base text-gray-300 mb-3 sm:mb-4 max-w-xl mx-auto leading-relaxed">
-            JKKN College of Pharmacy, founded in 1985 at Komarapalayam on NH-544, is a PCI-approved, NAAC &apos;A&apos; grade (CGPA 3.09, first cycle) pharmacy college in Namakkal district. It offers B.Pharm (100 seats), M.Pharm (90 seats), Pharm.D (30 seats) and Ph.D, and placed 97 of 124 final-year students in 2024-25 (NIRF 2026 data).
+            JKKN College of Pharmacy, founded in 1985 at Komarapalayam on NH-544, is a PCI-approved, NAAC &apos;A&apos; grade (CGPA 3.09, first cycle) pharmacy college in Namakkal district. It offers B.Pharm (100 seats), M.Pharm (90 seats), Pharm.D (30 seats) and Ph.D, and placed 78% of its 2024-25 graduates who sought placement (97 of 124).
           </p>
           {/* Hospital training: the college's NAAC self-study report (public/pdf/SSR-NAAC.pdf, pp. 3 and 82)
               names the collaboration with Government Headquarters Hospital, Erode. No on-campus teaching
@@ -768,7 +768,7 @@ export default function NamakkalPage() {
                 <tr className="bg-[#FBFBEE]">
                   <td className="p-3 sm:p-4 font-bold text-[#0b6d41]">JKKN College of Pharmacy</td>
                   <td className="p-3 sm:p-4">Komarapalayam, NH-544 — 65 km from Namakkal Bus Stand, 18 km from Erode</td>
-                  <td className="p-3 sm:p-4">B.Pharm (100 seats), B.Pharm Lateral Entry (10), M.Pharm (6 specialisations, 90 seats), Pharm.D (30), Pharm.D Post Baccalaureate (10), Ph.D — PCI approved, TNMGRMU affiliated, NAAC accredited (A); 97 of 124 placed in 2024-25 (NIRF); hostel on campus</td>
+                  <td className="p-3 sm:p-4">B.Pharm (100 seats), B.Pharm Lateral Entry (10), M.Pharm (6 specialisations, 90 seats), Pharm.D (30), Pharm.D Post Baccalaureate (10), Ph.D — PCI approved, TNMGRMU affiliated, NAAC accredited (A); 78% placed in 2024-25 (97 of 124 who sought placement); hostel on campus</td>
                 </tr>
                 <tr>
                   <td className="p-3 sm:p-4 font-semibold text-gray-900">Annai JKK Sampoorani Ammal College of Pharmacy</td>
@@ -937,7 +937,7 @@ export default function NamakkalPage() {
       {/* ── Speakable WebPage Schema (AEO/GEO) ── */}
       <SpeakableWebPageSchema
         name="Pharmacy Colleges in Namakkal District — JKKN College of Pharmacy, Komarapalayam"
-        description="JKKN College of Pharmacy, Komarapalayam — PCI-approved pharmacy college in Namakkal district, 65 km from Namakkal town. B.Pharm, M.Pharm (90 seats), Pharm.D. 97 of 124 placed in 2024-25 (NIRF)."
+        description="JKKN College of Pharmacy, Komarapalayam — PCI-approved pharmacy college in Namakkal district, 65 km from Namakkal town. B.Pharm, M.Pharm (90 seats), Pharm.D. 78% placed in 2024-25 (97 of 124 who sought placement)."
         url="https://pharmacy.jkkn.ac.in/namakkal/"
         dateModified="2026-09-30"
       />

@@ -72,7 +72,7 @@ export default function ErodePage() {
     {
       question: 'How do I choose a B.Pharm college near Erode?',
       answer:
-        'Check five things. 1. PCI approval - JKKN College of Pharmacy is PCI approved. 2. University affiliation - JKKN is affiliated to The Tamil Nadu Dr. M.G.R. Medical University. 3. NAAC accreditation - JKKN is NAAC Accredited (A), CGPA 3.09. 4. Published placement data - 97 of 124 JKKN students were placed in 2024-25 (NIRF). 5. Travel and hostel - JKKN is 18 km from Erode Bus Stand with hostels on campus.',
+        'Check five things. 1. PCI approval - JKKN College of Pharmacy is PCI approved. 2. University affiliation - JKKN is affiliated to The Tamil Nadu Dr. M.G.R. Medical University. 3. NAAC accreditation - JKKN is NAAC Accredited (A), CGPA 3.09. 4. Published placement data - 78% of JKKN graduates who sought placement in 2024-25 were placed (97 of 124). 5. Travel and hostel - JKKN is 18 km from Erode Bus Stand with hostels on campus.',
     },
     {
       question: 'What is the B.Pharm fee at JKKN College of Pharmacy?',
@@ -214,7 +214,7 @@ export default function ErodePage() {
 
           {/* Description */}
           <p className="snippet-answer text-xs sm:text-sm md:text-base text-gray-300 mb-6 sm:mb-8 max-w-xl mx-auto leading-relaxed">
-            JKKN College of Pharmacy, founded in 1985, is 18 km from Erode Bus Stand at Komarapalayam, Namakkal district, on NH-544. It is NAAC Accredited (A, CGPA 3.09) and PCI approved, offers B.Pharm (100 seats), M.Pharm (90), Pharm.D (30) and Ph.D, and placed 97 of 124 final-year students in 2024-25 (NIRF 2026).
+            JKKN College of Pharmacy, founded in 1985, is 18 km from Erode Bus Stand at Komarapalayam, Namakkal district, on NH-544. It is NAAC Accredited (A, CGPA 3.09) and PCI approved, offers B.Pharm (100 seats), M.Pharm (90), Pharm.D (30) and Ph.D, and placed 78% of its 2024-25 graduates who sought placement (97 of 124).
           </p>
 
           {/* Stats Grid */}
@@ -780,7 +780,7 @@ export default function ErodePage() {
                 <tr className="bg-[#FBFBEE]">
                   <td className="p-3 sm:p-4 font-bold text-[#0b6d41]">JKKN College of Pharmacy</td>
                   <td className="p-3 sm:p-4">Komarapalayam, Namakkal district — on NH-544</td>
-                  <td className="p-3 sm:p-4">B.Pharm (100 seats), M.Pharm (6 specialisations, 90 seats), Pharm.D (30 seats), Ph.D — PCI approved, affiliated to The Tamil Nadu Dr. M.G.R. Medical University; 97 of 124 placed in 2024-25 (NIRF); hostel on campus</td>
+                  <td className="p-3 sm:p-4">B.Pharm (100 seats), M.Pharm (6 specialisations, 90 seats), Pharm.D (30 seats), Ph.D — PCI approved, affiliated to The Tamil Nadu Dr. M.G.R. Medical University; 78% placed in 2024-25 (97 of 124 who sought placement); hostel on campus</td>
                   <td className="p-3 sm:p-4 font-semibold text-gray-900">18 km · about 30 min by car</td>
                 </tr>
                 <tr>
@@ -1010,7 +1010,7 @@ export default function ErodePage() {
       {/* ── Speakable WebPage Schema (AEO/GEO) ── */}
       <SpeakableWebPageSchema
         name="Pharmacy College near Erode — JKKN College of Pharmacy, Komarapalayam"
-        description="JKKN College of Pharmacy, 18 km from Erode on NH-544 — PCI approved. B.Pharm, M.Pharm (90 seats), Pharm.D. 97 of 124 placed in 2024-25 (NIRF). Apply 2026-27."
+        description="JKKN College of Pharmacy, 18 km from Erode on NH-544 — PCI approved. B.Pharm, M.Pharm (90 seats), Pharm.D. 78% placed in 2024-25 (97 of 124 who sought placement). Apply 2026-27."
         url="https://pharmacy.jkkn.ac.in/erode/"
         dateModified="2026-09-30"
       />

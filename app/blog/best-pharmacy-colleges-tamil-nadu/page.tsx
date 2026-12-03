@@ -120,7 +120,7 @@ const collegeRankings = [
   { rank: 10, name: 'Arulmigu Kalasalingam College of Pharmacy',      location: 'Srivilliputtur',          nirf: '#96',  naac: '—', placement: '—', usp: 'Affiliated to The TN Dr. M.G.R. Medical University' },
   { rank: 11, name: "Vinayaka Mission's Research Foundation",         location: 'Salem',                   nirf: '#99',  naac: '—', placement: '—', usp: "Deemed university; its pharmacy college is the one inside Salem city" },
   { rank: 12, name: 'KMCH College of Pharmacy',                       location: 'Coimbatore',              nirf: 'Band 102-125', naac: '—', placement: '—', usp: 'The only Tamil Nadu pharmacy college in the NIRF 2025 published band' },
-  { rank: 13, name: 'JKKN College of Pharmacy',                       location: 'Komarapalayam, Namakkal', nirf: 'Participating institution', naac: 'A', placement: '78%', usp: 'PCI approved, NAAC A Grade; 97 of 124 placed in 2024-25 (NIRF 2026 submission)' },
+  { rank: 13, name: 'JKKN College of Pharmacy',                       location: 'Komarapalayam, Namakkal', nirf: 'Participating institution', naac: 'A', placement: '78%', usp: 'PCI approved, NAAC A Grade; 78% placed in 2024-25 (97 of 124 who sought placement)' },
 ];
 
 export default function BestPharmacyCollegesTamilNadu() {
@@ -259,7 +259,7 @@ export default function BestPharmacyCollegesTamilNadu() {
 
           {/* Snippet paragraph — 40-60 word summary for featured snippet extraction */}
           <p className="snippet-answer text-gray-800 leading-relaxed mb-6">
-            NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14). The university&apos;s 2026-27 B.Pharm list alone has 124 colleges, so most — including JKKN College of Pharmacy, Komarapalayam, which placed 97 of 124 in 2024-25 — carry no NIRF rank. Rank is one signal; approval, accreditation, seats, fees and placement are the others.
+            NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14). The university&apos;s 2026-27 B.Pharm list alone has 124 colleges, so most, including JKKN College of Pharmacy, Komarapalayam, carry no NIRF rank. Rank is one signal; approval, accreditation, seats, fees and placement are the others.
           </p>
 
           {/* Snippet-optimized table — immediately below snippet paragraph */}
@@ -586,7 +586,7 @@ export default function BestPharmacyCollegesTamilNadu() {
               {
                 label: 'Placed in 2024-25',
                 value: '78%',
-                sub: 'JKKN College of Pharmacy (97 of 124, NIRF 2026)',
+                sub: 'JKKN College of Pharmacy (97 of 124 who sought placement)',
               },
               {
                 label: 'Median Salary, B.Pharm',
