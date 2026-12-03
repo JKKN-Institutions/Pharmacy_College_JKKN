@@ -62,5 +62,69 @@ const config: CityLandingConfig = {
 };
 
 export default function TiruchengodePage() {
-  return <CityLandingPage config={config} />;
+  return (
+    <>
+      <CityLandingPage config={config} />
+
+      {/* OpenAEO fix 01 (2026-12-03): side-by-side list for "X or Y" questions. Rival rows are the ones already on
+          /namakkal/ (September 2026). Kept in this page because CityLandingPage is shared by 11 town pages. */}
+      <section id="tiruchengode-comparison" className="bg-white py-8 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 text-center">
+            Choosing a B.Pharm College near Tiruchengode
+          </h2>
+          <p className="text-sm sm:text-base text-gray-700 mb-6 max-w-3xl mx-auto">
+            K.S. Rangasamy, Senghundhar and Swamy Vivekanandha (girls only for B.Pharm) are on the Tiruchengode side; Excel and JKKN are on the Komarapalayam side. Choose by three things: whether the college admits your son or daughter, whether it runs the pharmacy course you may want next, and the full yearly fee in writing.
+          </p>
+          <div className="bg-white rounded-xl overflow-x-auto shadow-sm border border-gray-100">
+            <table className="w-full text-left text-xs sm:text-sm">
+              <thead className="bg-[#0b6d41] text-white">
+                <tr>
+                  <th className="p-3 sm:p-4 font-semibold">College</th>
+                  <th className="hidden md:table-cell p-3 sm:p-4 font-semibold">Where</th>
+                  <th className="p-3 sm:p-4 font-semibold">Programmes</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 text-gray-700">
+                <tr className="bg-[#FBFBEE]">
+                  <td className="align-top p-3 sm:p-4 font-bold text-[#0b6d41]">JKKN College of Pharmacy<span className="block md:hidden mt-1 font-normal text-gray-600">Komarapalayam, 26 km from Tiruchengode</span></td>
+                  <td className="hidden md:table-cell align-top p-3 sm:p-4">Komarapalayam, 26 km from Tiruchengode</td>
+                  <td className="align-top p-3 sm:p-4">B.Pharm (100 seats), B.Pharm Lateral Entry, Pharm.D, M.Pharm (6 specialisations), Ph.D</td>
+                </tr>
+                <tr>
+                  <td className="align-top p-3 sm:p-4 font-semibold text-gray-900">K.S. Rangasamy College of Pharmacy<span className="block md:hidden mt-1 font-normal text-gray-600">KSR Kalvi Nagar, Tiruchengode</span></td>
+                  <td className="hidden md:table-cell align-top p-3 sm:p-4">KSR Kalvi Nagar, Tiruchengode</td>
+                  <td className="align-top p-3 sm:p-4">D.Pharm, B.Pharm, B.Pharm Lateral Entry</td>
+                </tr>
+                <tr>
+                  <td className="align-top p-3 sm:p-4 font-semibold text-gray-900">Senghundhar College of Pharmacy<span className="block md:hidden mt-1 font-normal text-gray-600">Kumaramangalam, Tiruchengode</span></td>
+                  <td className="hidden md:table-cell align-top p-3 sm:p-4">Kumaramangalam, Tiruchengode</td>
+                  <td className="align-top p-3 sm:p-4">D.Pharm, B.Pharm, M.Pharm</td>
+                </tr>
+                <tr>
+                  <td className="align-top p-3 sm:p-4 font-semibold text-gray-900">Swamy Vivekanandha College of Pharmacy<span className="block md:hidden mt-1 font-normal text-gray-600">Elaiyampalayam, Tiruchengode</span></td>
+                  <td className="hidden md:table-cell align-top p-3 sm:p-4">Elaiyampalayam, Tiruchengode</td>
+                  <td className="align-top p-3 sm:p-4">D.Pharm, B.Pharm, B.Pharm Lateral Entry and Pharm.D (girls only); M.Pharm and Ph.D (co-ed); NBA accredited</td>
+                </tr>
+                <tr>
+                  <td className="align-top p-3 sm:p-4 font-semibold text-gray-900">Excel College of Pharmacy<span className="block md:hidden mt-1 font-normal text-gray-600">Pallakkapalayam, Komarapalayam</span></td>
+                  <td className="hidden md:table-cell align-top p-3 sm:p-4">Pallakkapalayam, Komarapalayam</td>
+                  <td className="align-top p-3 sm:p-4">D.Pharm, B.Pharm, B.Pharm Lateral Entry, Pharm.D, M.Pharm (Pharmaceutics, Pharmacy Practice)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 text-sm sm:text-base text-gray-700">
+            <strong>Another college may suit you better if</strong> you want D.Pharm, a girls-only B.Pharm campus (Swamy Vivekanandha), or a college closer to Tiruchengode town.
+          </p>
+          <p className="mt-3 text-sm sm:text-base text-gray-700">
+            <strong>JKKN may suit you if</strong> you want Pharm.D with hospital training through Government Headquarters Hospital, Erode, a choice of six M.Pharm specialisations later, or a fee you can read before you visit: B.Pharm is ₹1,40,000 a year (2026-27, management quota, tuition only).
+          </p>
+          <p className="mt-4 text-xs text-gray-500">
+            Programme lists for other colleges come from their own websites or public listings (September 2026) and can change. Confirm with the college.
+          </p>
+        </div>
+      </section>
+    </>
+  );
 }
