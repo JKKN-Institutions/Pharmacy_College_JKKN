@@ -75,7 +75,7 @@ export default function Header() {
           href={item.href}
           aria-haspopup="true"
           aria-expanded={activeSubmenu === item.label}
-          className="text-black hover:text-primary focus:text-primary focus:outline-none font-semibold text-[11px] md:text-[12px] lg:text-[13px] px-1.5 lg:px-2 xl:px-3 py-2 transition-colors whitespace-nowrap flex items-center gap-1"
+          className="text-black hover:text-primary focus:text-primary focus:outline-none font-semibold text-[11px] md:text-[12px] lg:text-[13px] px-1.5 min-[1536px]:px-3 py-2 transition-colors whitespace-nowrap flex items-center gap-1"
         >
           {item.label}
           <svg className="w-2.5 h-2.5 lg:w-3 lg:h-3 fill-current" viewBox="0 0 12 12">
@@ -87,7 +87,7 @@ export default function Header() {
           href={item.href}
           target={item.target}
           rel={item.target === "_blank" ? "noopener noreferrer" : undefined}
-          className="text-black hover:text-primary focus:text-primary focus:outline-none font-semibold text-[11px] md:text-[12px] lg:text-[13px] px-1.5 lg:px-2 xl:px-3 py-2 transition-colors whitespace-nowrap flex items-center gap-1"
+          className="text-black hover:text-primary focus:text-primary focus:outline-none font-semibold text-[11px] md:text-[12px] lg:text-[13px] px-1.5 min-[1536px]:px-3 py-2 transition-colors whitespace-nowrap flex items-center gap-1"
         >
           {item.label}
         </Link>
@@ -192,10 +192,10 @@ export default function Header() {
   return (
     <header className="bg-white fixed top-0 left-0 right-0 z-50 shadow-sm">
       {/* Desktop Header - 2 Row Layout */}
-      <div className="hidden lg:block">
+      <div className="hidden min-[1216px]:block">
         <div className="w-full">
-          <div className="max-w-[1600px] mx-auto px-2 lg:px-4 xl:px-8 py-2">
-            <div className="flex items-center gap-1 xl:gap-2">
+          <div className="max-w-[1600px] mx-auto px-2 lg:px-4 min-[1536px]:px-8 py-2">
+            <div className="flex items-center gap-1 min-[1536px]:gap-2">
               {/* Logo - Left Side (spans both rows) */}
               <Link href="/" className="flex items-center gap-2 flex-shrink-0" aria-label="JKKN College of Pharmacy - Visit Homepage">
                 <Image
@@ -211,12 +211,12 @@ export default function Header() {
               {/* Navigation Rows Container */}
               <div className="flex-1 flex flex-col gap-0">
                 {/* Top Navigation Row */}
-                <div className="flex items-center justify-center gap-0.5 xl:gap-1">
+                <div className="flex items-center justify-center gap-0 min-[1536px]:gap-1">
                   {topMenuItems.map((item) => renderMenuItem(item))}
                 </div>
 
                 {/* Bottom Navigation Row */}
-                <div className="flex items-center justify-center gap-0.5 xl:gap-1">
+                <div className="flex items-center justify-center gap-0 min-[1536px]:gap-1">
                   {bottomMenuItems.map((item) => renderMenuItem(item))}
                 </div>
               </div>
@@ -227,7 +227,7 @@ export default function Header() {
                   sourcePage={headerSource}
                   fallbackHref={APPLY_HREF}
                   fallbackLabel="Apply Now"
-                  className="bg-[#0b6d41] text-white px-2.5 lg:px-3.5 xl:px-5 py-1.5 lg:py-2 rounded font-semibold hover:opacity-90 focus:opacity-90 focus:outline-none transition-opacity min-h-[40px] flex items-center justify-center text-sm sm:text-base whitespace-nowrap"
+                  className="bg-[#0b6d41] text-white px-2.5 lg:px-3.5 min-[1536px]:px-5 py-1.5 lg:py-2 rounded font-semibold hover:opacity-90 focus:opacity-90 focus:outline-none transition-opacity min-h-[40px] flex items-center justify-center text-sm sm:text-base whitespace-nowrap"
                 >
                   Enquire Now
                 </EnquiryButton>
@@ -238,7 +238,7 @@ export default function Header() {
       </div>
 
       {/* Tablet & Mobile Header */}
-      <nav className="lg:hidden w-full py-2 sm:py-3 px-3 sm:px-4">
+      <nav className="min-[1216px]:hidden w-full py-2 sm:py-3 px-3 sm:px-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 flex-shrink-0" aria-label="JKKN College of Pharmacy - Visit Homepage">
