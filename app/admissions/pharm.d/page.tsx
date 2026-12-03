@@ -90,6 +90,11 @@ export default function PharmDAdmissionPage() {
         'The Pharm.D programme is structured as 5 years of academic coursework + 1 year of mandatory hospital internship. Years 1-3 cover pharmaceutical sciences (anatomy, physiology, biochemistry, pharmacology, pharmacognosy). Years 4-5 focus on clinical pharmacy, pharmacotherapeutics, hospital pharmacy, clinical research, and patient counselling. Year 6 is full-time hospital internship in approved teaching hospitals.',
     },
     {
+      question: 'Which hospital do JKKN Pharm.D students train in?',
+      answer:
+        'JKKN College of Pharmacy, Komarapalayam, trains its Pharm.D students through a collaboration with Government Headquarters Hospital, Erode, a government hospital. The Pharm.D is a 6-year programme: five academic years and one year of hospital internship.',
+    },
+    {
       question: 'What career options are available after Pharm.D?',
       answer:
         'Pharm.D graduates can pursue careers as Clinical Pharmacists in hospitals, Medication Therapy Specialists, Drug Information Specialists, Clinical Research Associates / Coordinators, Pharmacovigilance Officers, Medical Writers, Academicians, Regulatory Affairs Officers, and Pharmaceutical Industry roles. They can also pursue international opportunities (FPGEE for the USA, OSPAP for the UK) or higher studies / PhD in Pharmaceutical Sciences.',
