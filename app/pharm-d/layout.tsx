@@ -154,6 +154,14 @@ const faqSchema = {
         "@type": "Answer",
         "text": "No government college is on the university’s 2025-26 Pharm.D list, and the 2026-27 Selection Committee prospectus admits Pharm.D students only to self-financing colleges. Government-quota seats are inside those colleges, allotted on +2 marks through online counselling."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Which hospital do JKKN Pharm.D students train in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JKKN College of Pharmacy, Komarapalayam, trains its Pharm.D students through a collaboration with Government Headquarters Hospital, Erode, a government hospital. The Pharm.D is a 6-year programme: five academic years and one year of hospital internship."
+      }
     }
   ]
 }

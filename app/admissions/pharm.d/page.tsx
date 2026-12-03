@@ -426,6 +426,9 @@ export default function PharmDAdmissionPage() {
                 </div>
               ))}
             </div>
+            <p className="mt-4 text-xs sm:text-sm md:text-base text-gray-700">
+              Pharm.D students at JKKN College of Pharmacy train in hospital through the college&apos;s collaboration with Government Headquarters Hospital, Erode.
+            </p>
           </div>
 
           {/* Career Opportunities */}

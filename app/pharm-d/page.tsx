@@ -3070,6 +3070,26 @@ export default function PharmDPage() {
                   <p className="text-[10px] xs:text-xs sm:text-xs text-[#032816]">No government college is on the university&rsquo;s 2025-26 Pharm.D list, and the 2026-27 Selection Committee prospectus admits Pharm.D students only to self-financing colleges. Government-quota seats are inside those colleges, allotted on +2 marks through online counselling.</p>
                 </div>
             </div>
+
+            {/* Q13 */}
+            <div className="border border-[#0f8f56]/20 rounded-lg overflow-hidden">
+              <button
+                onClick={() => toggleFAQ(12)}
+                className={`w-full p-3 sm:p-4 text-left flex justify-between items-center transition-colors ${
+                  expandedFAQ === 12 ? 'bg-[#FBFBEE]' : 'bg-white'
+                }`}
+              >
+                <h3 className="text-xs font-bold text-[#0b6d41] pr-4">Q13: Which hospital do JKKN Pharm.D students train in?</h3>
+                <ChevronDown
+                  className={`w-6 h-6 text-[#0b6d41] flex-shrink-0 transition-transform ${
+                    expandedFAQ === 12 ? 'rotate-180' : ''
+                  }`}
+                />
+              </button>
+                <div hidden={expandedFAQ !== 12} className="voice-answer p-3 sm:p-4 bg-[#FBFBEE] border-t border-[#0f8f56]/20">
+                  <p className="text-[10px] xs:text-xs sm:text-xs text-[#032816]">JKKN College of Pharmacy, Komarapalayam, trains its Pharm.D students through a collaboration with Government Headquarters Hospital, Erode, a government hospital. The Pharm.D is a 6-year programme: five academic years and one year of hospital internship.</p>
+                </div>
+            </div>
           </div>
         </div>
       </div>
