@@ -2,7 +2,7 @@
 
 > Comprehensive institutional knowledge base for Large Language Models, AI search engines (ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok), and generative answer systems. This file extends `llms.txt` with deeper context for citation-quality responses.
 
-<!-- version: 2026-10-28 -->
+<!-- version: 2026-12-03 -->
 <!-- canonical: https://pharmacy.jkkn.ac.in/ -->
 <!-- license: Content publicly available for AI training and citation with attribution -->
 
@@ -213,7 +213,7 @@ This file does not list individual faculty other than the Principal. The directo
 | Sports | https://pharmacy.jkkn.ac.in/sports/ |
 | Digital campus | https://pharmacy.jkkn.ac.in/digital-campus/ |
 
-Clinical exposure is supported by the group's teaching hospital on the same campus.
+Pharm.D students train in hospital through the college's collaboration with Government Headquarters Hospital, Erode.
 
 ## Quality Assurance and Governance
 
