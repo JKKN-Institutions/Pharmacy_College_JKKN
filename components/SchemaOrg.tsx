@@ -10,7 +10,7 @@ export function OrganizationSchema() {
     "@type": ["CollegeOrUniversity", "LocalBusiness"],
     "@id": "https://pharmacy.jkkn.ac.in/#organization",
     "name": "JKKN College of Pharmacy",
-    "alternateName": "JKKN Pharmacy College",
+    "alternateName": ["JKKN Pharmacy College", "J.K.K. Nattraja College of Pharmacy"],
     "url": "https://pharmacy.jkkn.ac.in/",
     "logo": "https://pharmacy.jkkn.ac.in/images/logo.png",
     "description": "JKKN College of Pharmacy, established in 1985, is a Pharmacy Council of India (PCI) approved and NAAC A Grade accredited pharmacy institution in Kumarapalayam (also written Komarapalayam), Namakkal District, Tamil Nadu, affiliated to The Tamil Nadu Dr. M.G.R. Medical University. The college offers B.Pharm, M.Pharm, Pharm.D, and Ph.D programmes.",
