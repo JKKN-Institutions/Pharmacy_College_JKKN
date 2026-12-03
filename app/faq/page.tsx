@@ -61,7 +61,11 @@ const categories: { id: string; label: string; faqs: Faq[] }[] = [
       },
       {
         question: 'Is NEET required for B.Pharm or Pharm.D admission?',
-        answer: 'NEET is not mandatory for B.Pharm admission in Tamil Nadu. Admission is primarily based on +2 marks through TN Selection Committee counselling or management quota. For Pharm.D, NEET may be required in some states, but in Tamil Nadu, admission is based on +2 marks with PCB subjects.',
+        answer: 'NEET is not mandatory for B.Pharm admission in Tamil Nadu. Admission is primarily based on +2 marks through TN Selection Committee counselling or management quota. For Pharm.D in Tamil Nadu, NEET is not required; admission is based on +2 marks in Physics, Chemistry, and Biology or Mathematics.',
+      },
+      {
+        question: 'Does JKKN College of Pharmacy offer D.Pharm?',
+        answer: 'No. JKKN College of Pharmacy offers B.Pharm, B.Pharm (Lateral Entry), Pharm.D, Pharm.D (Post Baccalaureate), M.Pharm in six specialisations and Ph.D. Students who already hold a D.Pharm can join B.Pharm through lateral entry.',
       },
       {
         question: 'What documents are required for admission?',
