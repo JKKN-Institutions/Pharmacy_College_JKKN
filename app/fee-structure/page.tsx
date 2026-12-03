@@ -138,6 +138,42 @@ export default function FeeStructurePage() {
             <a href="https://tnmedicalselection.net/news/14082026004705.pdf" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">M.Pharm</a> prospectuses 2026-27.
           </p>
 
+          <div id="total-course-fee" className="mt-8">
+            <h2 className="text-lg sm:text-xl font-bold text-[#0b6d41] mb-3">What the Whole Course Costs (Tuition Only)</h2>
+            <p className="text-sm sm:text-base text-gray-700 mb-4">
+              B.Pharm at JKKN College of Pharmacy costs ₹5,60,000 in tuition over 4 years at the 2026-27 management-quota rate of ₹1,40,000 a year. Government-quota seats follow the government norm.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-sm">
+                <thead>
+                  <tr className="bg-[#0b6d41] text-white">
+                    <th className="px-4 py-3 text-left border border-gray-200">Course</th>
+                    <th className="px-4 py-3 text-center border border-gray-200">Per year (MQ, 2026-27)</th>
+                    <th className="px-4 py-3 text-center border border-gray-200">Years</th>
+                    <th className="px-4 py-3 text-center border border-gray-200">Tuition total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['B.Pharm', '₹1,40,000', '4', '₹5,60,000'],
+                    ['B.Pharm (Lateral Entry)', '₹1,00,000', '3', '₹3,00,000'],
+                    ['M.Pharm', '₹75,000', '2', '₹1,50,000'],
+                  ].map(([course, perYear, years, total]) => (
+                    <tr key={course} className="bg-white">
+                      <td className="px-4 py-3 border border-gray-200">{course}</td>
+                      <td className="px-4 py-3 text-center border border-gray-200">{perYear}</td>
+                      <td className="px-4 py-3 text-center border border-gray-200">{years}</td>
+                      <td className="px-4 py-3 text-center border border-gray-200 font-semibold">{total}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs sm:text-sm text-gray-500">
+              Totals assume the yearly fee stays the same. Hostel, mess, transport, examination and caution deposit are extra.
+            </p>
+          </div>
+
         </div>
       </main>
       {/* Enquiry form (user's call 2026-11-13): an admission page with no form of its own. */}
