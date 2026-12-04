@@ -24,9 +24,9 @@ export default function PlacementCellPage() {
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {[
-              { value: '85%+', label: 'Placement Rate' },
-              { value: '6-8', label: 'LPA Highest Package' },
-              { value: '3-4', label: 'LPA Average Package' },
+              { value: '78%', label: 'Placement rate, 2024-25' },
+              { value: '4.4 L', label: 'Median salary B.Pharm (Rs)' },
+              { value: '6.75 L', label: 'Median salary M.Pharm (Rs)' },
               { value: '97 / 124', label: 'Placed of those who sought, 2024-25' },
             ].map((stat) => (
               <div key={stat.label} className="bg-white rounded-xl p-4 sm:p-6 text-center shadow-sm border border-gray-100">
