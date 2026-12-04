@@ -12,7 +12,7 @@
 
 - [Wikidata](https://www.wikidata.org/wiki/Q48733446): entity Q48733446, labelled "J.K.K. Nattraja College of Pharmacy", inception 1985
 - [Google Business Profile](https://maps.app.goo.gl/dbVYZkJkkCnHcLkx7): the verified location pin, 11.4449861 / 77.7307333
-- NIRF: participating institution in the Pharmacy category (2024, 2025, 2026 submissions filed). NIRF publishes Pharmacy ranks 1-100 plus a 101-125 band; JKKN is not in either, so no rank or band is claimed.
+- NIRF: participating institution in the Pharmacy category (2024, 2025, 2026 submissions filed). In NIRF India Rankings 2022 the college, listed as J. K. K. Nattraja College of Pharmacy, was in the Pharmacy rank-band 102-125 (https://www.nirfindia.org/Rankings/2022/PharmacyRanking150.html). It is not in the 2023, 2024 or 2025 ranks or bands.
 - Parent Organization Wikidata: JKK Nattraja Educational Institutions
 
 ## Institution Overview
