@@ -1385,7 +1385,7 @@ export default function PharmaceuticsPage() {
             </li>
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">Hostel & Mess:</span> billed separately - contact the hostel office on +91 93458 55001</span>
+              <span><span className="font-bold text-[#0b6d41]">Hostel & Mess:</span> billed separately: room ₹27,500 to ₹72,500 a year by room type, mess ₹42,500 or ₹62,500 a year</span>
             </li>
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>

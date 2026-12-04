@@ -1275,7 +1275,7 @@ export default function PharmaceuticalAnalysisPage() {
                 <span className="font-bold text-[#0b6d41]">• Laboratory Expenses:</span> Usually included in fees
               </li>
               <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• Hostel Fees:</span> billed separately - contact the hostel office on +91 93458 55001
+                <span className="font-bold text-[#0b6d41]">• Hostel Fees:</span> billed separately: room ₹27,500 to ₹72,500 a year by room type, mess ₹42,500 or ₹62,500 a year
               </li>
               <li className="text-xs sm:text-sm text-gray-700">
                 <span className="font-bold text-[#0b6d41]">• Thesis/Project Expenses:</span> ₹10,000-25,000 (for chemicals, consumables)

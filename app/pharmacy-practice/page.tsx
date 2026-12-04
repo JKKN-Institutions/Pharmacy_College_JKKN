@@ -1493,7 +1493,7 @@ export default function PharmacyPracticePage() {
             <li className="flex items-start">
               <span className="text-white mr-3 mt-1">•</span>
               <div>
-                <span className="font-bold text-white">Hostel & Mess:</span> billed separately - contact the hostel office on +91 93458 55001
+                <span className="font-bold text-white">Hostel & Mess:</span> billed separately: room ₹27,500 to ₹72,500 a year by room type, mess ₹42,500 or ₹62,500 a year
               </div>
             </li>
             <li className="flex items-start">

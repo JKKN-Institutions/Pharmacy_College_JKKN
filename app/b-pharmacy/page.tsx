@@ -948,7 +948,7 @@ export default function BPharmacyPage() {
           <div className="bg-white border-l-4 border-[#0f8f56] p-8 rounded-lg mb-8 shadow-sm">
             <h3 className="text-sm xs:text-base sm:text-lg md:text-xl font-bold text-gray-800 mb-4 sm:mb-6">Additional Expenses Include:</h3>
             <ul className="space-y-3 text-gray-700">
-              <li>• Hostel and mess charges (billed separately - contact the hostel office)</li>
+              <li>• Hostel and mess (billed separately): room ₹27,500 to ₹72,500 a year by room type, mess ₹42,500 or ₹62,500 a year</li>
               <li>• Examination fees and practical charges</li>
               <li>• Books and study materials</li>
               <li>• Industrial training and project expenses</li>

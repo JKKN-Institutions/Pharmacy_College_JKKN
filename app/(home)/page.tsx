@@ -55,7 +55,7 @@ export default function Home() {
     },
     {
       question: "Is hostel accommodation available?",
-      answer: "JKKN College of Pharmacy provides separate hostel facilities for men and women on the Komarapalayam campus. Hostels include furnished rooms, 24/7 security, mess facilities, Wi-Fi, recreation areas, and medical facilities. Hostel and mess charges are billed separately from tuition - contact the hostel office on +91 93458 55001 for the current rate."
+      answer: "JKKN College of Pharmacy provides separate hostel facilities for men and women on the Komarapalayam campus. Hostels include furnished rooms, 24/7 security, mess facilities, Wi-Fi, recreation areas, and medical facilities. Hostel and mess are billed separately from tuition: room ₹27,500 to ₹72,500 a year by room type, mess ₹42,500 or ₹62,500 a year."
     },
     {
       question: "What is the fee structure for B.Pharm at JKKN Pharmacy College?",
