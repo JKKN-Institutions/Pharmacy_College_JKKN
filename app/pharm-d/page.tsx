@@ -91,6 +91,19 @@ export default function PharmDPage() {
             </p>
           </div>
 
+          {/* 2026-12-09: "pharm d course fees" searchers landed here and the first fee line on the page was an unsourced
+              "Rs 3-10 lakhs" range; JKKN's own fee sat ~44% down. Figures from pharmacy.jkkn.ac.in/fee-structure/
+              (read 09.12.2026, 2026-27 MQ, per annum). Government quota stays "As Per Government Norm" (13.11.2026 rule). */}
+          <div className="bg-[#FBFBEE] border-l-4 border-[#0b6d41] rounded-lg p-3 mb-4">
+            <p className="text-xs sm:text-sm text-[#032816] leading-relaxed">
+              <strong>Pharm.D fees at JKKN, 2026-27:</strong> management quota ₹2,75,000 a year (day scholar) or
+              ₹3,25,000 a year with hostel. Pharm.D (PB): ₹70,000 a year (day scholar) or ₹1,50,000 with hostel.
+              Government-quota seats, allotted by the Selection Committee, are As Per Government Norm. Mess, transport,
+              examination and caution-deposit charges are extra. <a href="#pharmd-fees" className="text-[#0b6d41] font-semibold underline">Fee details</a>
+              {' '}&middot;{' '}<Link href="/fee-structure/" className="text-[#0b6d41] font-semibold underline">Fee structure</Link>
+            </p>
+          </div>
+
           {/* Info Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="bg-white rounded-lg p-3 shadow-sm">
@@ -387,9 +400,9 @@ export default function PharmDPage() {
                 <td className="px-3 py-3">25-26 years (considering B.Pharm)</td>
               </tr>
               <tr className="border-b border-[#0f8f56]/20">
-                <td className="px-3 py-3 font-semibold text-[#0b6d41]">Total Investment (Fees)</td>
-                <td className="px-3 py-3">₹3-10 lakhs (6 years, varies by institution)</td>
-                <td className="px-3 py-3">₹2-6 lakhs (3 years) + B.Pharm fees already spent</td>
+                <td className="px-3 py-3 font-semibold text-[#0b6d41]">Fees at JKKN (2026-27, management quota)</td>
+                <td className="px-3 py-3">₹2,75,000 a year (day scholar); government quota As Per Government Norm</td>
+                <td className="px-3 py-3">₹70,000 a year (day scholar) + B.Pharm fees already spent</td>
               </tr>
               <tr className="bg-[#FBFBEE] border-b border-[#0f8f56]/20">
                 <td className="px-3 py-3 font-semibold text-[#0b6d41]">Career Outcome</td>
@@ -2092,7 +2105,7 @@ export default function PharmDPage() {
       </div>
 
       {/* Pharm.D Fee Structure & Financial Planning */}
-      <div className="bg-[#FBFBEE] py-12">
+      <div id="pharmd-fees" className="bg-[#FBFBEE] py-12 scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3 mb-4">
             <IndianRupee className="w-8 h-8 text-[#0b6d41]" />
