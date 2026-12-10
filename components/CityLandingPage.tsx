@@ -5,6 +5,10 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ChevronDown, MapPin, Rocket, Check, ShieldCheck, Microscope, FlaskConical, Factory, Briefcase, Bus, GraduationCap, Stethoscope, Navigation, Train, Plane, Building2, BookOpen, Activity, Wifi } from 'lucide-react';
 import { FaqSchema, BreadcrumbListSchema, ItemListSchema, SpeakableWebPageSchema } from '@/components/SchemaOrg';
+import { districtPharmacyColleges, programmeLine } from '@/lib/district-pharmacy-colleges';
+import { TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
+import { TNMGRMU_PHARMD_LIST_URL } from '@/lib/pharmd-colleges-tn';
+import { TNMGRMU_MPHARM_LIST_URL } from '@/lib/mpharm-colleges-tn';
 
 const PHONE = '+919345855001';
 
@@ -56,6 +60,9 @@ export interface CityLandingConfig {
   faqs: CityFaq[];
   exploreCities: ExploreCity[];
   dateModified: string;
+  /** Optional (2026-12-10): show the district's colleges from the university lists before the FAQ.
+   *  `note` = the honest distance / list caveat for that town. Pages that do not set it are unchanged. */
+  districtColleges?: { district: string; note: string };
 }
 
 export default function CityLandingPage({ config }: { config: CityLandingConfig }) {
@@ -543,6 +550,51 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
           </div>
         </div>
       </section>
+
+      {/* ── District colleges from the university lists (only when the page sets districtColleges) ── */}
+      {config.districtColleges && (() => {
+        const dc = config.districtColleges;
+        const rows = districtPharmacyColleges(dc.district);
+        return (
+          <section id={`pharmacy-colleges-${dc.district.toLowerCase()}`} className="bg-[#FBFBEE] py-8 sm:py-12 px-4 sm:px-6">
+            <div className="max-w-5xl mx-auto text-center">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Pharmacy Colleges in {dc.district} District &mdash; Official List
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-500 mb-2 max-w-2xl mx-auto">
+                {rows.filter((r) => r.bpharmSeats != null).length} colleges in {dc.district} district are on The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s B.Pharm list for 2026-27. {dc.note}
+              </p>
+              <div className="w-12 h-0.5 bg-[#ffde59] rounded-full mx-auto mb-6" />
+              <div className="bg-white rounded-xl overflow-x-auto shadow-sm border border-gray-100 text-left">
+                <table className="w-full text-xs sm:text-sm">
+                  <thead className="bg-[#0b6d41] text-white">
+                    <tr>
+                      <th className="p-3 sm:p-4 font-semibold">College</th>
+                      <th className="p-3 sm:p-4 font-semibold">On the university lists</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-gray-700">
+                    {rows.map((r) => (
+                      <tr key={r.name}>
+                        <td className="p-3 sm:p-4 font-semibold text-gray-900">{r.name}</td>
+                        <td className="p-3 sm:p-4">{programmeLine(r)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-[10px] sm:text-xs text-gray-400 mt-3 max-w-2xl mx-auto leading-relaxed">
+                From the university&rsquo;s affiliation lists: B.Pharm 2026-27, Pharm.D 2025-26 and M.Pharm 2025-26 (both dated 11.08.2026). D.Pharm is not on these lists &mdash; confirm it with the college.
+              </p>
+              <div className="mt-3 flex flex-wrap justify-center gap-2 text-xs sm:text-sm">
+                <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">B.Pharm list 2026-27 (PDF)</a>
+                <a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">Pharm.D list 2025-26 (PDF)</a>
+                <a href={TNMGRMU_MPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">M.Pharm list 2025-26 (PDF)</a>
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* ── FAQ ── */}
       <section className="bg-white py-8 sm:py-12 px-4 sm:px-6">

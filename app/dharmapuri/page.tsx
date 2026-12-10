@@ -58,7 +58,15 @@ const config: CityLandingConfig = {
     { city: 'Attur', distance: '108 km', href: '/attur/' },
     { city: 'Rasipuram', distance: '59 km', href: '/rasipuram/' },
   ],
-  dateModified: '2026-07-09',
+  dateModified: '2026-12-10',
+  // 2026-12-10 (GL6-407 J5): "pharmacy colleges in dharmapuri" searchers got no list here. Nine rows of the
+  // university's 2026-27 B.Pharm PDF print "Dharmapuri"; Sri Ayyappa College of Pharmacy prints only its
+  // taluk (Pappireddipatti, Dharmapuri district), so the note says how it was placed.
+  districtColleges: {
+    district: 'Dharmapuri',
+    note:
+      'JKKN College of Pharmacy is not one of them - it is in Komarapalayam, about 110 km away. Sri Ayyappa College of Pharmacy (Kadathur) is placed in Dharmapuri district by its taluk, Pappireddipatti; its address in the list names no district.',
+  },
 };
 
 export default function DharmapuriPage() {
