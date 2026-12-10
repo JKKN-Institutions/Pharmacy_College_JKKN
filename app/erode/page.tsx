@@ -811,6 +811,11 @@ export default function ErodePage() {
           <p className="text-[10px] sm:text-xs text-gray-400 mt-3 max-w-2xl mx-auto leading-relaxed">
             Colleges, seats and specialisations for other colleges are from The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s affiliation lists: B.Pharm 2026-27, Pharm.D 2025-26 and M.Pharm 2025-26 (both dated 11.08.2026). D.Pharm is not on these lists &mdash; confirm it with the college. The JKKN distance is a Google Maps measurement from Erode Bus Stand to the campus (18.4 km, 28 minutes, 22 September 2026).
           </p>
+          {/* 2026-12-10 user decision: JKK Munirajah (JKKM group) colleges are not JKKN. One neutral line,
+              no comparison words; the college stays in the official-list table above. */}
+          <p className="text-xs sm:text-sm text-gray-600 mt-3 max-w-2xl mx-auto leading-relaxed">
+            JKK Munirajah Institute of Health Sciences, College of Pharmacy (Thookanaickenpalayam, Erode district) is a separate college under a different management. It is not part of JKKN College of Pharmacy, Komarapalayam.
+          </p>
           <div className="mt-3 flex flex-wrap justify-center gap-2 text-xs sm:text-sm">
             <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">B.Pharm list 2026-27 (PDF)</a>
             <a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">Pharm.D list 2025-26 (PDF)</a>
