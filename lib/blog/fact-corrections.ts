@@ -136,6 +136,54 @@ const RULES: Readonly<Record<string, readonly Rule[]>> = {
       "78% placement in 2024-25 (97 of 124 graduates who sought it), with median salaries of Rs 4.40 lakh for B.Pharm, Rs 6.75 lakh for M.Pharm and Rs 4.42 lakh for Pharm.D",
     ],
   ],
+  // 2026-12-10 (GL6-407 J2): the fees post's "What we charge" heading names the fee; its source line pointed at an internal sheet.
+  // 2026-12-10 (GL6-407 J3): the government-colleges post refused a seat count. The university list (52 x 30 = 1,560, none
+  // government) and the Selection Committee seat matrix of 07-09-2026 (976 government-quota seats in 51 colleges) are dated facts.
+  "pharm-d-fees-what-six-years-actually-costs": [
+    [
+      "<h2>What we charge</h2>",
+      "<h2>What we charge: Pharm.D management-quota fees at JKKN, 2026-27</h2>",
+    ],
+    [
+      "<p><em>Source: JKKN facts master sheet, 30 July 2026, sourced to the college fee structure. The current notification on our </em>",
+      "<p><em>Source: JKKN fee structure 2026-27 (read 10.12.2026). The current notification on our </em>",
+    ],
+  ],
+  "pharm-d-government-colleges-tamil-nadu": [
+    [
+      "<p>We are not publishing a seat count, and the reason matters: <strong>the number changes every admission cycle</strong>, it is set by the counselling authority's seat matrix rather than by any permanent list, and a figure printed here would be wrong within a year. Our guide to <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\" href=\"https://pharmacy.jkkn.ac.in/blog/campus/where-the-official-pharm-d-college-list-comes-from/\">where the official college list comes from</a> sets out where to find the current one.</p>",
+      "<p><strong>How many Pharm D seats are there in Tamil Nadu?</strong> The Tamil Nadu Dr. M.G.R. Medical University's Pharm.D list for 2025-26 (dated 11.08.2026) has <strong>52 colleges with 30 sanctioned seats each &mdash; 1,560 seats</strong>, and none of the 52 is a government college. In 2026-27, round 1 of the Selection Committee's counselling offered <strong>976 government-quota Pharm.D seats</strong> in 51 of these self-financing colleges (seat matrix of 07-09-2026). Both numbers change every cycle, so check the current documents: the <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\" href=\"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/Pharm.D-Affl.Inst-11.08.2026.pdf\">university's Pharm.D list (PDF)</a> and the <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\" href=\"https://tnmedicalselection.net/Notification.aspx\">Selection Committee notifications</a>. Our guide to <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-blue-600 underline\" href=\"https://pharmacy.jkkn.ac.in/blog/campus/where-the-official-pharm-d-college-list-comes-from/\">where the official college list comes from</a> explains both.</p>",
+    ],
+    [
+      "<p>Yes, but very few compared with the number offering B.Pharm, so competition is high. The current list and seat count are in the counselling authority's seat matrix for that cycle rather than in any permanent published list.</p>",
+      "<p>Not on The Tamil Nadu Dr. M.G.R. Medical University's 2025-26 Pharm.D list: all 52 colleges on it are self-financing. Deemed and state universities admit on their own and are not on that list, so check each one directly. Government-quota seats do exist inside the self-financing colleges &mdash; 976 in round 1 of 2026-27, allotted by the Selection Committee.</p>",
+    ],
+    [
+      "<p>The number changes every admission cycle and is set by that cycle's seat matrix. No fixed figure is reliable, which is why the matrix rather than a listicle is the document to check before choice filling.</p>",
+      "<p>In 2026-27, round 1 of the Selection Committee's counselling offered 976 government-quota Pharm.D seats across 51 self-financing colleges (seat matrix of 07-09-2026). The number changes every cycle, so check that year's seat matrix before choice filling.</p>",
+    ],
+  ],
+};
+
+// Excerpt ("Quick Answer" box) and meta description, replaced only while MyJKKN still serves the old excerpt word for word.
+// The list API sends no content, so this check stands on the excerpt alone. Added 2026-12-10 (GL6-407 J2, J3).
+interface MetaFix {
+  oldExcerpt: string;
+  excerpt: string;
+  description: string;
+}
+
+const META_FIXES: Readonly<Record<string, MetaFix>> = {
+  "pharm-d-fees-what-six-years-actually-costs": {
+    oldExcerpt: "What six years of Pharm D actually costs — tuition, the items outside it, how quota changes the number, and the letter to send every college.",
+    excerpt: "At JKKN College of Pharmacy the 2026-27 Pharm.D management-quota fee is Rs 2,75,000 a year for a day scholar or Rs 3,25,000 with hostel. Government-quota fees are As Per Government Norm. Mess, transport and examination charges are extra. Below: what six years really cost and how quota changes the number.",
+    description: "Pharm.D fees 2026-27 at JKKN: Rs 2,75,000 a year (Rs 3,25,000 with hostel) in the management quota; government quota As Per Government Norm.",
+  },
+  "pharm-d-government-colleges-tamil-nadu": {
+    oldExcerpt: "Pharm D in a government college in Tamil Nadu — how the seats work, what genuinely differs from a private college, and how to check the current position.",
+    excerpt: "Tamil Nadu has 52 Pharm.D colleges on the university's 2025-26 list, 30 seats each (1,560 seats), and none of them is a government college. In 2026-27 round 1, 976 government-quota Pharm.D seats were offered in 51 of them. How those seats work, and what differs from a private college.",
+    description: "Pharm.D seats in Tamil Nadu: 52 colleges and 1,560 seats on the university's 2025-26 list, none government; 976 government-quota seats in 2026-27 round 1.",
+  },
 };
 
 // The B.Pharm admission guide had 33 unfinished notes, so the whole text is replaced while the old one is still served.
@@ -158,8 +206,13 @@ export function withFactCorrections<T extends Correctable>(post: T): T {
       seo: { ...post.seo, title: GUIDE_SEO_TITLE, description: GUIDE_SEO_DESCRIPTION },
     };
   }
+  const meta = META_FIXES[post.slug];
+  const fixed: T =
+    meta && post.excerpt === meta.oldExcerpt
+      ? { ...post, excerpt: meta.excerpt, seo: { ...post.seo, description: meta.description } }
+      : post;
   const rules = RULES[post.slug];
-  if (!rules) return post;
+  if (!rules) return fixed;
   // split/join, not replace(): a "$" in the new text must stay a plain character.
-  return { ...post, content: rules.reduce((text, [old, next]) => text.split(old).join(next), post.content) };
+  return { ...fixed, content: rules.reduce((text, [old, next]) => text.split(old).join(next), fixed.content) };
 }
