@@ -915,30 +915,31 @@ export default function BPharmacyPage() {
             <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200">
               <thead>
                 <tr className="bg-gradient-to-r from-[#0b6d41] to-[#0f8f56] text-white">
-                  <th className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-left font-bold">College Type</th>
-                  <th className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-left font-bold">Total Fees (4 Years)</th>
+                  <th className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-left font-bold">Seat type</th>
+                  <th className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-left font-bold">Fee (2026-27)</th>
                 </tr>
               </thead>
+              {/* 2026-12-10 (GL6-407 J4): the old rows printed "Private Colleges (Aided) Rs 2-4 lakh", "(Unaided) Rs 4-8 lakh"
+                  and "Deemed Rs 6-12 lakh" with no source, two "government" rows, and no JKKN figure - the same class of
+                  problem removed from /pharm-d/ on 2026-11-30. Now: the 2 government colleges on the university's 2026-27
+                  B.Pharm list, the government quota, and JKKN's own fee (pharmacy.jkkn.ac.in/fee-structure/, read
+                  10.12.2026). Government-quota fees stay "As Per Government Norm" (13.11.2026 rule). */}
               <tbody className="divide-y divide-gray-200">
                 <tr className="hover:bg-[#FBFBEE]">
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Government Colleges</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Government college (2 on the university&rsquo;s 2026-27 list: Madras Medical College, Chennai and Madurai Medical College, Madurai)</td>
                   <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">As Per Government Norm</td>
                 </tr>
                 <tr className="hover:bg-[#FBFBEE]">
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">State Government Colleges</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Government quota in a self-financing college (incl. JKKN)</td>
                   <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">As Per Government Norm</td>
                 </tr>
                 <tr className="hover:bg-[#FBFBEE]">
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Private Colleges (Aided)</td>
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">₹2,00,000 - ₹4,00,000</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Management quota at JKKN College of Pharmacy</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-[#0b6d41] font-semibold">₹1,40,000 a year &mdash; ₹5,60,000 tuition over 4 years (<a href="/fee-structure/" className="underline">fee structure</a>)</td>
                 </tr>
                 <tr className="hover:bg-[#FBFBEE]">
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Private Colleges (Unaided)</td>
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">₹4,00,000 - ₹8,00,000</td>
-                </tr>
-                <tr className="hover:bg-[#FBFBEE]">
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Deemed Universities</td>
-                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">₹6,00,000 - ₹12,00,000</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-800">Other private colleges and deemed universities</td>
+                  <td className="px-2 xs:px-3 sm:px-4 md:px-6 py-2 sm:py-3 md:py-4 text-gray-700">Set by each college &mdash; ask for the fee in writing</td>
                 </tr>
               </tbody>
             </table>
