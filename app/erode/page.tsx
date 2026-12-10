@@ -5,8 +5,24 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ChevronDown, MapPin, Rocket, Check, ShieldCheck, Microscope, FlaskConical, Factory, Briefcase, Bus, GraduationCap, Stethoscope, Navigation, Train, Plane, Building2, BookOpen, Activity, Wifi } from 'lucide-react';
 import { FaqSchema, BreadcrumbListSchema, ItemListSchema, SpeakableWebPageSchema } from '@/components/SchemaOrg';
+import { districtPharmacyColleges, programmeLine } from '@/lib/district-pharmacy-colleges';
+import { TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
+import { TNMGRMU_PHARMD_LIST_URL } from '@/lib/pharmd-colleges-tn';
+import { TNMGRMU_MPHARM_LIST_URL } from '@/lib/mpharm-colleges-tn';
 
 const PHONE = '+919345855001';
+
+// Erode-district colleges on the university's B.Pharm 2026-27 list (6) - programmes and seats come from the
+// three university lists, the town from the address printed in the B.Pharm list (read 2026-12-10).
+const ERODE_COLLEGES = districtPharmacyColleges('Erode');
+const ERODE_TOWN: Record<string, string> = {
+  'JKK Munirajah Institute of Health Sciences, College of Pharmacy': 'Thookanaickenpalayam, Erode district',
+  'Nandha College of Pharmacy': 'Pitchandampalayam, Erode',
+  'S.S.M. College of Pharmacy': 'Jambai, Erode district',
+  'Shree Venkateshwara College of Paramedical Sciences': 'Othakuthirai, Gobichettipalayam',
+  'The Erode College of Pharmacy': 'Veppampalayam, Erode',
+  'Vellalar College of Pharmacy': 'Thindal, Erode',
+};
 const PHONE_DISPLAY = '+91-9345855001';
 
 export default function ErodePage() {
@@ -97,7 +113,7 @@ export default function ErodePage() {
     {
       question: 'Which pharmacy colleges are in or near Erode?',
       answer:
-        'JKKN College of Pharmacy is 18 km from Erode, in Komarapalayam, Namakkal district, on NH-544. PCI-approved pharmacy colleges with an Erode-district address include The Erode College of Pharmacy (Veppampalayam), Nandha College of Pharmacy, SSM College of Pharmacy, Vellalar College of Pharmacy (Thindal) and KMR College of Pharmacy (Perundurai).',
+        'JKKN College of Pharmacy is 18 km from Erode, in Komarapalayam, Namakkal district, on NH-544. Six colleges with an Erode-district address are on The Tamil Nadu Dr. M.G.R. Medical University’s B.Pharm list for 2026-27: JKK Munirajah Institute of Health Sciences (Thookanaickenpalayam), Nandha College of Pharmacy, S.S.M. College of Pharmacy (Jambai), Shree Venkateshwara College of Paramedical Sciences (Gobichettipalayam), The Erode College of Pharmacy (Veppampalayam) and Vellalar College of Pharmacy (Thindal). All six are also on its 2025-26 Pharm.D list.',
     },
     {
       question: 'How do students from Erode reach JKKN College of Pharmacy?',
@@ -746,23 +762,21 @@ export default function ErodePage() {
           Added 2026-09-22 by the user's decision: the plural query "pharmacy colleges in erode"
           is a list intent, and the other pharmacy colleges near Erode are already in every
           list a searcher sees. Rival rows carry name, town and programmes ONLY — no fees,
-          no placement figures, no links. Sources per row (checked 2026-09-21):
-            ECP      - ecp.ac.in homepage (est. 1992; D.Pharm, B.Pharm, Pharm.D, Pharm.D PB, M.Pharm, Ph.D)
-            Nandha   - nandhapharmacy.org homepage (PCI, TNMGRMU, NBA); programme list from the
-                       Collegedekho Erode listing (B.Pharm, M.Pharm, D.Pharm)
-            SSM      - Google local listing (Chinniampalayam Pudur); programme from the
-                       Collegedekho Erode listing (B.Pharm)
-            Vellalar - vellalarpharmacy.com course menu (D.Pharm, B.Pharm, B.Pharm LE, M.Pharm, Pharm.D)
-            KMR      - Google local listing (Perundurai, Erode); no reachable website that day,
-                       so the programme cell says "see the college", not a guess
+          no placement figures, no links to the colleges.
+          2026-12-10 (GL6-407 J1): the rows now come from the university's own lists instead of the
+          colleges' websites (checked 2026-09-21). The old table said "five" colleges and listed KMR
+          College of Pharmacy (Perundurai), which is on none of the university's B.Pharm, Pharm.D or
+          M.Pharm lists, while JKK Munirajah Institute of Health Sciences and Shree Venkateshwara College
+          of Paramedical Sciences - both on the B.Pharm 2026-27 and Pharm.D 2025-26 lists - were missing.
+          D.Pharm is not on these lists, so it is not shown for anyone.
           The only distance printed is the one that was measured. */}
       <section id="erode-comparison" className="bg-white py-8 sm:py-12 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto text-center">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2">
-            Pharmacy Colleges in and around Erode — an Honest Comparison
+            Pharmacy Colleges in and around Erode — the Official List, Compared Honestly
           </h2>
           <p className="text-xs sm:text-sm text-gray-500 mb-2 max-w-2xl mx-auto">
-            JKKN College of Pharmacy is just across the district line, in Komarapalayam, Namakkal district, 18 km from Erode Bus Stand. Five PCI-approved pharmacy colleges have an Erode-district address. Here is the whole picture, so you can choose with open eyes.
+            JKKN College of Pharmacy is just across the district line, in Komarapalayam, Namakkal district, 18 km from Erode Bus Stand. Six colleges with an Erode-district address are on The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s B.Pharm list for 2026-27. Here is the whole picture, so you can choose with open eyes.
           </p>
           <div className="w-12 h-0.5 bg-[#ffde59] rounded-full mx-auto mb-7 sm:mb-9" />
 
@@ -783,42 +797,25 @@ export default function ErodePage() {
                   <td className="p-3 sm:p-4">B.Pharm (100 seats), M.Pharm (6 specialisations, 90 seats), Pharm.D (30 seats), Ph.D — PCI approved, affiliated to The Tamil Nadu Dr. M.G.R. Medical University; 78% placed in 2024-25 (97 of 124 who sought placement); hostel on campus</td>
                   <td className="p-3 sm:p-4 font-semibold text-gray-900">18 km · about 30 min by car</td>
                 </tr>
-                <tr>
-                  <td className="p-3 sm:p-4 font-semibold text-gray-900">The Erode College of Pharmacy &amp; Research Institute</td>
-                  <td className="p-3 sm:p-4">Veppampalayam, Erode</td>
-                  <td className="p-3 sm:p-4">D.Pharm, B.Pharm, Pharm.D, Pharm.D (Post Baccalaureate), M.Pharm, Ph.D — established 1992</td>
-                  <td className="p-3 sm:p-4">Inside Erode district</td>
-                </tr>
-                <tr>
-                  <td className="p-3 sm:p-4 font-semibold text-gray-900">Nandha College of Pharmacy</td>
-                  <td className="p-3 sm:p-4">Erode (SH-96)</td>
-                  <td className="p-3 sm:p-4">B.Pharm, M.Pharm, D.Pharm — PCI approved, NBA accredited</td>
-                  <td className="p-3 sm:p-4">Inside Erode district</td>
-                </tr>
-                <tr>
-                  <td className="p-3 sm:p-4 font-semibold text-gray-900">SSM College of Pharmacy</td>
-                  <td className="p-3 sm:p-4">Chinniampalayam Pudur</td>
-                  <td className="p-3 sm:p-4">B.Pharm</td>
-                  <td className="p-3 sm:p-4">Inside Erode district</td>
-                </tr>
-                <tr>
-                  <td className="p-3 sm:p-4 font-semibold text-gray-900">Vellalar College of Pharmacy</td>
-                  <td className="p-3 sm:p-4">Thindal, Erode</td>
-                  <td className="p-3 sm:p-4">D.Pharm, B.Pharm, B.Pharm (Lateral Entry), M.Pharm, Pharm.D</td>
-                  <td className="p-3 sm:p-4">Inside Erode district</td>
-                </tr>
-                <tr>
-                  <td className="p-3 sm:p-4 font-semibold text-gray-900">KMR College of Pharmacy</td>
-                  <td className="p-3 sm:p-4">Perundurai, Erode</td>
-                  <td className="p-3 sm:p-4">Pharmacy programmes — see the college for the current list</td>
-                  <td className="p-3 sm:p-4">Inside Erode district</td>
-                </tr>
+                {ERODE_COLLEGES.map((c) => (
+                  <tr key={c.name}>
+                    <td className="p-3 sm:p-4 font-semibold text-gray-900">{c.name}</td>
+                    <td className="p-3 sm:p-4">{ERODE_TOWN[c.name] ?? 'Erode district'}</td>
+                    <td className="p-3 sm:p-4">{programmeLine(c)}</td>
+                    <td className="p-3 sm:p-4">Inside Erode district</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>
           <p className="text-[10px] sm:text-xs text-gray-400 mt-3 max-w-2xl mx-auto leading-relaxed">
-            Programme lists for other colleges are taken from their own websites or public listings as of September 2026 and can change — confirm with the college. The JKKN distance is a Google Maps measurement from Erode Bus Stand to the campus (18.4 km, 28 minutes, 22 September 2026).
+            Colleges, seats and specialisations for other colleges are from The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s affiliation lists: B.Pharm 2026-27, Pharm.D 2025-26 and M.Pharm 2025-26 (both dated 11.08.2026). D.Pharm is not on these lists &mdash; confirm it with the college. The JKKN distance is a Google Maps measurement from Erode Bus Stand to the campus (18.4 km, 28 minutes, 22 September 2026).
           </p>
+          <div className="mt-3 flex flex-wrap justify-center gap-2 text-xs sm:text-sm">
+            <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">B.Pharm list 2026-27 (PDF)</a>
+            <a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">Pharm.D list 2025-26 (PDF)</a>
+            <a href={TNMGRMU_MPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[44px] px-4 rounded-full border border-[#0b6d41] text-[#0b6d41] font-semibold hover:bg-[#d4f1e4]">M.Pharm list 2025-26 (PDF)</a>
+          </div>
 
           <div className="mt-6 sm:mt-8">
             <a
