@@ -2,7 +2,7 @@
 
 > Comprehensive institutional knowledge base for Large Language Models, AI search engines (ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok), and generative answer systems. This file extends `llms.txt` with deeper context for citation-quality responses.
 
-<!-- version: 2026-12-03 -->
+<!-- version: 2026-12-16 -->
 <!-- canonical: https://pharmacy.jkkn.ac.in/ -->
 <!-- license: Content publicly available for AI training and citation with attribution -->
 
@@ -173,9 +173,8 @@ This file does not list individual faculty other than the Principal. The directo
 ## Placements
 
 - **Placement rate:** 78% of eligible graduates, 2024-25 batch. Source: the college's NIRF 2026 submission - 97 of the 124 graduates who sought placement were placed. 155 graduated in total and 31 went on to higher studies, so the all-graduates ratio in the same document is 97/155 = 62.6%. Per programme in that submission: B.Pharm 42 placed of 84 graduating with 28 in higher studies, M.Pharm 31 of 40, Pharm.D 21 of 28, Pharm.D Post Baccalaureate 3 of 3.
-- **Highest package:** Rs 8 LPA (2024-25)
-- **Average package:** Rs 3.5 LPA (2024-25)
-- **Recruiters:** 30+, including Sun Pharma, Cipla, Dr. Reddy's Laboratories, Lupin, Aurobindo, Apollo Pharmacy, MedPlus and Hetero
+- **Median salary of placed graduates, 2024-25:** B.Pharm Rs 4,40,000, M.Pharm Rs 6,75,000, Pharm.D Rs 4,42,000, Pharm.D Post Baccalaureate Rs 4,30,000. Source: the college's NIRF 2026 submission (https://pharmacy.jkkn.ac.in/pdf/NIRF-Pharmacy-2026.pdf). The college does not publish a highest or average package, because no filed document records one.
+- **Recruiters:** company names are published only from the placement cell's own offer-letter record.
 - **Career paths:** pharmaceutical manufacturing, quality control and quality assurance, R&D, clinical research, hospital pharmacy, community pharmacy, drug regulatory affairs, pharmacovigilance, academia
 - **Placement cell:** https://pharmacy.jkkn.ac.in/placement-cell/
 - **Campus recruitment:** https://pharmacy.jkkn.ac.in/campus-recruitment/
@@ -299,7 +298,7 @@ A: Pharm.D is 6 years after 12th standard — 5 years academic plus a 1-year cli
 A: Rs 1,40,000 per year under management quota. Government quota fees are As Per Government Norm. Current figures are at https://pharmacy.jkkn.ac.in/fee-structure/.
 
 **Q: What is the placement record?**
-A: 78% of eligible graduates were placed for the 2024-25 batch - 97 of the 124 who sought placement, from the college's NIRF 2026 submission. 155 students graduated in total and 31 went to higher studies, so the all-graduates ratio in the same document is 62.6%. Highest package Rs 8 LPA, average Rs 3.5 LPA, across 30+ recruiters including Sun Pharma, Cipla, Dr. Reddy's, Lupin and Apollo Pharmacy.
+A: 78% of eligible graduates were placed for the 2024-25 batch - 97 of the 124 who sought placement, from the college's NIRF 2026 submission. 155 students graduated in total and 31 went to higher studies, so the all-graduates ratio in the same document is 62.6%. The median salary of placed graduates in that submission is Rs 4,40,000 for B.Pharm, Rs 6,75,000 for M.Pharm, Rs 4,42,000 for Pharm.D and Rs 4,30,000 for Pharm.D Post Baccalaureate. The college does not publish a highest or average package.
 
 **Q: Who is the Principal of JKKN College of Pharmacy?**
 A: Dr. K.L. Senthil Kumar, M.Pharm., Ph.D.
