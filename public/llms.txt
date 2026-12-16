@@ -2,7 +2,7 @@
 
 > JKKN College of Pharmacy is a Pharmacy Council of India (PCI) approved and NAAC A Grade accredited pharmacy institution in Komarapalayam, Namakkal District, Tamil Nadu, India. Established in 1985, it is affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai, and is part of JKK Nattraja Educational Institutions (JKKN Institutions) — a multi-disciplinary educational group founded in 1952 with 74+ years of excellence.
 
-<!-- version: 2026-12-03 -->
+<!-- version: 2026-12-16 -->
 
 ## Detailed Reference
 
@@ -90,9 +90,8 @@
 ## Placement Highlights
 
 - Placement Rate: 78% of eligible graduates, 2024-25 batch. Source: the college's NIRF 2026 submission - 97 of the 124 graduates who sought placement were placed. 155 students graduated in total and 31 went on to higher studies, so the all-graduates ratio in the same document is 97/155 = 62.6%.
-- Top Recruiters: Sun Pharma, Cipla, Dr. Reddy's, Lupin, Aurobindo, Apollo Pharmacy, MedPlus, Hetero
-- Average Package: Rs 3.5 LPA (2024-25)
-- Highest Package: Rs 8 LPA (2024-25)
+- Median Salary of Placed Graduates, 2024-25: B.Pharm Rs 4,40,000, M.Pharm Rs 6,75,000, Pharm.D Rs 4,42,000, Pharm.D Post Baccalaureate Rs 4,30,000. Source: the college's NIRF 2026 submission (https://pharmacy.jkkn.ac.in/pdf/NIRF-Pharmacy-2026.pdf). The college does not publish a highest or average package, because no filed document records one.
+- Recruiters: company names are published only from the placement cell's own offer-letter record.
 - Career Paths: Pharmaceutical manufacturing, quality control, R&D, clinical research, hospital pharmacy, community pharmacy, drug regulatory affairs, pharmacovigilance
 
 ## Campus Facilities
