@@ -78,6 +78,19 @@ const pageNameMap: Record<string, string> = {
   // Blog
   'blog': 'Blog',
   'campus': 'Campus News',
+  // Posts whose URL carries 2026: without a name here the crumb is built from the slug and shows the old year.
+  'bpharm-admission-in-tamil-nadu-2026-eligibility-counseling-college-selection-guide': 'B.Pharm Admission in Tamil Nadu 2027',
+  'bpharm-course-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'B.Pharm Course at JKKN: Guide for 2027 Admissions',
+  'bpharm-vs-pharmd-which-to-choose-2026': 'B.Pharm vs Pharm.D',
+  'mpharm-in-pharmaceutical-analysis-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'M.Pharm Pharmaceutical Analysis: Guide for 2027 Admissions',
+  'mpharm-in-pharmaceutical-chemistry-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'M.Pharm Pharmaceutical Chemistry: Guide for 2027 Admissions',
+  'mpharm-in-pharmaceutics-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'M.Pharm Pharmaceutics: Guide for 2027 Admissions',
+  'mpharm-in-pharmacology-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'M.Pharm Pharmacology: Guide for 2027 Admissions',
+  'mpharm-in-pharmacy-practice-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'M.Pharm Pharmacy Practice: Guide for 2027 Admissions',
+  'pharmacy-courses-after-12th-in-india-eligibility-fees-duration-career-scope-2026': 'Pharmacy Courses After 12th in India',
+  'pharmd-counselling-tamil-nadu-2026-guide': 'Pharm.D Counselling 2027 in Tamil Nadu',
+  'pharmd-course-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': 'Pharm.D Course at JKKN: Guide for 2027 Admissions',
+  'pharmd-salary-career-scope-india-2026': 'Pharm.D Salary and Career Scope in India',
 
   // Other pages
   'naac': 'NAAC',

@@ -5,6 +5,8 @@
  * A pair whose old text is no longer in the post simply does nothing. Dates: Tamil Nadu Selection Committee
  * notices for 2026-27 (also on /admissions/m.pharm, /admissions/pharm.d and /admissions/b.pharm).
  * Fees, prospectus rules, NIRF figures and source dates stay 2026.
+ * Also here: two dead blog links, and the wrong admission route (TNEA, "TNPHARMA CET") - B.Pharm and Pharm.D
+ * government-quota seats go through the Selection Committee on +2 marks, with no entrance exam (prospectuses 2026-27).
  */
 type Pair = readonly [from: string, to: string];
 
@@ -63,6 +65,9 @@ export const ADMISSION_YEAR_FIXES: Readonly<Record<string, readonly Pair[]>> = {
   'bpharm-course-at-jkkn-college-of-pharmacy-complete-guide-for-2026-admissions': [
     ['Complete Guide for 2026', 'Complete Guide for 2027'],
     ['Smart Career Choice in 2026', 'Smart Career Choice in 2027'],
+    ['Admission through TNEA counselling', 'Admission through Selection Committee counselling'],
+    ['Attend TNEA counselling', 'Attend Selection Committee counselling'],
+    ['through TNEA counselling or Management', 'through Selection Committee counselling or Management'],
     ['B.Pharm at JKKN for the 2026-27 academic year', 'B.Pharm at JKKN for the 2027-28 academic year'],
     ['Fee Structure 2026<', 'Fee Structure 2026-27<'],
     ['fee structure at JKKN for 2026?', 'fee structure at JKKN for 2026-27?'],
@@ -77,18 +82,30 @@ export const ADMISSION_YEAR_FIXES: Readonly<Record<string, readonly Pair[]>> = {
     ['Should You Choose in 2026?', 'Should You Choose in 2027?'],
     ['A clear 2026 decision guide', 'A clear 2027 decision guide'],
     ['counselling in Tamil Nadu for 2026?', 'counselling in Tamil Nadu for 2027?'],
+    ['Pharm.D course guide for 2026 admissions', 'Pharm.D course guide for 2027 admissions'],
+    ['B.Pharm admission in Tamil Nadu 2026 —', 'B.Pharm admission in Tamil Nadu 2027 —'],
+    ['/blog/campus/best-pharmacy-colleges-tamil-nadu/', '/blog/best-pharmacy-colleges-tamil-nadu/'],
   ],
   'bpharm-admission-in-tamil-nadu-2026-eligibility-counseling-college-selection-guide': [
     ['B.Pharm Admission in Tamil Nadu 2026:', 'B.Pharm Admission in Tamil Nadu 2027:'],
   ],
   'pharmacy-courses-after-12th-in-india-eligibility-fees-duration-career-scope-2026': [
     ['Career Scope (2026)', 'Career Scope (2027)'],
+    [
+      '<p>Tamil Nadu (TNPHARMA CET)</p></td><td colspan="1" rowspan="1"><p>B.Pharm, Pharm.D</p></td><td colspan="1" rowspan="1"><p>Tamil Nadu Professional Courses Counselling / Anna University</p></td><td colspan="1" rowspan="1"><p>May–June 2026</p>',
+      '<p>Tamil Nadu (no entrance exam)</p></td><td colspan="1" rowspan="1"><p>B.Pharm, Pharm.D</p></td><td colspan="1" rowspan="1"><p>Selection Committee, Directorate of Medical Education and Research</p></td><td colspan="1" rowspan="1"><p>Ranked on +2 marks</p>',
+    ],
+    ['are handled through the Tamil Nadu Professional Courses Counselling process under the direction of the Directorate of Medical Education (DME)', 'are handled through the Selection Committee, Directorate of Medical Education and Research'],
+    ['Students need to register for Tamil Nadu Engineering Admissions / Medical Admissions counseling portal and select pharmacy as their preferred course stream.', 'Students register on tnmedicalselection.net for government-quota seats.'],
     ['Pharmacy Admission Process 2026', 'Pharmacy Admission Process 2027'],
     ['Pharmacy Admissions in Tamil Nadu (2026)', 'Pharmacy Admissions in Tamil Nadu (2027)'],
-    ['>May–June 2026<', '>May–June<'],
     ['>February–March 2026<', '>February–March<'],
     ['>April–May 2026<', '>April–May<'],
     ['>June–August 2026<', '>June–August<'],
+  ],
+  'gpat-and-m-pharm-entrance-routes': [['/blog/campus/phd-in-pharmacy-india-what-the-routes-are/', '/phd/']],
+  'how-to-choose-pharmd-college-tamil-nadu-checklist': [
+    ['/blog/campus/best-pharmacy-colleges-tamil-nadu/', '/blog/best-pharmacy-colleges-tamil-nadu/'],
   ],
 };
 
