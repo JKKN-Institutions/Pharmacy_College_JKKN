@@ -1,3 +1,6 @@
+// 2027 is the floor (user's choice, 2026-12-23); later years follow the build date.
+const COPYRIGHT_YEAR = Math.max(2027, new Date().getFullYear());
+
 export default function Footer() {
   return (
     <footer className="bg-[#085032] text-white pt-8 pb-20 lg:py-10 relative">
@@ -214,7 +217,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="mt-4 sm:mt-5 pt-3 sm:pt-4 border-t border-white/20 text-center">
-          <p className="text-[10px] xs:text-xs">&copy; 2026 JKKN College of Pharmacy. All rights reserved.</p>
+          <p className="text-[10px] xs:text-xs" suppressHydrationWarning>&copy; {COPYRIGHT_YEAR} JKKN College of Pharmacy. All rights reserved.</p>
         </div>
       </div>
     </footer>
