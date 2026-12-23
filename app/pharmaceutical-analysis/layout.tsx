@@ -4,7 +4,7 @@ import { CourseSchema, SpeakableWebPageSchema, FaqSchema } from '@/components/Sc
 
 export const metadata: Metadata = {
   title: 'Pharmaceutical Courses in Tamilnadu | JKKN Pharmacy College',
-  description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admissions Open 2026-27!',
+  description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admission 2027-28!',
   keywords: [
     'pharmaceutical courses in tamilnadu',
     'pharmaceutical colleges in tamilnadu',
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Pharmaceutical Courses in Tamilnadu | JKKN Pharmacy College',
-    description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admissions Open 2026-27!',
+    description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admission 2027-28!',
     url: 'https://pharmacy.jkkn.ac.in/pharmaceutical-analysis/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Pharmaceutical Courses in Tamilnadu | JKKN Pharmacy College',
-    description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admissions Open 2026-27!',
+    description: 'Explore pharmaceutical courses in Tamilnadu at JKKN. M.Pharm Pharmaceutical Analysis — HPLC, GC-MS & quality control training. Admission 2027-28!',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

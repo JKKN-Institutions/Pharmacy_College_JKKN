@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     'jkkn pharmacy namakkal',
     'pci approved pharmacy college namakkal',
     'naac pharmacy college namakkal',
-    'pharmacy admission namakkal 2026',
+    'pharmacy admission namakkal 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/namakkal/',
   },
   openGraph: {
     title: 'Pharmacy Colleges in Namakkal District | JKKN, Komarapalayam',
-    description: 'PCI-approved, NAAC-accredited (A) pharmacy college in Namakkal district (Komarapalayam). B.Pharm, M.Pharm & Pharm.D with 78% placements (2024-25). Admissions open 2026-27.',
+    description: 'PCI-approved, NAAC-accredited (A) pharmacy college in Namakkal district (Komarapalayam). B.Pharm, M.Pharm & Pharm.D with 78% placements (2024-25). Admission 2027-28.',
     url: 'https://pharmacy.jkkn.ac.in/namakkal/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',

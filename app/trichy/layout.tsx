@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Trichy 2026 — Admission Open | JKKN',
+  title: 'Pharmacy College near Trichy — Admission 2027-28 | JKKN',
   description: 'Pharmacy college near Trichy: JKKN College of Pharmacy, 149 km from Trichy. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy college near trichy',
@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     'pharmacy college with hostel trichy',
     'jkkn pharmacy trichy',
     'residential pharmacy college tamil nadu',
-    'pharmacy admission trichy 2026',
+    'pharmacy admission trichy 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/trichy/',
   },
   openGraph: {
-    title: 'Pharmacy College near Trichy 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Trichy — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Trichy: JKKN College of Pharmacy, 149 km from Trichy. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/trichy/',
     siteName: 'JKKN College of Pharmacy',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Trichy 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Trichy — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Trichy: JKKN College of Pharmacy, 149 km from Trichy. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

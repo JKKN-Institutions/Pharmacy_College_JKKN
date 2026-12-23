@@ -70,7 +70,7 @@ export default function PharmDPage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            DOCTORAL PROGRAMME 2027-28
           </div>
           <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mb-4">Pharm.D Colleges in Tamil Nadu &mdash; JKKN College of Pharmacy</h1>
           <p className="text-xs sm:text-sm">Doctor of Pharmacy • PCI Approved • Tamil Nadu Dr. M.G.R. Medical University • Komarapalayam, Namakkal</p>
@@ -1957,7 +1957,7 @@ export default function PharmDPage() {
           <span className="font-semibold">Pharm.D application dates for Tamil Nadu 2026-27</span> are
           published and kept current on our{' '}
           <Link href="/admissions/pharm.d" className="font-bold text-[#0b6d41] underline">
-            Pharm.D Admission 2026 page
+            Pharm.D Admission 2027-28 page
           </Link>
           . That page is the single source for the application window, the counselling schedule and
           the documents required. The summary below is an overview only.
@@ -2061,7 +2061,7 @@ export default function PharmDPage() {
         <div className="bg-gradient-to-br from-[#FBFBEE] to-[#0f8f56] rounded-xl p-6 border-l-4 border-[#0f8f56]">
           <h3 className="text-base md:text-lg lg:text-xl font-bold text-[#032816] mb-4 flex items-center">
             <Calendar className="w-8 h-8 mr-3 text-[#0b6d41]" />
-            Important Dates for Pharm.D Admission 2026
+            Important Dates for Pharm.D Admission (2026-27, for reference)
           </h3>
 
           <div className="overflow-x-auto">
@@ -3114,7 +3114,7 @@ export default function PharmDPage() {
           <p className="text-lg text-white mb-4">Join the Pharm.D programme at JKKN College of Pharmacy and become a clinical pharmacy professional.</p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharm-d" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] font-bold text-base px-12 py-4 rounded-full hover:bg-[#FBFBEE] focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2 transition-colors shadow-lg inline-block">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply for Pharm.D Admission 2026</span>
+            <span className="hidden lg:inline">Enquire for Pharm.D Admission 2027-28</span>
           </a>
           <p className="mt-6 text-white text-xs">PCI Approved | TN Selection Committee Counselling | Hospital Partnerships | Clinical Training Excellence</p>
         </div>
@@ -3195,7 +3195,7 @@ export default function PharmDPage() {
             </div>
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharm-d" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] font-bold text-base px-10 py-4 rounded-full hover:bg-[#FBFBEE] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#0b6d41] transition-colors shadow-lg inline-block">
               <span className="sm:hidden">Apply Now</span>
-              <span className="hidden sm:inline">Apply for Pharm.D Admission 2026</span>
+              <span className="hidden sm:inline">Enquire for Pharm.D Admission 2027-28</span>
             </a>
             <a href="/pdf/brochure.pdf" download className="bg-[#ffde59] text-[#032816] font-bold text-base px-10 py-4 rounded-full hover:bg-[#e6c64d] focus:outline-none focus:ring-2 focus:ring-[#0f8f56] focus:ring-offset-2 focus:ring-offset-[#0b6d41] transition-colors shadow-lg">
               Download Brochure

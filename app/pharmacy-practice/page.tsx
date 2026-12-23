@@ -68,9 +68,9 @@ export default function PharmacyPracticePage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            POSTGRADUATE PROGRAMME 2027-28
           </div>
-          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmacy Practice 2026</h1>
+          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmacy Practice 2027-28</h1>
           <p className="text-xs sm:text-sm">Master Clinical Pharmacy & Patient Care for Healthcare Excellence</p>
         </div>
       </div>
@@ -1369,7 +1369,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">3</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Examination / Alternative Entrance (January-February 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Examination / Alternative Entrance</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Appear for GPAT or state-level entrance exams. Focus on Pharmacology and Pharmacy Practice topics. Alternatively, apply directly to colleges accepting B.Pharm marks.</p>
               </div>
             </div>
@@ -1380,7 +1380,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">4</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Result Declaration & College Research (March-May 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Result Declaration & College Research</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Check GPAT results. Research M.Pharm Pharmacy Practice programmes. <span className="font-bold text-[#0b6d41]">Critical:</span> Verify hospital partnerships for clinical rotations. Visit colleges to check if they have active clinical pharmacy departments in affiliated hospitals.</p>
               </div>
             </div>
@@ -1391,7 +1391,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">5</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Counselling & College Selection (May-July 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Counselling & College Selection</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Register for counselling (state-level). Submit preferences with Pharmacy Practice specialisation. Prioritize colleges with strong hospital networks. Accept seat allotment and pay fees.</p>
               </div>
             </div>
@@ -1402,7 +1402,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">6</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Document Verification & Admission (July-August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Document Verification & Admission</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Submit original documents (B.Pharm degree, mark sheets, GPAT scorecard). Complete admission formalities. Sign hospital rotation agreements. Apply for GPAT scholarship if eligible.</p>
               </div>
             </div>
@@ -1413,7 +1413,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">7</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Classes & Clinical Training Begins (August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Classes & Clinical Training Begins</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Attend orientation. Start learning in the learning studio. Prepare for clinical rotations. Learn medical terminology and patient communication skills. Get introduced to hospital preceptors.</p>
               </div>
             </div>
@@ -1867,7 +1867,7 @@ export default function PharmacyPracticePage() {
           <p className="text-white text-xs sm:text-sm mb-8 mt-8">Enrol in the M.Pharm Pharmacy Practice programme at JKKN College of Pharmacy and become a clinical pharmacy professional!</p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmacy-practice" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] px-8 py-4 rounded-full text-xs sm:text-sm font-bold hover:bg-gray-100 transition-colors shadow-lg inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
           </a>
           <p className="text-white text-[10px] xs:text-xs sm:text-sm mt-6">PCI Approved | Hospital Partnerships | Clinical Training | NAAC Accredited (A)</p>
         </div>

@@ -69,10 +69,10 @@ export default function BPharmacyPage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            UNDERGRADUATE PROGRAMME 2027-28
           </div>
           <h1 className="text-base xs:text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mb-3">
-            Bachelor of Pharmacy (B.Pharm) Course 2026
+            Bachelor of Pharmacy (B.Pharm) Course 2027-28
           </h1>
           <p className="text-[9px] xs:text-[10px] sm:text-xs text-[#032816]">
             Complete Guide to PCI-Approved 4-Year Undergraduate Pharmacy Degree in India
@@ -1482,7 +1482,7 @@ export default function BPharmacyPage() {
             </div>
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=b-pharmacy" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] px-8 py-4 rounded-full text-[10px] sm:text-sm font-bold hover:bg-[#FBFBEE] transition-all shadow-lg inline-block">
               <span className="lg:hidden">Apply Now</span>
-              <span className="hidden lg:inline">Apply Now for B.Pharm 2026</span>
+              <span className="hidden lg:inline">Enquire for B.Pharm 2027-28</span>
             </a>
             <p className="mt-6 text-xs sm:text-sm">Admission Open | Limited Seats Available | PCI Approved</p>
           </div>

@@ -23,6 +23,7 @@ import {
 } from 'lucide-react'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/pharmacy-programmes";
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function PharmDAdmissionPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null)
@@ -241,6 +242,7 @@ export default function PharmDAdmissionPage() {
               <IndianRupee className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
               Fee Structure 2026-27
             </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mb-4">{NEXT_YEAR_FEE_NOTE}</p>
 
             <div className="overflow-x-auto w-full px-4 sm:px-0 -mx-4 sm:mx-0">
               <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200 text-[10px] sm:text-xs md:text-sm">

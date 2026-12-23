@@ -199,7 +199,7 @@ export default function PlacementsPage() {
             className="inline-flex items-center gap-2 bg-[#ffde59] px-4 sm:px-6 py-1.5 sm:py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-4 sm:mb-6"
           >
             <Briefcase className="w-3 h-3 sm:w-4 sm:h-4" />
-            PLACEMENTS 2026
+            PLACEMENTS
           </motion.div>
 
           <motion.h1
@@ -553,7 +553,7 @@ export default function PlacementsPage() {
               </h2>
               <p className="text-xs sm:text-sm md:text-base text-[#d4f1e4] mb-6 sm:mb-8 max-w-2xl mx-auto leading-relaxed">
                 Join the 78% of placement-seeking graduates placed in 2024-25. Apply for B.Pharm, M.Pharm, or Pharm.D programmes
-                for the 2026-27 academic session, or connect with our Placement Cell for more details.
+                for the 2027-28 academic session, or connect with our Placement Cell for more details.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
@@ -564,7 +564,7 @@ export default function PlacementsPage() {
                   className="inline-flex items-center justify-center gap-2 bg-white text-[#0b6d41] font-semibold px-6 sm:px-8 py-3 sm:py-3.5 rounded-full text-sm sm:text-base hover:bg-gray-100 transition-colors"
                 >
                   <GraduationCap className="w-4 h-4 sm:w-5 sm:h-5" />
-                  Apply Now — 2026-27
+                  Enquire for 2027-28
                 </a>
                 <a
                   href="tel:+919345855001"

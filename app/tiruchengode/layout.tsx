@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Tiruchengode 2026 — Admission Open | JKKN',
+  title: 'Pharmacy College near Tiruchengode — Admission 2027-28 | JKKN',
   description: 'Pharmacy college near Tiruchengode: JKKN College of Pharmacy, 26 km from Tiruchengode. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy college near tiruchengode',
@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     'pharmacy colleges in namakkal district',
     'jkkn pharmacy tiruchengode',
     'pci approved pharmacy college namakkal',
-    'pharmacy admission tiruchengode 2026',
+    'pharmacy admission tiruchengode 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/tiruchengode/',
   },
   openGraph: {
-    title: 'Pharmacy College near Tiruchengode 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Tiruchengode — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Tiruchengode: JKKN College of Pharmacy, 26 km from Tiruchengode. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/tiruchengode/',
     siteName: 'JKKN College of Pharmacy',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Tiruchengode 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Tiruchengode — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Tiruchengode: JKKN College of Pharmacy, 26 km from Tiruchengode. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

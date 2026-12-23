@@ -4,7 +4,7 @@ import { CourseSchema, SpeakableWebPageSchema, FaqSchema } from '@/components/Sc
 
 export const metadata: Metadata = {
   title: 'Pharmaceutical Chemistry Colleges in Tamilnadu | JKKN',
-  description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admissions 2026-27!',
+  description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admission 2027-28!',
   keywords: [
     'pharmaceutical chemistry colleges in tamilnadu',
     'pharmaceutical courses in tamilnadu',
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Pharmaceutical Chemistry Colleges in Tamilnadu | JKKN',
-    description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admissions 2026-27!',
+    description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admission 2027-28!',
     url: 'https://pharmacy.jkkn.ac.in/pharmaceutical-chemistry/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Pharmaceutical Chemistry Colleges in Tamilnadu | JKKN',
-    description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admissions 2026-27!',
+    description: 'Explore pharmaceutical chemistry colleges in Tamilnadu. JKKN offers M.Pharm in Pharmaceutical Chemistry — drug design & research labs. Admission 2027-28!',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

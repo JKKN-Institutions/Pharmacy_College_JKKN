@@ -77,7 +77,7 @@ export default function TiruppurPage() {
     {
       question: 'How can I apply for admission at JKKN Pharmacy?',
       answer:
-        'Learners from Tiruppur can apply online at jkkn.ai/apply/jkkn-admission-2026 or visit the campus at Komarapalayam directly. Admissions for 2026-27 are currently open for all three pharmacy programmes. Contact the admission office at +91-9345855001 for guidance.',
+        'Learners from Tiruppur can apply online at jkkn.ai/apply/jkkn-admission-2026 or visit the campus at Komarapalayam directly. Enquiries for 2027-28 are open for all three pharmacy programmes. Contact the admission office at +91-9345855001 for guidance.',
     },
   ];
 
@@ -124,7 +124,7 @@ export default function TiruppurPage() {
         <div className="max-w-5xl mx-auto flex items-center justify-center gap-2 sm:gap-6 flex-wrap">
           <div className="flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-[#ffde59] inline-block animate-pulse" />
-            <span className="text-[10px] sm:text-xs font-medium">Admissions Open 2026-27</span>
+            <span className="text-[10px] sm:text-xs font-medium">Admissions 2027-28</span>
           </div>
           <div className="flex items-center gap-2">
             <a
@@ -192,7 +192,7 @@ export default function TiruppurPage() {
               rel="noopener noreferrer"
               className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full transition-all duration-300 text-xs sm:text-sm"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href={`tel:${PHONE}`}

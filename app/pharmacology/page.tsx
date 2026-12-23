@@ -68,9 +68,9 @@ export default function PharmacologyPage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            POSTGRADUATE PROGRAMME 2027-28
           </div>
-          <h1 className="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">M.Pharm in Pharmacology 2026</h1>
+          <h1 className="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">M.Pharm in Pharmacology 2027-28</h1>
           <p className="text-xs sm:text-sm">Master Drug Action, Toxicology & Preclinical Research</p>
         </div>
       </div>
@@ -1561,7 +1561,7 @@ export default function PharmacologyPage() {
           <p className="text-xs sm:text-sm mb-8">Enrol in the M.Pharm Pharmacology programme at JKKN College of Pharmacy and become a pharmaceutical research scientist!</p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmacology" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] font-bold text-xs sm:text-sm px-10 py-4 rounded-full hover:bg-gray-100 transition-colors shadow-lg inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
           </a>
           <p className="mt-6 text-[10px] xs:text-xs sm:text-sm">PCI Approved | CPCSEA Registered Animal House | Experienced Research Senior Learners | NAAC Accredited (A)</p>
         </div>

@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Dharmapuri 2026 — Admission Open | JKKN',
+  title: 'Pharmacy College near Dharmapuri — Admission 2027-28 | JKKN',
   description: 'Pharmacy college near Dharmapuri: JKKN College of Pharmacy, 110 km from Dharmapuri. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy college near dharmapuri',
@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     'pharmacy college with hostel dharmapuri',
     'jkkn pharmacy dharmapuri',
     'pci approved pharmacy college near dharmapuri',
-    'pharmacy admission dharmapuri 2026',
+    'pharmacy admission dharmapuri 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/dharmapuri/',
   },
   openGraph: {
-    title: 'Pharmacy College near Dharmapuri 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Dharmapuri — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Dharmapuri: JKKN College of Pharmacy, 110 km from Dharmapuri. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/dharmapuri/',
     siteName: 'JKKN College of Pharmacy',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Dharmapuri 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Dharmapuri — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Dharmapuri: JKKN College of Pharmacy, 110 km from Dharmapuri. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

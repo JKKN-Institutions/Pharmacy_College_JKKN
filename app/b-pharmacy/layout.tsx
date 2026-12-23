@@ -56,8 +56,8 @@ const courseSchema = {
 
 
 export const metadata: Metadata = {
-  title: 'B.Pharm Course Details 2026: Eligibility, Fees, Scope | JKKN',
-  description: 'B.Pharm course details for 2026-27: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
+  title: 'B.Pharm Course Details 2027: Eligibility, Fees, Scope | JKKN',
+  description: 'B.Pharm course details for 2027-28: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
   keywords: [
     'best b pharm colleges in tamilnadu',
     'b pharm colleges in tamilnadu',
@@ -83,8 +83,8 @@ export const metadata: Metadata = {
     canonical: 'https://pharmacy.jkkn.ac.in/b-pharmacy/',
   },
   openGraph: {
-    title: 'B.Pharm Course Details 2026: Eligibility, Fees, Scope | JKKN',
-    description: 'B.Pharm course details for 2026-27: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
+    title: 'B.Pharm Course Details 2027: Eligibility, Fees, Scope | JKKN',
+    description: 'B.Pharm course details for 2027-28: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
     url: 'https://pharmacy.jkkn.ac.in/b-pharmacy/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -100,8 +100,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'B.Pharm Course Details 2026: Eligibility, Fees, Scope | JKKN',
-    description: 'B.Pharm course details for 2026-27: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
+    title: 'B.Pharm Course Details 2027: Eligibility, Fees, Scope | JKKN',
+    description: 'B.Pharm course details for 2027-28: the 4-year PCI-approved programme at JKKN College of Pharmacy, Komarapalayam - 100 seats, TNMGRMU affiliation, eligibility, fees, syllabus and careers.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

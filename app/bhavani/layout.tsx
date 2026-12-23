@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Bhavani 2026 — Admission Open | JKKN',
+  title: 'Pharmacy College near Bhavani — Admission 2027-28 | JKKN',
   description: 'Pharmacy college near Bhavani: JKKN College of Pharmacy, 8 km from Bhavani. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy college near bhavani',
@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     'pharmacy colleges in erode district',
     'jkkn pharmacy bhavani',
     'pci approved pharmacy college komarapalayam',
-    'pharmacy admission bhavani 2026',
+    'pharmacy admission bhavani 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/bhavani/',
   },
   openGraph: {
-    title: 'Pharmacy College near Bhavani 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Bhavani — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Bhavani: JKKN College of Pharmacy, 8 km from Bhavani. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/bhavani/',
     siteName: 'JKKN College of Pharmacy',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Bhavani 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Bhavani — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Bhavani: JKKN College of Pharmacy, 8 km from Bhavani. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

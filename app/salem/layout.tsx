@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'pharm d college salem',
     'jkkn pharmacy salem',
     'pci approved pharmacy college salem',
-    'pharmacy admission salem 2026',
+    'pharmacy admission salem 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/salem/',

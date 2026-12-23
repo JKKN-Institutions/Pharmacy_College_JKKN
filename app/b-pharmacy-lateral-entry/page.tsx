@@ -550,7 +550,7 @@ export default function BPharmLateralEntryPage() {
           <div className="flex items-center gap-3 mb-6">
             <CheckCircle className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10" />
             <h2 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold text-[#0b6d41]">
-              Eligibility Criteria - B.Pharm Admission 2026
+              Eligibility Criteria - B.Pharm Admission 2027-28
             </h2>
           </div>
           <div className="border-t-4 border-[#0f8f56] mb-8"></div>
@@ -1580,7 +1580,7 @@ export default function BPharmLateralEntryPage() {
           <div className="flex items-center gap-3 mb-6">
             <FileText className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10" />
             <h2 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold text-[#0b6d41]">
-              Admission Process - B.Pharm 2026
+              Admission Process - B.Pharm 2027-28
             </h2>
           </div>
           <div className="border-t-4 border-[#0f8f56] mb-8"></div>
@@ -2216,7 +2216,7 @@ export default function BPharmLateralEntryPage() {
           </p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=b-pharmacy-lateral-entry" target="_blank" rel="noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold text-xs sm:text-sm px-8 py-4 rounded-full transition-colors inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply for B.Pharm Admission 2026</span>
+            <span className="hidden lg:inline">Enquire for B.Pharm Admission 2027-28</span>
           </a>
           <div className="mt-8 space-y-2">
             <p className="text-xs sm:text-sm">

@@ -121,7 +121,7 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="inline-block px-8 sm:px-10 py-3 sm:py-4 bg-[#ffde59] text-[#032816] font-semibold text-sm sm:text-base rounded-lg hover:bg-[#e6c64d] focus:outline-none focus:ring-2 focus:ring-[#0f8f56] focus:ring-offset-2 transition-colors"
                 >
-                  Online Admissions 2026 - 2027
+                  Online Admissions 2027-28
                 </a>
               </div>
             </div>

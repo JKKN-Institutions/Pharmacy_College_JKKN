@@ -12,6 +12,7 @@ import EventsSection from '@/components/EventsSection'
 import HomepagePopup from '@/components/HomepagePopup'
 import EnquiryButton from '@/components/lead/EnquiryButton'
 import PharmacyEnquiryForm from '@/components/lead/PharmacyEnquiryForm'
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function Home() {
   useEffect(() => {
@@ -992,7 +993,7 @@ export default function Home() {
           {/* Hero Section */}
           <div className="text-center mb-6 sm:mb-8">
             <p className="text-[10px] xs:text-xs sm:text-sm font-bold text-[#0b6d41] uppercase tracking-wider mb-2 sm:mb-3">
-              Admissions 2026-27
+              Admissions 2027-28
             </p>
             <h2 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold text-[#0b6d41] mb-3 sm:mb-4 leading-tight">
               Begin Your Pharmaceutical Journey at JKKN
@@ -1263,7 +1264,7 @@ export default function Home() {
       <section className="py-10 sm:py-14 px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20 bg-white" aria-label="Fee Structure">
         <div className="max-w-[1200px] mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0b6d41] mb-2">Fee Structure — JKKN College of Pharmacy 2026–27</h2>
-          <p className="text-sm sm:text-base text-gray-600 mb-6">Annual and total fee details for all pharmacy programs at JKKN College of Pharmacy, Komarapalayam, Tamil Nadu.</p>
+          <p className="text-sm sm:text-base text-gray-600 mb-6">Annual and total fee details for all pharmacy programs at JKKN College of Pharmacy, Komarapalayam, Tamil Nadu. {NEXT_YEAR_FEE_NOTE}</p>
           <div style={{ overflowX: 'auto' }}>
             <table className="w-full border-collapse text-sm sm:text-base" style={{ minWidth: '500px' }}>
               <caption className="text-left text-xs text-gray-500 mb-2 caption-bottom mt-2">Table 3: Fee structure for B.Pharm, Pharm.D, and M.Pharm programs at JKKN College of Pharmacy</caption>

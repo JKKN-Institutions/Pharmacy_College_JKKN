@@ -142,7 +142,7 @@ export default function NamakkalPage() {
     {
       question: 'How can a student from Namakkal apply to JKKN College of Pharmacy?',
       answer:
-        'Apply online at jkkn.ai/apply/jkkn-admission-2026 or visit the campus at Komarapalayam. Admissions for 2026-27 are open for B.Pharm, M.Pharm and Pharm.D. The admission office is on +91-9345855001.',
+        'Apply online at jkkn.ai/apply/jkkn-admission-2026 or visit the campus at Komarapalayam. Enquiries for 2027-28 are open for B.Pharm, M.Pharm and Pharm.D. The admission office is on +91-9345855001.',
     },
   ];
 
@@ -189,7 +189,7 @@ export default function NamakkalPage() {
         <div className="max-w-5xl mx-auto flex items-center justify-center gap-2 sm:gap-6 flex-wrap">
           <div className="flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-[#ffde59] inline-block animate-pulse" />
-            <span className="text-[10px] sm:text-xs font-medium">Admissions Open 2026-27</span>
+            <span className="text-[10px] sm:text-xs font-medium">Admissions 2027-28</span>
           </div>
           <div className="flex items-center gap-2">
             <a
@@ -263,7 +263,7 @@ export default function NamakkalPage() {
               rel="noopener noreferrer"
               className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full transition-all duration-300 text-xs sm:text-sm"
             >
-              Apply Now — 2026-27
+              Enquire for 2027-28
             </a>
             <a
               href={`tel:${PHONE}`}
@@ -502,7 +502,7 @@ export default function NamakkalPage() {
 
           <p className="text-[11px] sm:text-xs text-gray-500 leading-relaxed">
             B.Pharm fees and admission steps:{' '}
-            <a href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2026-27</a>
+            <a href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2027-28</a>
             {' '}· course details:{' '}
             <a href="/b-pharmacy/" className="text-[#0b6d41] font-semibold underline">Bachelor of Pharmacy at JKKN</a>
             {' '}· every pharmacy college in the district:{' '}
@@ -829,7 +829,7 @@ export default function NamakkalPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#0b6d41] hover:bg-[#085032] text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full transition-all duration-300"
             >
-              Apply to JKKN College of Pharmacy — 2026-27
+              Enquire at JKKN College of Pharmacy — 2027-28
             </a>
           </div>
         </div>

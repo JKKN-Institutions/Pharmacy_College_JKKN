@@ -49,7 +49,7 @@ const categories: { id: string; label: string; faqs: Faq[] }[] = [
       },
       {
         question: 'When do admissions open for JKKN Pharmacy College?',
-        answer: 'Admissions for JKKN College of Pharmacy typically open after the announcement of 12th standard results (usually May-June 2026). Application forms are issued five days before the Higher Secondary Examination results in Tamil Nadu. The counselling process begins in June-July. Exact dates for B.Pharm, M.Pharm, Pharm.D, and PhD programmes are announced through advertisements in leading newspapers, the official website pharmacy.jkkn.ac.in, and social media channels.',
+        answer: 'Admissions for JKKN College of Pharmacy typically open after the announcement of 12th standard results (usually May-June). Application forms are issued five days before the Higher Secondary Examination results in Tamil Nadu. Government-quota counselling dates are set by the TN Selection Committee: 2027-28 is not announced yet, and in 2026-27 the first B.Pharm allotment list came out on 03.09.2026. Exact dates for B.Pharm, M.Pharm, Pharm.D, and PhD programmes are announced through advertisements in leading newspapers, the official website pharmacy.jkkn.ac.in, and social media channels.',
       },
       {
         question: 'What is the application fee for pharmacy programmes?',

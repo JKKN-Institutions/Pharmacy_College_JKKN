@@ -8,6 +8,7 @@ import { useState } from 'react'
 import Header from '@/components/Header'
 import { HowToSchema, FaqSchema, SpeakableWebPageSchema } from '@/components/SchemaOrg'
 import { GraduationCap, FileText, ClipboardCheck, Calendar, IndianRupee, Award, Phone, Mail, MessageCircle, ChevronDown, CheckCircle, Clock, Users, BookOpen } from 'lucide-react'
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function AdmissionProcessPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null)
@@ -46,7 +47,7 @@ export default function AdmissionProcessPage() {
   const admissionFaqs = [
     {
       question: "When do admissions open for JKKN Pharmacy College?",
-      answer: "Admissions for JKKN College of Pharmacy typically open after the announcement of 12th standard results (usually May-June 2026). Application forms are issued five days before the Higher Secondary Examination results in Tamil Nadu. The counselling process begins in June-July. Exact dates for B.Pharm, M.Pharm, Pharm.D, and PhD programmes are announced through advertisements in leading newspapers, the official website pharmacy.jkkn.ac.in, and social media channels."
+      answer: "Admissions for JKKN College of Pharmacy typically open after the announcement of 12th standard results (usually May-June). Application forms are issued five days before the Higher Secondary Examination results in Tamil Nadu. Government-quota counselling dates are set by the TN Selection Committee: 2027-28 is not announced yet, and in 2026-27 the first B.Pharm allotment list came out on 03.09.2026. Exact dates for B.Pharm, M.Pharm, Pharm.D, and PhD programmes are announced through advertisements in leading newspapers, the official website pharmacy.jkkn.ac.in, and social media channels."
     },
     {
       question: "What is the application fee for pharmacy programmes?",
@@ -82,8 +83,8 @@ export default function AdmissionProcessPage() {
     <div className="min-h-screen bg-[#F5F1E8] flex flex-col">
       {/* BreadcrumbList comes from the layout's BreadcrumbWrapper (visible trail). */}
       <SpeakableWebPageSchema
-        name="Pharmacy Admission 2026 — JKKN College of Pharmacy"
-        description="Step-by-step admission process for B.Pharm, M.Pharm, and Pharm.D programmes at JKKN College of Pharmacy. Application fee Rs 1,000, forms open May-June 2026."
+        name="Pharmacy Admission 2027-28 — JKKN College of Pharmacy"
+        description="Step-by-step admission process for B.Pharm, M.Pharm, and Pharm.D programmes at JKKN College of Pharmacy. Application fee Rs 1,000, forms usually open May-June."
         url="https://pharmacy.jkkn.ac.in/admissions/"
         dateModified="2026-09-18"
       />
@@ -100,10 +101,10 @@ export default function AdmissionProcessPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 px-4 sm:px-6 py-2 rounded-full text-white font-bold text-[10px] sm:text-xs mb-4 sm:mb-6">
             <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6" />
-            ADMISSIONS OPEN 2026
+            ADMISSIONS 2027-28
           </div>
           <h1 className="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
-            Admission Process 2026
+            Admission Process 2027-28
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-gray-100 max-w-3xl mx-auto">
             Complete guide to admission procedures for B.Pharm, M.Pharm, Pharm.D, and PhD programmes at JKKN College of Pharmacy
@@ -115,14 +116,14 @@ export default function AdmissionProcessPage() {
       <main className="flex-1">
         <div className="max-w-7xl mx-auto px-4 xs:px-5 sm:px-6 lg:px-8 py-8 sm:py-10 md:py-12 lg:py-16">
 
-          {/* Admission 2026 Overview */}
+          {/* Admission 2027-28 Overview */}
           <div className="bg-white rounded-lg shadow-sm p-4 sm:p-6 md:p-8 mb-6 sm:mb-8 md:mb-10 border-l-4 border-[#0f8f56]">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">
-              Admission 2026 Overview
+              Admission 2027-28 Overview
             </h2>
             <div className="text-[10px] sm:text-xs text-gray-700 leading-relaxed space-y-4">
               <p>
-                JKKN College of Pharmacy, a PCI-approved and NAAC A grade institution since 1985, invites applications for admission to various undergraduate and postgraduate pharmacy programmes for the academic year 2026-27. The admission process is governed by the guidelines of the Tamil Nadu Government and ensures transparency, merit-based selection, and equal opportunity for all candidates.
+                JKKN College of Pharmacy, a PCI-approved and NAAC A grade institution since 1985, invites applications for admission to various undergraduate and postgraduate pharmacy programmes for the academic year 2027-28. The admission process is governed by the guidelines of the Tamil Nadu Government and ensures transparency, merit-based selection, and equal opportunity for all candidates.
               </p>
               <p>
                 The college offers comprehensive pharmacy education with modern infrastructure, experienced senior learners, extensive research facilities, and excellent placement opportunities. With 41 years of excellence in pharmaceutical education since 1985, JKKN has established itself as one of the recognized pharmacy institutions in South India.
@@ -134,7 +135,7 @@ export default function AdmissionProcessPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <BookOpen className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Programmes Offered 2026
+              Programmes Offered
             </h2>
             <div className="overflow-x-auto w-full px-4 sm:px-0 -mx-4 sm:mx-0">
               <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200 text-[10px] sm:text-xs">
@@ -473,8 +474,9 @@ export default function AdmissionProcessPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <IndianRupee className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Fee Structure 2026
+              Fee Structure 2026-27
             </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mb-4">{NEXT_YEAR_FEE_NOTE}</p>
 
             <div className="overflow-x-auto w-full px-4 sm:px-0 -mx-4 sm:mx-0">
               <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200 text-[10px] sm:text-xs">
@@ -576,7 +578,7 @@ export default function AdmissionProcessPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <Calendar className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Important Dates 2026
+              Important Dates 2027-28
             </h2>
 
             <div className="bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200">
@@ -586,7 +588,7 @@ export default function AdmissionProcessPage() {
                     <Clock className="w-6 h-6 text-[#0b6d41] flex-shrink-0 mt-1" />
                     <div className="flex-1">
                       <h3 className="font-bold text-gray-800 text-xs sm:text-sm mb-1">Application Form Release</h3>
-                      <p className="text-[10px] sm:text-xs text-gray-600">Five days before +2 results announcement (Expected: May 2026)</p>
+                      <p className="text-[10px] sm:text-xs text-gray-600">Five days before +2 results announcement (2027 date not announced yet)</p>
                     </div>
                   </div>
                 </div>
@@ -596,7 +598,7 @@ export default function AdmissionProcessPage() {
                     <Clock className="w-6 h-6 text-[#0b6d41] flex-shrink-0 mt-1" />
                     <div className="flex-1">
                       <h3 className="font-bold text-gray-800 text-xs sm:text-sm mb-1">Application Submission Starts</h3>
-                      <p className="text-[10px] sm:text-xs text-gray-600">After announcement of Higher Secondary results (Expected: May-June 2026)</p>
+                      <p className="text-[10px] sm:text-xs text-gray-600">After announcement of Higher Secondary results</p>
                     </div>
                   </div>
                 </div>
@@ -616,7 +618,7 @@ export default function AdmissionProcessPage() {
                     <Clock className="w-6 h-6 text-[#0b6d41] flex-shrink-0 mt-1" />
                     <div className="flex-1">
                       <h3 className="font-bold text-gray-800 text-xs sm:text-sm mb-1">TN Selection Committee Counselling</h3>
-                      <p className="text-[10px] sm:text-xs text-gray-600">As per Tamil Nadu Government schedule (Expected: June-July 2026)</p>
+                      <p className="text-[10px] sm:text-xs text-gray-600">2027-28 dates are not announced yet. In 2026-27, applications closed on 12.07.2026, the first allotment list came out on 03.09.2026 and the rounds ran into late October</p>
                     </div>
                   </div>
                 </div>
@@ -656,7 +658,7 @@ export default function AdmissionProcessPage() {
                     <Clock className="w-6 h-6 text-[#0b6d41] flex-shrink-0 mt-1" />
                     <div className="flex-1">
                       <h3 className="font-bold text-gray-800 text-xs sm:text-sm mb-1">Classes Commencement</h3>
-                      <p className="text-[10px] sm:text-xs text-gray-600">Expected: August 2026 (As per academic calendar)</p>
+                      <p className="text-[10px] sm:text-xs text-gray-600">As per the academic calendar</p>
                     </div>
                   </div>
                 </div>

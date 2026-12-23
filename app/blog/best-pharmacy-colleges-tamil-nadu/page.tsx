@@ -67,9 +67,9 @@ const faqs = [
   },
   {
     question:
-      'How to apply for pharmacy college admission 2026 in Tamil Nadu?',
+      'How to apply for pharmacy college admission 2027 in Tamil Nadu?',
     answer:
-      'Pharmacy college admission 2026 in Tamil Nadu follows this process: (1) Complete 10+2 with Physics and Chemistry plus Biology or Mathematics - no entrance exam is required in Tamil Nadu. (2) Register with the TN Selection Committee (government quota) or the college admission portal (management quota) after the +2 results. (3) Attend the Selection Committee\u2019s online counselling - in 2026-27 the B.Pharm prospectus came out on 20.06.2026, applications closed on 12.07.2026 after an extension, and the first allotment list was published on 03.09.2026; 2027-28 dates are not announced yet. (4) Pay admission fees and secure the seat. Direct admission through management quota is available at private colleges. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
+      'Pharmacy college admission 2027 in Tamil Nadu follows this process: (1) Complete 10+2 with Physics and Chemistry plus Biology or Mathematics - no entrance exam is required in Tamil Nadu. (2) Register with the TN Selection Committee (government quota) or the college admission portal (management quota) after the +2 results. (3) Attend the Selection Committee\u2019s online counselling - in 2026-27 the B.Pharm prospectus came out on 20.06.2026, applications closed on 12.07.2026 after an extension, and the first allotment list was published on 03.09.2026; 2027-28 dates are not announced yet. (4) Pay admission fees and secure the seat. Direct admission through management quota is available at private colleges. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
   },
   {
     question:
@@ -411,7 +411,7 @@ export default function BestPharmacyCollegesTamilNadu() {
           </div>
           <p className="mt-4 text-gray-700 leading-relaxed text-sm">
             Hostel, mess and transport are extra in every row. JKKN College of Pharmacy (row 23 on the university list, first permitted in 1989-90) is in Komarapalayam, Namakkal district —{' '}
-            <Link href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2026-27</Link>
+            <Link href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2027-28</Link>
             {' '}·{' '}
             <Link href="/b-pharmacy/" className="text-[#0b6d41] font-semibold underline">B.Pharm course details</Link>.
           </p>
@@ -733,7 +733,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         {/* Eligibility and Admission */}
         <section className="mb-12">
           <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Eligibility and Admission Process 2026
+            Eligibility and Admission Process 2027
           </h2>
           <div className="space-y-4">
             {[
@@ -865,7 +865,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         {/* CTA Section */}
         <section className="bg-gradient-to-br from-[#032816] via-[#085032] to-[#032816] rounded-2xl p-8 sm:p-10 text-center text-white">
           <p className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4" role="heading" aria-level={2}>
-            Apply Now — Pharmacy Admission 2026
+            Enquire — Pharmacy Admission 2027-28
           </p>
           <p className="text-[#d4f1e4] text-base sm:text-lg max-w-2xl mx-auto mb-8">
             Join JKKN College of Pharmacy — PCI approved, NAAC A Grade, 78%

@@ -4,7 +4,7 @@ import { CourseSchema, SpeakableWebPageSchema, FaqSchema } from '@/components/Sc
 
 export const metadata: Metadata = {
   title: 'Pharmacology Courses in Tamilnadu | JKKN Pharmacy College',
-  description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admissions Open 2026-27!',
+  description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admission 2027-28!',
   keywords: [
     'pharmacology courses in tamilnadu',
   ],
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Pharmacology Courses in Tamilnadu | JKKN Pharmacy College',
-    description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admissions Open 2026-27!',
+    description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admission 2027-28!',
     url: 'https://pharmacy.jkkn.ac.in/pharmacology/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Pharmacology Courses in Tamilnadu | JKKN Pharmacy College',
-    description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admissions Open 2026-27!',
+    description: 'Explore pharmacology courses in Tamilnadu at JKKN College of Pharmacy. M.Pharm Pharmacology — drug action, toxicology & research. Admission 2027-28!',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

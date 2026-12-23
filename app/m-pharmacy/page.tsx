@@ -206,7 +206,7 @@ export default function MPharmacyPage() {
         <p className="text-xs sm:text-sm text-gray-700 leading-relaxed mb-6">
           <strong>JKKN College of Pharmacy, Komarapalayam:</strong> 90 M.Pharm seats across six specialisations, 15 each, from 2026-27. The university&apos;s 2025-26 list shows 60 seats across five branches because Pharmaceutical Regulatory Affairs is new for 2026-27. Government-quota eligibility (2026-27 prospectus): 55% in B.Pharm for OC, BC, BCM, MBC and DNC candidates, 50% for SC, SCA and ST candidates. In the 2026-27 counselling the Selection Committee listed 8 government-quota seats in each of JKKN&apos;s six specialisations, including Pharmaceutical Regulatory Affairs (tentative list, 7 September 2026). The full NIRF 2025 table for Tamil Nadu is in our{' '}
           <Link href="/blog/best-pharmacy-colleges-tamil-nadu/" className="text-[#0b6d41] font-semibold underline">Tamil Nadu pharmacy colleges guide</Link>; admission steps are on the{' '}
-          <Link href="/admissions/m.pharm" className="text-[#0b6d41] font-semibold underline">M.Pharm admission 2026-27</Link> page.
+          <Link href="/admissions/m.pharm" className="text-[#0b6d41] font-semibold underline">M.Pharm admission 2027-28</Link> page.
         </p>
 
         {/* Full official M.Pharm list (added 2026-12-01) - "m pharm colleges in tamilnadu" and its two spellings land here.
@@ -1310,7 +1310,7 @@ export default function MPharmacyPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="bg-gradient-to-r from-[#0b6d41] to-[#0f8f56] rounded-2xl px-4 py-8 md:p-12 text-center text-white">
           <h2 className="text-base xs:text-lg sm:text-xl lg:text-2xl font-bold mb-4">Ready to Advance Your Pharmacy Career with M.Pharm?</h2>
-          <p className="text-[10px] xs:text-xs sm:text-sm mb-8">Choose your specialisation and apply for M.Pharm admission 2026!</p>
+          <p className="text-[10px] xs:text-xs sm:text-sm mb-8">Choose your specialisation and apply for M.Pharm admission 2027-28!</p>
 
             {/* DEP-34 - enquiry form. Posts to the CRM from the server; a browser
                 cannot POST there directly - the endpoint sends no CORS header. */}
@@ -1319,7 +1319,7 @@ export default function MPharmacyPage() {
             </div>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=m-pharmacy" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] font-bold text-sm sm:text-base px-10 py-4 rounded-full hover:bg-gray-100 transition-colors shadow-lg inline-block">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply for M.Pharm Admission 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm Admission 2027-28</span>
           </a>
           <p className="mt-6 text-xs sm:text-sm">PCI Approved | GPAT/GATE Accepted | 6 Specialisations | Research Excellence</p>
         </div>

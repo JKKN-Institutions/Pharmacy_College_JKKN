@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import { BreadcrumbWrapper } from '@/components/BreadcrumbWrapper'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy Admission 2026 | B.Pharm Pharm.D | JKKN',
-  description: 'Apply for pharmacy admission at JKKN in 2026. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
+  title: 'Pharmacy Admission 2027-28 | B.Pharm Pharm.D | JKKN',
+  description: 'Apply for pharmacy admission 2027-28 at JKKN. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/admissions/',
   },
@@ -12,8 +12,8 @@ export const metadata: Metadata = {
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
     url: 'https://pharmacy.jkkn.ac.in/admissions/',
-    title: 'Pharmacy Admission 2026 | B.Pharm Pharm.D | JKKN',
-    description: 'Apply for pharmacy admission at JKKN in 2026. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
+    title: 'Pharmacy Admission 2027-28 | B.Pharm Pharm.D | JKKN',
+    description: 'Apply for pharmacy admission 2027-28 at JKKN. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
     images: [
       {
         url: '/images/Pharmacy-Homepage-Hero-Banner-Image.webp',
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy Admission 2026 | B.Pharm Pharm.D | JKKN',
-    description: 'Apply for pharmacy admission at JKKN in 2026. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
+    title: 'Pharmacy Admission 2027-28 | B.Pharm Pharm.D | JKKN',
+    description: 'Apply for pharmacy admission 2027-28 at JKKN. Application fee ₹1,000, forms open May-June. Step-by-step B.Pharm, M.Pharm, Pharm.D admission guide.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

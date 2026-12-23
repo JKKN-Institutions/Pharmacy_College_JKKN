@@ -68,9 +68,9 @@ export default function PharmaceuticalChemistryPage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            POSTGRADUATE PROGRAMME 2027-28
           </div>
-          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmaceutical Chemistry 2026</h1>
+          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmaceutical Chemistry 2027-28</h1>
           <p className="text-xs sm:text-sm">Master Drug Design, Medicinal Chemistry & Organic Synthesis</p>
         </div>
       </div>
@@ -1425,7 +1425,7 @@ export default function PharmaceuticalChemistryPage() {
                 3
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Examination (January-February 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Examination</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Appear for 3-hour CBT exam. Pharmaceutical Chemistry section covers organic chemistry, medicinal chemistry, stereochemistry, and drug design concepts. Strong chemistry background helps achieve high percentile.</p>
               </div>
             </div>
@@ -1438,7 +1438,7 @@ export default function PharmaceuticalChemistryPage() {
                 4
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Results & College Research (March-May 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Results & College Research</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Check results on NTA website. Research M.Pharm Pharmaceutical Chemistry programmes. <span className="text-[#0b6d41] font-bold">Critical:</span> Verify synthesis laboratory facilities, spectroscopy equipment (NMR, Mass Spec), and faculty research publications in chemistry journals.</p>
               </div>
             </div>
@@ -1451,7 +1451,7 @@ export default function PharmaceuticalChemistryPage() {
                 5
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Counselling & Seat Selection (May-July 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Counselling & Seat Selection</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Register for state counselling. Submit preferences with Pharmaceutical Chemistry specialisation. Prioritize colleges with active chemistry research. Accept seat and pay fees within deadline.</p>
               </div>
             </div>
@@ -1464,7 +1464,7 @@ export default function PharmaceuticalChemistryPage() {
                 6
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Document Verification & Admission (July-August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Document Verification & Admission</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Report with original documents (B.Pharm degree, mark sheets, GPAT scorecard). Complete admission formalities. Pay tuition fees. Apply for GPAT scholarship if qualified.</p>
               </div>
             </div>
@@ -1477,7 +1477,7 @@ export default function PharmaceuticalChemistryPage() {
                 7
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Classes & Laboratory Training Begins (August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">Classes & Laboratory Training Begins</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Attend orientation. Receive laboratory safety training (working with chemicals, fume hoods, hazardous materials). Learn basic synthesis techniques. Start coursework in advanced organic chemistry. Meet research guide.</p>
               </div>
             </div>
@@ -1923,7 +1923,7 @@ export default function PharmaceuticalChemistryPage() {
 
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmaceutical-chemistry" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] px-8 py-4 rounded-full text-xs sm:text-sm font-bold hover:bg-gray-100 transition-all shadow-lg transform hover:scale-105 inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
           </a>
 
           <p className="text-white mt-6 text-[8px] xs:text-[10px] sm:text-sm">

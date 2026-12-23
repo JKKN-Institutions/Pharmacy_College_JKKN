@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     'pharm d college tiruppur',
     'jkkn pharmacy tiruppur',
     'pci approved pharmacy college tiruppur',
-    'pharmacy admission tiruppur 2026',
+    'pharmacy admission tiruppur 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/tiruppur/',

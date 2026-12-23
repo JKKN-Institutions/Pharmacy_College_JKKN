@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Header from '@/components/Header'
 
 export const metadata: Metadata = {
-  title: 'Pharmacy College near Rasipuram 2026 — Admission Open | JKKN',
+  title: 'Pharmacy College near Rasipuram — Admission 2027-28 | JKKN',
   description: 'Pharmacy college near Rasipuram: JKKN College of Pharmacy, 59 km from Rasipuram. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
   keywords: [
     'pharmacy college near rasipuram',
@@ -12,13 +12,13 @@ export const metadata: Metadata = {
     'pharmacy colleges in namakkal district',
     'jkkn pharmacy rasipuram',
     'pci approved pharmacy college namakkal',
-    'pharmacy admission rasipuram 2026',
+    'pharmacy admission rasipuram 2027',
   ],
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/rasipuram/',
   },
   openGraph: {
-    title: 'Pharmacy College near Rasipuram 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Rasipuram — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Rasipuram: JKKN College of Pharmacy, 59 km from Rasipuram. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     url: 'https://pharmacy.jkkn.ac.in/rasipuram/',
     siteName: 'JKKN College of Pharmacy',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharmacy College near Rasipuram 2026 — Admission Open | JKKN',
+    title: 'Pharmacy College near Rasipuram — Admission 2027-28 | JKKN',
     description: 'Pharmacy college near Rasipuram: JKKN College of Pharmacy, 59 km from Rasipuram. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

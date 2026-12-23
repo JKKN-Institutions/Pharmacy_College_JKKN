@@ -104,7 +104,7 @@ export default function PlacementCellPage() {
                 rel="noopener noreferrer"
                 className="border-2 border-white text-white font-semibold px-6 py-3 rounded-full text-sm hover:bg-white hover:text-[#0b6d41] transition-colors"
               >
-                Apply Now — 2026-27
+                Enquire for 2027-28
               </a>
             </div>
           </div>

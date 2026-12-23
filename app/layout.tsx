@@ -29,7 +29,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL('https://pharmacy.jkkn.ac.in'),
   title: 'Pharmacy College in Tamil Nadu | JKKN College of Pharmacy, NAAC A',
-  description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admissions Open 2026-27.',
+  description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admission 2027-28.',
   keywords: [
     'best pharmacy colleges in tamilnadu',
     'top pharmacy colleges in tamilnadu',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     'pharmacy college near Salem',
     'pharmacy college near Erode',
     'pharmacy college Komarapalayam',
-    'B.Pharm admission 2026',
+    'B.Pharm admission 2027',
     'Pharm.D admission Tamil Nadu',
     'PCI approved pharmacy college Tamil Nadu',
     'NAAC A grade pharmacy college',
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: 'https://pharmacy.jkkn.ac.in/',
     title: 'Pharmacy College in Tamil Nadu | JKKN College of Pharmacy, NAAC A',
-    description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admissions Open 2026-27.',
+    description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admission 2027-28.',
     images: [
       {
         url: '/images/Pharmacy-Homepage-Hero-Banner-Image.webp',
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@jkknpharmacy',
     title: 'Pharmacy College in Tamil Nadu | JKKN College of Pharmacy, NAAC A',
-    description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admissions Open 2026-27.',
+    description: 'PCI-approved, NAAC A Grade pharmacy college in Tamil Nadu. B.Pharm, M.Pharm, Pharm.D & Ph.D at JKKN College of Pharmacy. Admission 2027-28.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }

@@ -68,9 +68,9 @@ export default function PharmaceuticsPage() {
         <div className="max-w-7xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            POSTGRADUATE PROGRAMME 2027-28
           </div>
-          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmaceutics 2026</h1>
+          <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">M.Pharm in Pharmaceutics 2027-28</h1>
           <p className="text-xs sm:text-sm">Master Drug Formulation, NDDS & Pharmaceutical Product Development</p>
         </div>
       </div>
@@ -1219,7 +1219,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">2</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Examination (January-February 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Examination</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Appear for 3-hour computer-based test covering Pharmaceutics (30-35 questions), Medicinal Chemistry, Pharmacology, and Pharmacognosy. Focus preparation on Physical Pharmacy, Dosage Forms, Biopharmaceutics, and NDDS topics for Pharmaceutics specialisation.</p>
               </div>
             </div>
@@ -1230,7 +1230,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">3</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Results & Score Card (March 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Results & Score Card</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Check results on NTA website. Download GPAT scorecard with percentile and all-India rank. Score valid for 3 years. Higher percentile (80+) increases chances for top colleges and GPAT scholarship.</p>
               </div>
             </div>
@@ -1241,7 +1241,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">4</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">College Selection & Counselling Registration (May-June 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">College Selection & Counselling Registration</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Research M.Pharm Pharmaceutics programmes at various colleges. Check infrastructure (formulation lab, pilot plant, NDDS facilities). Register for centralized counselling or state-level counselling. Submit college and specialisation preferences.</p>
               </div>
             </div>
@@ -1252,7 +1252,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">5</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Seat Allotment & Document Verification (June-July 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Seat Allotment & Document Verification</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Check seat allotment results online. Accept allocated seat within deadline. Report to college for document verification with original certificates (B.Pharm degree, mark sheets, GPAT scorecard, caste certificate if applicable). Pay seat acceptance fees.</p>
               </div>
             </div>
@@ -1263,7 +1263,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">6</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Fee Payment & Admission Confirmation (July-August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Fee Payment & Admission Confirmation</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Complete admission formalities. Pay first-year tuition fees. Apply for GPAT scholarship if eligible. Collect learner ID card, library card, and laboratory access credentials. Submit hostel accommodation request if needed.</p>
               </div>
             </div>
@@ -1274,7 +1274,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">7</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Commencement of Classes (August 2026)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">Commencement of Classes</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Attend orientation programme for M.Pharm learners. Meet senior learner advisors and potential research supervisors. Get familiar with formulation learning laboratory, instruments (tablet compression machine, coating pan, dissolution tester). Begin coursework and identify research interests.</p>
               </div>
             </div>
@@ -1285,32 +1285,24 @@ export default function PharmaceuticsPage() {
         <div className="bg-white rounded-xl p-8 border-l-4 border-[#0f8f56] mt-8">
           <div className="flex items-center gap-3 mb-6">
             <Target className="w-8 h-8" />
-            <h3 className="text-sm xs:text-base sm:text-lg font-bold text-gray-800">Important Dates for M.Pharm Pharmaceutics Admission 2026:</h3>
+            <h3 className="text-sm xs:text-base sm:text-lg font-bold text-gray-800">Important Dates for M.Pharm Admission (official):</h3>
           </div>
           <ul className="space-y-3 text-xs sm:text-sm text-gray-700">
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">GPAT Registration:</span> October-November 2025</span>
+              <span><span className="font-bold text-[#0b6d41]">2027-28 session:</span> Not announced yet</span>
             </li>
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">GPAT Examination Date:</span> January-February 2026</span>
+              <span><span className="font-bold text-[#0b6d41]">2026-27 online application (government quota):</span> 12.08.2026 to 17.08.2026</span>
             </li>
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">GPAT Result Declaration:</span> March 2026</span>
+              <span><span className="font-bold text-[#0b6d41]">2026-27 entrance examination:</span> 23.08.2026, Chennai</span>
             </li>
             <li className="flex items-start">
               <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">Counselling Registration:</span> May-June 2026</span>
-            </li>
-            <li className="flex items-start">
-              <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">Seat Allotment Rounds:</span> June-July 2026 (Multiple rounds)</span>
-            </li>
-            <li className="flex items-start">
-              <span className="text-[#0b6d41] mr-3 mt-1">•</span>
-              <span><span className="font-bold text-[#0b6d41]">Classes Commencement:</span> August 2026</span>
+              <span><span className="font-bold text-[#0b6d41]">2026-27 allotment lists:</span> 15.09.2026, 28.09.2026 and 29.10.2026</span>
             </li>
           </ul>
         </div>
@@ -1875,7 +1867,7 @@ export default function PharmaceuticsPage() {
           <p className="text-white text-xs sm:text-sm mb-8">Enrol in the M.Pharm Pharmaceutics programme at JKKN College of Pharmacy and become a formulation scientist driving pharmaceutical innovation!</p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmaceutics" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] font-bold text-xs sm:text-sm px-8 py-4 rounded-full hover:bg-gray-100 transition-colors shadow-lg inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
           </a>
           <p className="text-white text-[10px] xs:text-xs sm:text-sm mt-6">GPAT Qualified Learners Preferred | PCI Approved | Advanced Formulation Learning Lab | Industry Partnerships</p>
         </div>

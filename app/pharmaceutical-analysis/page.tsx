@@ -69,11 +69,11 @@ export default function PharmaceuticalAnalysisPage() {
           <div className="flex justify-center mb-4">
           <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            POSTGRADUATE PROGRAMME 2027-28
           </div>
           </div>
             <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">
-              M.Pharm in Pharmaceutical Analysis 2026
+              M.Pharm in Pharmaceutical Analysis 2027-28
             </h1>
           <p className="text-xs sm:text-sm text-gray-100 max-w-4xl mx-auto">
             Master Advanced Analytical Techniques for Quality Control & Pharmaceutical Research
@@ -1187,26 +1187,20 @@ export default function PharmaceuticalAnalysisPage() {
           <div className="bg-[#FBFBEE] border-l-4 border-[#0f8f56] p-6 rounded-r-lg mt-8">
             <div className="flex items-start gap-2 mb-4">
               <span className="text-2xl">⏰</span>
-              <h4 className="text-[10px] xs:text-xs sm:text-sm font-bold text-gray-900">Important Dates for M.Pharm Admission 2026:</h4>
+              <h4 className="text-[10px] xs:text-xs sm:text-sm font-bold text-gray-900">Important Dates for M.Pharm Admission (official):</h4>
             </div>
             <ul className="space-y-2 ml-8">
               <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• GPAT Registration:</span> October-November 2025
+                <span className="font-bold text-[#0b6d41]">• 2027-28 session:</span> Not announced yet
               </li>
               <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• GPAT Examination:</span> January-February 2026
+                <span className="font-bold text-[#0b6d41]">• 2026-27 online application (government quota):</span> 12.08.2026 to 17.08.2026
               </li>
               <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• GPAT Result:</span> March 2026
+                <span className="font-bold text-[#0b6d41]">• 2026-27 entrance examination:</span> 23.08.2026, Chennai
               </li>
               <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• Counselling Registration:</span> May-June 2026
-              </li>
-              <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• Seat Allotment:</span> June-July 2026
-              </li>
-              <li className="text-xs sm:text-sm text-gray-700">
-                <span className="font-bold text-[#0b6d41]">• Classes Begin:</span> August 2026
+                <span className="font-bold text-[#0b6d41]">• 2026-27 allotment lists:</span> 15.09.2026, 28.09.2026 and 29.10.2026
               </li>
             </ul>
           </div>
@@ -1665,7 +1659,7 @@ export default function PharmaceuticalAnalysisPage() {
           </p>
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmaceutical-analysis" target="_blank" rel="noopener noreferrer" className="bg-white text-[#0b6d41] px-8 py-4 rounded-full font-bold text-xs sm:text-sm hover:bg-[#FBFBEE] transition-colors inline-block focus:outline-none focus:ring-2 focus:ring-[#0b6d41] focus:ring-offset-2">
             <span className="lg:hidden">Apply Now</span>
-            <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+            <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
           </a>
           <p className="text-sm mt-6 text-gray-100">
             GPAT Qualified? | PCI Approved | Modern Analytical Learning Lab | Industry Collaborations

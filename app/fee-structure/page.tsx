@@ -3,6 +3,7 @@ import EnquirySection from '@/components/lead/EnquirySection'
 import Link from 'next/link'
 
 import Header from '@/components/Header'
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function FeeStructurePage() {
   return (
@@ -17,7 +18,7 @@ export default function FeeStructurePage() {
           </h1>
 
           <p className="text-sm sm:text-base text-gray-600 mb-8 sm:mb-10">
-            Fees for the academic year 2026-27. Government-quota (GQ) fees: As Per Government Norm; management-quota (MQ) fees are the college&apos;s tuition.
+            Fees for the academic year 2026-27. Government-quota (GQ) fees: As Per Government Norm; management-quota (MQ) fees are the college&apos;s tuition. {NEXT_YEAR_FEE_NOTE}
           </p>
 
           <div className="overflow-x-auto rounded-lg border border-gray-200 shadow-sm">

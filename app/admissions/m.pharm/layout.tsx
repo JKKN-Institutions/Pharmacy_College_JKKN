@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import { HowToSchema, SpeakableWebPageSchema, CourseSchema } from '@/components/SchemaOrg'
 
 export const metadata: Metadata = {
-  title: 'M.Pharm Admission 2026 | All Specializations | JKKN',
-  description: 'M.Pharm admission 2026 at JKKN: six specialisations incl. Regulatory Affairs, 15 seats each. TN government quota via the Selection Committee entrance exam.',
+  title: 'M.Pharm Admission 2027-28 | All Specializations | JKKN',
+  description: 'M.Pharm admission 2027-28 at JKKN: six specialisations incl. Regulatory Affairs, 15 seats each. TN government quota via the Selection Committee entrance exam.',
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm',
   },
@@ -12,21 +12,21 @@ export const metadata: Metadata = {
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
     url: 'https://pharmacy.jkkn.ac.in/admissions/m.pharm',
-    title: 'M.Pharm Admission 2026 | All Specializations | JKKN',
-    description: 'Apply for M.Pharm 2026 at JKKN — six PCI-approved specialisations across 2 years.',
+    title: 'M.Pharm Admission 2027-28 | All Specializations | JKKN',
+    description: 'M.Pharm admission 2027-28 at JKKN — six PCI-approved specialisations across 2 years.',
     images: [
       {
         url: '/images/Pharmacy-Homepage-Hero-Banner-Image.webp',
         width: 1920,
         height: 1080,
-        alt: 'M.Pharm Admission 2026 — JKKN College of Pharmacy, Tamil Nadu',
+        alt: 'M.Pharm Admission 2027-28 — JKKN College of Pharmacy, Tamil Nadu',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'M.Pharm Admission 2026 | JKKN College of Pharmacy',
-    description: 'Apply for M.Pharm 2026 at JKKN — six PCI-approved specialisations.',
+    title: 'M.Pharm Admission 2027-28 | JKKN College of Pharmacy',
+    description: 'M.Pharm admission 2027-28 at JKKN — six PCI-approved specialisations.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }
@@ -46,7 +46,7 @@ export default function MPharmAdmissionLayout({ children }: { children: React.Re
         offersUrl="https://www.jkkn.ai/apply/jkkn-admission-2026"
       />
       <HowToSchema
-        name="How to Apply for M.Pharm Admission at JKKN 2026-27"
+        name="How to Apply for M.Pharm Admission at JKKN 2027-28"
         description="Step-by-step admission process for the 2-year M.Pharm programme at JKKN College of Pharmacy across all six specialisations."
         steps={[
           { name: 'Check Eligibility', text: 'B.Pharm (4-year degree under 10+2+4 pattern) from a PCI-approved institution with minimum 55% aggregate (50% for SC, SCA and ST). Government quota needs the Tamil Nadu Selection Committee entrance examination; GPAT is not used.' },
@@ -57,7 +57,7 @@ export default function MPharmAdmissionLayout({ children }: { children: React.Re
         ]}
       />
       <SpeakableWebPageSchema
-        name="M.Pharm Admission 2026 — JKKN College of Pharmacy"
+        name="M.Pharm Admission 2027-28 — JKKN College of Pharmacy"
         description="M.Pharm admission process at JKKN for all six specialisations. Eligibility, fees, important dates, documents, and FAQs."
         url="https://pharmacy.jkkn.ac.in/admissions/m.pharm"
         dateModified="2026-05-16"

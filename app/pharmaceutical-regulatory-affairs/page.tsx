@@ -393,7 +393,7 @@ export default function PharmaceuticalRegulatoryAffairsPage() {
           <Link href="/m-pharmacy/" className="underline text-[#0b6d41]">M.Pharm programme page</Link>{' '}
           for a full comparison, or the{' '}
           <Link href="/admissions/m.pharm" className="underline text-[#0b6d41]">M.Pharm admission page</Link>{' '}
-          for the 2026-27 application process.
+          for the admission process.
         </p>
       </div>
 
@@ -433,7 +433,7 @@ export default function PharmaceuticalRegulatoryAffairsPage() {
       <div className="bg-gradient-to-br from-[#0b6d41] to-[#032816] text-white py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-sm sm:text-base md:text-lg lg:text-xl font-bold mb-3">
-            M.Pharm Regulatory Affairs Admission 2026-27
+            M.Pharm Regulatory Affairs Admission 2027-28
           </h2>
           <p className="text-xs sm:text-sm mb-6">
             15 seats &bull; PCI approved &bull; NAAC A Grade &bull; Komarapalayam, Namakkal district
@@ -450,7 +450,7 @@ export default function PharmaceuticalRegulatoryAffairsPage() {
               href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=pharmaceutical-regulatory-affairs"
               className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-6 py-3 rounded-lg text-xs sm:text-sm"
             >
-              Apply Now &mdash; 2026-27
+              Enquire for 2027-28
             </a>
             <a href="tel:+919345855001" className="border border-white/60 hover:bg-white/10 font-bold px-6 py-3 rounded-lg text-xs sm:text-sm">
               Call +91 93458 55001

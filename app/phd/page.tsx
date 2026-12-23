@@ -72,7 +72,7 @@ export default function PhDPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-[#ffde59] px-6 py-2 rounded-full text-[#032816] font-bold text-[8px] xs:text-[10px] sm:text-sm mb-6">
             <GraduationCap className="w-10 h-10" />
-            DOCTORAL PROGRAMME 2026
+            DOCTORAL PROGRAMME 2027
           </div>
           <h1 className="text-lg xs:text-xl sm:text-2xl lg:text-3xl font-bold mb-4">Ph.D (Doctor of Philosophy) in Pharmacy</h1>
           <p className="text-xs sm:text-sm">Transform into an Independent Researcher & Scholar in Pharmaceutical Sciences | Drive Innovation in Drug Discovery, Novel Drug Delivery Systems (NDDS) & Healthcare</p>
@@ -1611,7 +1611,7 @@ export default function PhDPage() {
           <p className="text-xs sm:text-sm mb-6">Join the Ph.D programme at JKKN College of Pharmacy and transform into a pharmaceutical researcher shaping the future of healthcare. Expert Learning Facilitators, advanced facilities, and industry connections await you.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=phd" target="_blank" rel="noopener noreferrer" className="bg-[#ffde59] text-[#032816] font-bold text-xs sm:text-sm px-10 py-4 rounded-full hover:bg-[#e6c64d] transition-colors shadow-lg">
-              Apply for Ph.D 2026
+              Enquire for Ph.D 2027
             </a>
             <a href="/pdf/brochure.pdf" download className="bg-white text-[#0b6d41] font-bold text-xs sm:text-sm px-10 py-4 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
               Download Prospectus

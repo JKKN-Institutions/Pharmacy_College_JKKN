@@ -24,6 +24,7 @@ import {
 } from 'lucide-react'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/pharmacy-programmes";
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function BPharmAdmissionPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null)
@@ -68,7 +69,7 @@ export default function BPharmAdmissionPage() {
         'No, NEET is not mandatory for B.Pharm admission in Tamil Nadu. Admission to JKKN College of Pharmacy is based on +2 marks (PCM/B) through TN Selection Committee counselling or Management Quota. Some other states may require NEET or state-level entrance exams.',
     },
     {
-      question: 'What is the B.Pharm fee structure at JKKN for 2026?',
+      question: 'What is the B.Pharm fee structure at JKKN for 2026-27?',
       answer:
         'B.Pharm tuition fee for Management Quota is ₹1,40,000 per year. Government Quota fee is As Per Government Norm. Hostel, mess, transport, exam, and other charges are additional. SC/ST/BC/MBC learners are eligible for Tamil Nadu government scholarships.',
     },
@@ -83,9 +84,9 @@ export default function BPharmAdmissionPage() {
         'Yes. Candidates holding a Diploma in Pharmacy (D.Pharm) from a PCI-approved institution and registered with the State Pharmacy Council are eligible for direct admission to the 2nd year of B.Pharm. 10 lateral entry seats are sanctioned for 2026-27.',
     },
     {
-      question: 'When does B.Pharm admission open for 2026-27?',
+      question: 'When does B.Pharm admission open for 2027-28?',
       answer:
-        'B.Pharm application forms are typically released five days before the Tamil Nadu Higher Secondary results announcement (Expected: May 2026). Application submission starts immediately after the +2 results are out. TN Selection Committee counselling usually takes place in June-July 2026, and classes commence in August 2026.',
+        'The 2027-28 dates are not announced yet. JKKN application forms are typically released five days before the Tamil Nadu Higher Secondary results, and submission starts once the results are out. For government-quota seats the TN Selection Committee posts its own dates: in 2026-27 the prospectus came out on 20.06.2026, applications closed on 12.07.2026 after an extension, and the first allotment list was published on 03.09.2026.',
     },
     {
       question: 'What documents are required for B.Pharm admission?',
@@ -110,10 +111,10 @@ export default function BPharmAdmissionPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 px-4 sm:px-6 py-2 rounded-full text-white font-bold text-[10px] sm:text-xs mb-4 sm:mb-6">
             <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6" />
-            B.PHARM ADMISSIONS OPEN 2026
+            B.PHARM ADMISSION 2027-28
           </div>
           <h1 className="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
-            B.Pharm Admission 2026
+            B.Pharm Admission 2027-28
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-gray-100 max-w-3xl mx-auto">
             Bachelor of Pharmacy — 4-year PCI-approved degree at JKKN College of Pharmacy, NAAC A Grade
@@ -126,7 +127,7 @@ export default function BPharmAdmissionPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-[#0b6d41] px-6 sm:px-8 py-3 sm:py-4 rounded-full text-xs sm:text-sm font-bold hover:bg-[#FBFBEE] transition-all shadow-lg"
             >
-              Apply Now for B.Pharm 2026
+              Enquire for B.Pharm 2027-28
             </a>
           </div>
         </div>
@@ -230,8 +231,9 @@ export default function BPharmAdmissionPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <IndianRupee className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Fee Structure 2026
+              Fee Structure 2026-27
             </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mb-4">{NEXT_YEAR_FEE_NOTE}</p>
 
             <div className="overflow-x-auto w-full px-4 sm:px-0 -mx-4 sm:mx-0">
               <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200 text-[10px] sm:text-xs md:text-sm">
@@ -351,20 +353,20 @@ export default function BPharmAdmissionPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <Calendar className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Important Dates 2026
+              Important Dates 2027-28
             </h2>
 
             <div className="bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200">
               <div className="divide-y divide-gray-200">
                 {[
-                  { title: 'Application Form Release', date: 'Five days before +2 results — Expected May 2026' },
-                  { title: 'Application Submission Window', date: 'After +2 results announcement — May to June 2026' },
+                  { title: 'Application Form Release', date: 'Five days before the +2 results (2027 date not announced yet)' },
+                  { title: 'Application Submission Window', date: 'After the +2 results are announced' },
                   { title: 'Last Date to Apply', date: 'To be announced (late applications accepted subject to seat availability)' },
-                  { title: 'TN Selection Committee Counselling (Government Quota)', date: 'As per Tamil Nadu Government schedule — Expected June-July 2026' },
+                  { title: 'TN Selection Committee Counselling (Government Quota)', date: '2027-28 dates are not announced yet. In 2026-27, applications closed on 12.07.2026, the first allotment list came out on 03.09.2026 and the rounds ran into late October' },
                   { title: 'Management Quota Counselling', date: 'To be announced via website and SMS' },
                   { title: 'Document Verification', date: 'During counselling — bring all original documents' },
                   { title: 'Fee Payment Deadline', date: 'Within 7 days of seat allotment' },
-                  { title: 'Classes Commencement', date: 'Expected August 2026 (per academic calendar)' },
+                  { title: 'Classes Commencement', date: 'As per the academic calendar' },
                 ].map((d, idx) => (
                   <div key={idx} className="p-4 sm:p-6 hover:bg-[#F5F1E8] transition-colors">
                     <div className="flex items-start gap-4">
@@ -521,7 +523,7 @@ export default function BPharmAdmissionPage() {
           <div className="bg-gradient-to-r from-[#0b6d41] via-[#0f8f56] to-[#0f8f56] text-white rounded-lg shadow-xl p-8 sm:p-10 md:p-12 text-center">
             <h2 className="text-base xs:text-lg sm:text-xl lg:text-2xl font-bold mb-4">Ready to Start Your B.Pharm Journey?</h2>
             <div className="border-b-2 border-white w-32 mx-auto mb-6"></div>
-            <p className="text-[10px] xs:text-xs sm:text-sm md:text-base mb-8">Join the 2026 batch and become a Registered Pharmacist in 4 years!</p>
+            <p className="text-[10px] xs:text-xs sm:text-sm md:text-base mb-8">Join the 2027-28 batch and become a Registered Pharmacist in 4 years!</p>
 
             {/* DEP-34 - enquiry form. Posts to the CRM from the server; a browser
                 cannot POST there directly - the endpoint sends no CORS header. */}
@@ -535,7 +537,7 @@ export default function BPharmAdmissionPage() {
               className="bg-white text-[#0b6d41] px-8 py-4 rounded-full text-[10px] sm:text-sm md:text-base font-bold hover:bg-[#FBFBEE] transition-all shadow-lg inline-block"
             >
               <span className="lg:hidden">Apply Now</span>
-              <span className="hidden lg:inline">Apply Now for B.Pharm 2026</span>
+              <span className="hidden lg:inline">Enquire for B.Pharm 2027-28</span>
             </a>
             <p className="mt-6 text-xs sm:text-sm">Admissions Open | Limited Seats | NAAC Accredited (A) · PCI Approved</p>
           </div>

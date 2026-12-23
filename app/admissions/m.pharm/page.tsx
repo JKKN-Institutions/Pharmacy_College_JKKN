@@ -24,6 +24,7 @@ import {
   Briefcase,
   FlaskConical,
 } from 'lucide-react'
+import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function MPharmAdmissionPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null)
@@ -101,7 +102,7 @@ export default function MPharmAdmissionPage() {
         'No. In Tamil Nadu, government-quota M.Pharm seats - in government colleges and in self-financing colleges such as JKKN - are filled by the Selection Committee through its own offline entrance examination; the 2026-27 prospectus (G.O.(D) No.952, 10.08.2026) does not use GPAT. The 2026-27 examination was held in Chennai on 23.08.2026, with marks out of 90. Management-quota seats at JKKN are filled on B.Pharm aggregate marks.',
     },
     {
-      question: 'What is the M.Pharm fee structure at JKKN for 2026?',
+      question: 'What is the M.Pharm fee structure at JKKN for 2026-27?',
       answer:
         'M.Pharm tuition fee for Management Quota is ₹75,000 per year across all six specialisations. Government Quota fee is As Per Government Norm. Hostel, mess, transport, exam, library, and other charges are additional. GPAT-qualified candidates may be eligible for AICTE stipend and fee concessions.',
     },
@@ -138,10 +139,10 @@ export default function MPharmAdmissionPage() {
         <div className="max-w-7xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/20 px-4 sm:px-6 py-2 rounded-full text-white font-bold text-[10px] sm:text-xs mb-4 sm:mb-6">
             <FlaskConical className="w-5 h-5 sm:w-6 sm:h-6" />
-            M.PHARM ADMISSIONS OPEN 2026
+            M.PHARM ADMISSION 2027-28
           </div>
           <h1 className="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
-            M.Pharm Admission 2026
+            M.Pharm Admission 2027-28
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-gray-100 max-w-3xl mx-auto">
             Master of Pharmacy (2 Years) — 6 specialisations at JKKN College of Pharmacy, NAAC A Grade
@@ -154,7 +155,7 @@ export default function MPharmAdmissionPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-[#0b6d41] px-6 sm:px-8 py-3 sm:py-4 rounded-full text-xs sm:text-sm font-bold hover:bg-[#FBFBEE] transition-all shadow-lg"
             >
-              Apply Now for M.Pharm 2026
+              Enquire for M.Pharm 2027-28
             </a>
           </div>
         </div>
@@ -277,8 +278,9 @@ export default function MPharmAdmissionPage() {
           <div className="mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <IndianRupee className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
-              Fee Structure 2026
+              Fee Structure 2026-27
             </h2>
+            <p className="text-xs sm:text-sm text-gray-600 mb-4">{NEXT_YEAR_FEE_NOTE}</p>
 
             <div className="overflow-x-auto w-full px-4 sm:px-0 -mx-4 sm:mx-0">
               <table className="w-full bg-white rounded-lg shadow-sm overflow-hidden border border-gray-200 text-[10px] sm:text-xs md:text-sm">
@@ -566,7 +568,7 @@ export default function MPharmAdmissionPage() {
           <div className="bg-gradient-to-r from-[#0b6d41] via-[#0f8f56] to-[#0f8f56] text-white rounded-lg shadow-xl p-8 sm:p-10 md:p-12 text-center">
             <h2 className="text-base xs:text-lg sm:text-xl lg:text-2xl font-bold mb-4">Specialise. Research. Lead.</h2>
             <div className="border-b-2 border-white w-32 mx-auto mb-6"></div>
-            <p className="text-[10px] xs:text-xs sm:text-sm md:text-base mb-8">Join the 2026 M.Pharm batch and pursue advanced pharmaceutical research at JKKN!</p>
+            <p className="text-[10px] xs:text-xs sm:text-sm md:text-base mb-8">Join the 2027-28 M.Pharm batch and pursue advanced pharmaceutical research at JKKN!</p>
             <a
               href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=admissions-m-pharm"
               target="_blank"
@@ -574,7 +576,7 @@ export default function MPharmAdmissionPage() {
               className="bg-white text-[#0b6d41] px-8 py-4 rounded-full text-[10px] sm:text-sm md:text-base font-bold hover:bg-[#FBFBEE] transition-all shadow-lg inline-block"
             >
               <span className="lg:hidden">Apply Now</span>
-              <span className="hidden lg:inline">Apply Now for M.Pharm 2026</span>
+              <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
             </a>
             <p className="mt-6 text-xs sm:text-sm">Admissions Open | NAAC Accredited (A) · PCI Approved</p>
           </div>
