@@ -274,7 +274,7 @@ export function generateBreadcrumbs(pathname: string): BreadcrumbItem[] {
       // /blog/campus/ is not a page (404, measured 2026-09-18). A middle crumb with no link made
       // Google's BreadcrumbList check fail ("Missing field item", GSC URL Inspection 2026-12-01),
       // so the "Campus News" crumb is left out: Home > Blog > post.
-      breadcrumbs.push({ name: formatSlug(segments[2]) })
+      breadcrumbs.push({ name: pageNameMap[segments[2]] ?? formatSlug(segments[2]) })
     } else {
       // /blog/[slug]
       breadcrumbs.push({ name: 'Blog', url: '/blog/' })
