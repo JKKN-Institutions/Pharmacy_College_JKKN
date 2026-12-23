@@ -102,7 +102,7 @@ export const topMenuItems: NavItem[] = [
       { label: "Academic Calendar", href: "/pdf/2025-2026  Academic Calender.pdf", target: "_blank" },
       {
         label: "Time Table",
-        href: "/academic/time-table",
+        href: "#",
         submenu: [
           { label: "B.Pharm Time Table 2025-26", href: "/bpharm-time-table" },
           { label: "Pharm.D Time Table 2025-26", href: "/pharmd-time-table" },
@@ -113,7 +113,7 @@ export const topMenuItems: NavItem[] = [
       { label: "Ordinances Pertaining To Examinations", href: "/ordinances" },
       {
         label: "COs _ POs",
-        href: "/academic/cos-pos",
+        href: "#",
         submenu: [
           { label: "B.PHARM", href: "/bpharm-cos-pos" },
           { label: "M.PHARM", href: "/mpharm-cos-pos" },
@@ -199,7 +199,7 @@ export const bottomMenuItems: NavItem[] = [
       { label: "Digital Campus", href: "/digital-campus" },
       {
         label: "Social Work Activities",
-        href: "/others/social-work-activities",
+        href: "#",
         submenu: [
           { label: "Youth Red Cross", href: "/youth-red-cross" },
           { label: "Red Ribbon Club", href: "/red-ribbon-club" },
