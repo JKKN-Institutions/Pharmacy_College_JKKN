@@ -396,7 +396,7 @@ function EnquiryDialog({
               className="col-start-1 row-start-1 md:row-span-2 self-start md:self-center block rounded-lg overflow-hidden shadow-lg"
             >
               <Image
-                src="/images/pharmacy-pop-up-poster-2027-28.webp"
+                src="/images/pharmacy-pop-up-poster-2027-28-v2.webp"
                 alt="JKKN College of Pharmacy Admissions 2027-28 poster"
                 width={500}
                 height={500}

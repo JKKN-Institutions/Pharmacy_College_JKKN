@@ -43,7 +43,7 @@ export default function HomepagePopup() {
         </button>
         <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=components-homepagepopup" target="_blank" rel="noopener noreferrer">
           <Image
-            src="/images/pharmacy-pop-up-poster-2027-28.webp"
+            src="/images/pharmacy-pop-up-poster-2027-28-v2.webp"
             alt="JKKN College of Pharmacy Admissions 2027-28 poster"
             width={500}
             height={500}
