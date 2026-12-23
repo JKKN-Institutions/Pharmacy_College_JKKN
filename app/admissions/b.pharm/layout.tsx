@@ -3,7 +3,7 @@ import { HowToSchema, SpeakableWebPageSchema, CourseSchema } from '@/components/
 
 export const metadata: Metadata = {
   title: 'B.Pharm Admission 2027-28 - Fees, Eligibility, Seats',
-  description: 'B.Pharm admission 2027-28 at JKKN: 4-year PCI-approved degree, NAAC A. Eligibility: pass in 10+2 PCM/B. MQ fee ₹1,40,000 (2026-27); GQ via TN Selection Committee.',
+  description: 'B.Pharm admission 2027-28 at JKKN: 4-year PCI-approved degree, NAAC A. Pass in 10+2 PCM/B. MQ fee ₹1,40,000 (2026-27); GQ via Selection Committee.',
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/admissions/b.pharm',
   },

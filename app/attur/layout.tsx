@@ -3,7 +3,7 @@ import Header from '@/components/Header'
 
 export const metadata: Metadata = {
   title: 'Pharmacy College near Attur — Admission 2027-28 | JKKN',
-  description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28.',
+  description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28',
   keywords: [
     'pharmacy college near attur',
     'pharmacy college in attur',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Pharmacy College near Attur — Admission 2027-28 | JKKN',
-    description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28.',
+    description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28',
     url: 'https://pharmacy.jkkn.ac.in/attur/',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Pharmacy College near Attur — Admission 2027-28 | JKKN',
-    description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28.',
+    description: 'Pharmacy college near Attur: JKKN College of Pharmacy, 108 km from Attur. PCI approved, NAAC A, 78% placed (2024-25). B.Pharm, M.Pharm, Pharm.D. Enquire 2027-28',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },
 }
