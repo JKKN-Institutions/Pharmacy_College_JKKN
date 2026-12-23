@@ -1412,7 +1412,7 @@ export default function PharmaceuticalChemistryPage() {
                 2
               </div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Registration (October-November 2025)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-3">GPAT Registration</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Register on NTA GPAT website. Pharmaceutical Chemistry has highest GPAT weightage (30-35 questions), giving chemistry-strong learners an advantage. Pay fees (₹1,400 General, ₹700 SC/ST/OBC). Focus preparation on Pharmaceutical Chemistry section.</p>
               </div>
             </div>

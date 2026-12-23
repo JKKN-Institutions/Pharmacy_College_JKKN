@@ -869,7 +869,7 @@ export default function BestPharmacyCollegesTamilNadu() {
           </p>
           <p className="text-[#d4f1e4] text-base sm:text-lg max-w-2xl mx-auto mb-8">
             Join JKKN College of Pharmacy — PCI approved, NAAC A Grade, 78%
-            placement rate (2024-25). Applications open for B.Pharm, M.Pharm, and
+            placement rate (2024-25). Enquiries for 2027-28 are open for B.Pharm, M.Pharm, and
             Pharm.D programs.
           </p>
           <div className="flex flex-col items-center justify-center gap-4">

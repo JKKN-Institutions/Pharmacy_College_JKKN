@@ -578,7 +578,7 @@ export default function MPharmAdmissionPage() {
               <span className="lg:hidden">Apply Now</span>
               <span className="hidden lg:inline">Enquire for M.Pharm 2027-28</span>
             </a>
-            <p className="mt-6 text-xs sm:text-sm">Admissions Open | NAAC Accredited (A) · PCI Approved</p>
+            <p className="mt-6 text-xs sm:text-sm">Enquiries Open 2027-28 | NAAC Accredited (A) · PCI Approved</p>
           </div>
         </div>
       </main>

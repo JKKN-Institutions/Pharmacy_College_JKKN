@@ -1208,7 +1208,7 @@ export default function PharmaceuticsPage() {
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] text-white rounded-full flex items-center justify-center font-bold text-xl">1</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Registration (October-November 2025)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Registration</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Register on NTA GPAT official website (gpat.nta.nic.in). Upload photograph, signature, and B.Pharm certificate. Pay application fees online (₹1,400 for General, ₹700 for SC/ST/OBC). Download admit card 7-10 days before exam.</p>
               </div>
             </div>

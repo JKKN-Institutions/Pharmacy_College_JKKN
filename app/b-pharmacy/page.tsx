@@ -1484,7 +1484,7 @@ export default function BPharmacyPage() {
               <span className="lg:hidden">Apply Now</span>
               <span className="hidden lg:inline">Enquire for B.Pharm 2027-28</span>
             </a>
-            <p className="mt-6 text-xs sm:text-sm">Admission Open | Limited Seats Available | PCI Approved</p>
+            <p className="mt-6 text-xs sm:text-sm">Enquiries Open 2027-28 | PCI Approved</p>
           </div>
         </div>
 

@@ -539,7 +539,7 @@ export default function BPharmAdmissionPage() {
               <span className="lg:hidden">Apply Now</span>
               <span className="hidden lg:inline">Enquire for B.Pharm 2027-28</span>
             </a>
-            <p className="mt-6 text-xs sm:text-sm">Admissions Open | Limited Seats | NAAC Accredited (A) · PCI Approved</p>
+            <p className="mt-6 text-xs sm:text-sm">Enquiries Open 2027-28 | NAAC Accredited (A) · PCI Approved</p>
           </div>
         </div>
       </main>

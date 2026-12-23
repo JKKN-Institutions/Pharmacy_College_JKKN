@@ -1358,7 +1358,7 @@ export default function PharmacyPracticePage() {
             <div className="flex items-start gap-4">
               <div className="bg-[#ffde59] text-[#032816] rounded-full w-12 h-12 flex items-center justify-center font-bold text-base xs:text-lg sm:text-xl flex-shrink-0">2</div>
               <div className="flex-1">
-                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Registration (October-November 2025)</h3>
+                <h3 className="text-sm xs:text-base sm:text-lg font-bold text-[#0b6d41] mb-2">GPAT Registration</h3>
                 <p className="text-xs sm:text-sm text-gray-700">Register on NTA GPAT website if targeting government colleges or merit-based scholarship. Some private colleges accept direct admission without GPAT. Pay fees (₹1,400 General, ₹700 SC/ST/OBC).</p>
               </div>
             </div>
