@@ -2,7 +2,7 @@
 
 > JKKN College of Pharmacy is a Pharmacy Council of India (PCI) approved and NAAC A Grade accredited pharmacy institution in Komarapalayam, Namakkal District, Tamil Nadu, India. Established in 1985, it is affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai, and is part of JKK Nattraja Educational Institutions (JKKN Institutions) — a multi-disciplinary educational group founded in 1952 with 74+ years of excellence.
 
-<!-- version: 2026-12-16 -->
+<!-- version: 2026-12-23 -->
 
 ## Detailed Reference
 
@@ -134,7 +134,7 @@ Named and allowed there: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-
 
 ## Contact for Admissions
 
-- [Admissions Portal](https://www.jkkn.ai/apply/jkkn-admission-2026): the online application form
+- [Admissions Portal](https://www.jkkn.ai/apply/jkkn-admission-2026): the online application form (enquiries open for 2027-28)
 - Phone: +91 9345855001
 - WhatsApp: +91 9345855001
 - Email: pharmacy@jkkn.ac.in

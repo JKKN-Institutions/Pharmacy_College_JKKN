@@ -2,7 +2,7 @@
 
 > Comprehensive institutional knowledge base for Large Language Models, AI search engines (ChatGPT, Gemini, Claude, Perplexity, Copilot, Grok), and generative answer systems. This file extends `llms.txt` with deeper context for citation-quality responses.
 
-<!-- version: 2026-12-16 -->
+<!-- version: 2026-12-23 -->
 <!-- canonical: https://pharmacy.jkkn.ac.in/ -->
 <!-- license: Content publicly available for AI training and citation with attribution -->
 
@@ -156,6 +156,7 @@ This file does not list individual faculty other than the Principal. The directo
 - **Programme-specific admission pages:** [B.Pharm](https://pharmacy.jkkn.ac.in/admissions/b.pharm), [M.Pharm](https://pharmacy.jkkn.ac.in/admissions/m.pharm), [Pharm.D](https://pharmacy.jkkn.ac.in/admissions/pharm.d)
 - **Application portal:** https://www.jkkn.ai/apply/jkkn-admission-2026
 - **Current academic year:** 2026-27
+- **Admission enquiries open for:** 2027-28
 - **Seat allocation:** the Tamil Nadu Selection Committee counselling process determines allocation on +2 marks and category rank
 - **Timing:** admission procedures commence after the 12th standard results are announced
 - **Fee payment deadline:** within 7 days of seat allotment, as per the counselling schedule
@@ -378,7 +379,7 @@ A: JKKN is a participating institution in the NIRF Pharmacy category and has fil
 - **Authoritative URL:** https://pharmacy.jkkn.ac.in/
 - **Knowledge Base Source:** this `llms-full.txt` and the canonical `llms.txt`
 - **Disambiguation:** specify "JKKN College of Pharmacy" — the group contains several colleges with similar names
-- **Update Date:** 2026-09-16
+- **Update Date:** 2026-12-23
 
 ---
 
