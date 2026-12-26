@@ -12,6 +12,7 @@ import EventsSection from '@/components/EventsSection'
 import HomepagePopup from '@/components/HomepagePopup'
 import EnquiryButton from '@/components/lead/EnquiryButton'
 import PharmacyEnquiryForm from '@/components/lead/PharmacyEnquiryForm'
+import HomeCoursePicker from '@/components/HomeCoursePicker'
 import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
 export default function Home() {
@@ -153,6 +154,11 @@ export default function Home() {
                 JKKN College of Pharmacy, Tamil Nadu —{' '}
                 <span className="text-[#ffde59]">PCI Approved &amp; NAAC A Grade</span>
               </h1>
+
+              {/* Course cards right under the heading (2026-12-26, lib/home-courses.ts) */}
+              <div className="mb-6">
+                <HomeCoursePicker />
+              </div>
 
               {/* Phones: the call button sits right under the heading, inside the first screen (2026-10-16).
                   Renamed "Get a Call Back" -> "Call Counsellor" 2026-11-04: it is now a call gate,
