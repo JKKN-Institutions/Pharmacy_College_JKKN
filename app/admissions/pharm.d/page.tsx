@@ -144,6 +144,31 @@ export default function PharmDAdmissionPage() {
       <main className="flex-1">
         <div className="max-w-7xl mx-auto px-4 xs:px-5 sm:px-6 lg:px-8 py-8 sm:py-10 md:py-12 lg:py-16">
 
+          {/* 2026-12-28 (user's OK): the question this page is found for - "pharm d counselling date" - answered first;
+              the full official list was 8 phone screens down and stays there (#counselling-dates). Same dates as
+              that list. When the 2027-28 notification comes (2026: 21 June), change both on the same day. */}
+          <div className="max-w-xl mx-auto mb-6 bg-white rounded-xl border-l-4 border-[#0b6d41] p-4 sm:p-5 shadow-sm text-[15px] leading-relaxed text-[#032816]">
+            <h2 className="mb-1.5 text-xl font-bold leading-snug text-[#0b6d41]">Pharm.D Counselling Date 2027, Tamil Nadu</h2>
+            <p className="mb-2">
+              <strong>2027-28 dates are not announced yet.</strong> There is no entrance exam: Pharm.D rank is on +2 science
+              marks. Last year (2026-27):
+            </p>
+            <ul className="list-disc space-y-0.5 pl-5">
+              <li>Apply online: 21 June to 12 July 2026</li>
+              <li>Rank list: 12 August 2026</li>
+              <li>Round 1 result: 11 September 2026</li>
+              <li>Round 2 result: 28 October 2026</li>
+            </ul>
+            <p className="mt-2 text-xs text-gray-600">
+              Source: Selection Committee,{' '}
+              <a href="https://tnmedicalselection.net/Notification.aspx" target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">
+                tnmedicalselection.net
+              </a>
+              , read 28 December 2026.{' '}
+              <a href="#counselling-dates" className="text-[#0b6d41] underline">All dates and rounds</a>
+            </p>
+          </div>
+
           {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat 14.1 of 16.9 screens down. */}
           <div className="max-w-xl mx-auto mb-8 sm:mb-10">
             <PharmacyEnquiryForm sourcePage="admissions-pharm-d-top" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Pharm.D 2027-28 - Talk to Our Admission Team" />
@@ -366,7 +391,7 @@ export default function PharmDAdmissionPage() {
           </div>
 
           {/* Important Dates */}
-          <div className="mb-6 sm:mb-8 md:mb-10">
+          <div id="counselling-dates" className="scroll-mt-28 mb-6 sm:mb-8 md:mb-10">
             <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 flex items-center gap-3">
               <Calendar className="w-6 h-6 sm:w-8 sm:h-8 text-[#0b6d41]" />
               Pharm.D Counselling Dates (Official)

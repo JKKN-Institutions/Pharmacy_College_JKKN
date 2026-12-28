@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import { HowToSchema, SpeakableWebPageSchema, CourseSchema } from '@/components/SchemaOrg'
 
 export const metadata: Metadata = {
-  title: 'Pharm.D Admission 2027-28: Eligibility, Fees, Dates | JKKN',
+  title: 'Pharm.D Counselling Date 2027 Tamil Nadu, Admission | JKKN',
   description: 'Pharm.D (6 years) and Pharm.D Post Baccalaureate (3 years) admission 2027-28 at JKKN: TN eligibility, fees, documents and official 2026-27 counselling dates.',
   alternates: {
     canonical: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d',
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
     url: 'https://pharmacy.jkkn.ac.in/admissions/pharm.d',
-    title: 'Pharm.D Admission 2027-28: Eligibility, Fees, Dates | JKKN',
+    title: 'Pharm.D Counselling Date 2027 Tamil Nadu, Admission | JKKN',
     description: 'Pharm.D (6 years) and Pharm.D Post Baccalaureate (3 years) admission 2027-28 at JKKN: TN eligibility, fees, documents and official 2026-27 counselling dates.',
     images: [
       {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharm.D Admission 2027-28: Eligibility, Fees, Dates | JKKN',
+    title: 'Pharm.D Counselling Date 2027 Tamil Nadu, Admission | JKKN',
     description: 'Pharm.D (6 years) and Pharm.D Post Baccalaureate (3 years) admission 2027-28 at JKKN: TN eligibility, fees, documents and official 2026-27 counselling dates.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

@@ -167,7 +167,7 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'Pharm D Colleges in Tamilnadu: 6-Year PCI Course | JKKN',
+  title: 'Pharm D Colleges in Tamilnadu: List of 52, Seats | JKKN',
   description: 'Pharm D at JKKN, Komarapalayam: TN govt-quota seats on +2 marks, no NEET. 6-year PCI-approved course with 1-year hospital clerkship. Enquire now.',
   keywords: [
     'best pharm d colleges in tamilnadu',
@@ -185,7 +185,7 @@ export const metadata: Metadata = {
     canonical: 'https://pharmacy.jkkn.ac.in/pharm-d/',
   },
   openGraph: {
-    title: 'Pharm D Colleges in Tamilnadu: 6-Year PCI Course | JKKN',
+    title: 'Pharm D Colleges in Tamilnadu: List of 52, Seats | JKKN',
     description: 'Pharm D at JKKN, Komarapalayam: TN govt-quota seats on +2 marks, no NEET. 6-year PCI-approved course with 1-year hospital clerkship. Enquire now.',
     url: 'https://pharmacy.jkkn.ac.in/pharm-d/',
     siteName: 'JKKN College of Pharmacy',
@@ -202,7 +202,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pharm D Colleges in Tamilnadu: 6-Year PCI Course | JKKN',
+    title: 'Pharm D Colleges in Tamilnadu: List of 52, Seats | JKKN',
     description: 'Pharm D at JKKN, Komarapalayam: TN govt-quota seats on +2 marks, no NEET. 6-year PCI-approved course with 1-year hospital clerkship. Enquire now.',
     images: ['/images/Pharmacy-Homepage-Hero-Banner-Image.webp'],
   },

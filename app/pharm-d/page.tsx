@@ -9,6 +9,9 @@ import Header from '@/components/Header'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/pharmacy-programmes";
 
+const PHARMD_SEATS_TOTAL = PHARMD_COLLEGES_TN.reduce((sum, c) => sum + c.seats, 0);
+const PHARMD_NAMAKKAL = PHARMD_COLLEGES_TN.filter((c) => c.district === 'Namakkal').length;
+
 export default function PharmDPage() {
   const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null);
   const [pdDistrict, setPdDistrict] = useState('All');
@@ -77,6 +80,253 @@ export default function PharmDPage() {
         </div>
       </div>
 
+      {/* 2026-12-28 (user's OK): the answer, the form and the college list come first. Visitors reach this page by
+          searching "pharm d colleges in tamilnadu" and "government colleges" (GSC 2026-05-01..08-31: 60,289
+          impressions, 0.9% clicked), but the list sat 52 phone screens down. Nothing was removed: the "What is
+          Pharm.D" section and everything after it follow the list. Numbers come from lib/pharmd-colleges-tn.ts. */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-3">
+        <div className="max-w-xl mx-auto bg-white rounded-xl border-l-4 border-[#0b6d41] p-4 sm:p-5 shadow-sm text-[15px] leading-relaxed text-[#032816]">
+          <p className="mb-2">
+            <strong className="text-[#0b6d41]">
+              Tamil Nadu has {PHARMD_COLLEGES_TN.length} Pharm.D colleges with {PHARMD_SEATS_TOTAL.toLocaleString('en-IN')} seats.
+            </strong>{' '}
+            None of them is a government college. Namakkal district, where JKKN is, has {PHARMD_NAMAKKAL}.
+          </p>
+          <p className="mb-3">
+            <strong className="text-[#0b6d41]">JKKN fee 2026-27:</strong> management quota ₹2,75,000 a year (day scholar) or
+            ₹3,25,000 with hostel. Government quota: As Per Government Norm.
+          </p>
+          <a
+            href="#pharmd-colleges-list"
+            className="inline-flex min-h-[44px] items-center rounded-full bg-[#ffde59] px-6 py-2.5 font-bold text-[#032816] transition-colors hover:bg-[#e6c64d]"
+          >
+            See all {PHARMD_COLLEGES_TN.length} colleges
+          </a>
+          <p className="mt-2 text-xs text-gray-600">
+            Source: The Tamil Nadu Dr. M.G.R. Medical University, Pharm.D affiliated colleges 2025-26. Deemed universities are not on this list.
+          </p>
+        </div>
+      </div>
+
+      {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat 75.6 of 78.8 screens down. */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
+        <div className="max-w-xl mx-auto">
+          <PharmacyEnquiryForm sourcePage="pharm-d-top" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Pharm.D at JKKN - Talk to Our Admission Team" />
+        </div>
+      </div>
+
+      {/* Top Institutions Offering Pharm.D Programmes */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div className="flex items-center gap-3 mb-4">
+          <Building2 className="w-8 h-8 text-[#0b6d41]" />
+          <h2 className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-[#032816]">Pharm.D Colleges in Tamil Nadu: Official List and Seats</h2>
+        </div>
+
+        <div className="bg-white border-l-4 border-[#0b6d41] rounded-lg p-4 mb-6 shadow-sm">
+          <p className="text-xs sm:text-sm text-[#032816]">
+            <strong>Quick answer:</strong> Tamil Nadu has 52 Pharm.D colleges affiliated to The Tamil Nadu Dr. M.G.R. Medical University,
+            with 1,560 sanctioned seats (30 each) in the 2025-26 list. All 52 are self-financing; the list has no government
+            college. In 2026-27, the Selection Committee offered 976 government-quota Pharm.D seats in 51 of them.
+          </p>
+        </div>
+
+        <div className="mb-4">
+          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">How many Pharm.D colleges are in Tamil Nadu?</h3>
+
+          <p className="text-xs sm:text-sm text-[#032816] mb-4">
+            The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s Pharm.D affiliation list for 2025-26
+            carries <strong>52 colleges and 1,560 sanctioned Pharm.D seats</strong>, and it has no
+            government section &mdash; every affiliated Pharm.D college in the state is self-financing.
+            Deemed universities such as JSS College of Pharmacy (Ooty), SRM and Sri Ramachandra run
+            Pharm.D under their own deemed status and are not on that list. JKKN College of Pharmacy
+            (Komarapalayam, Namakkal district, institute code 32) is on it, with 30 Pharm.D seats.
+            <span className="block mt-2 text-[11px] sm:text-xs text-gray-500">Source: The Tamil Nadu Dr. M.G.R. Medical University,
+            &ldquo;Pharm.D. &mdash; Affiliated Colleges/Institutions for the Academic Year 2025-26&rdquo;, dated 11 August 2026.</span>
+          </p>
+
+          {/* Pharm.D by district - the Kongu belt. Every figure from the TNMGRMU Pharm.D
+              affiliation list 2025-26 (11.08.2026). These three districts are where our
+              students come from, and "pharm d colleges in <district>" had ZERO impressions
+              in 90 days because nothing on the site answered it. */}
+          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">Pharm.D Colleges by District &mdash; the Kongu Belt</h3>
+          <div className="overflow-x-auto">
+            <table className="min-w-full text-left text-[11px] sm:text-xs bg-white rounded-lg border border-gray-200">
+              <thead className="bg-[#0b6d41] text-white">
+                <tr>
+                  <th className="px-3 py-2.5 font-semibold">District</th>
+                  <th className="px-3 py-2.5 font-semibold">Pharm.D colleges</th>
+                  <th className="px-3 py-2.5 font-semibold">Sanctioned seats</th>
+                  <th className="px-3 py-2.5 font-semibold">Who they are</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 text-gray-800">
+                <tr className="bg-[#FBFBEE] font-semibold">
+                  <td className="px-3 py-2.5 align-top">Namakkal <span className="font-normal">(JKKN&rsquo;s district)</span></td>
+                  <td className="px-3 py-2.5 align-top">7</td>
+                  <td className="px-3 py-2.5 align-top">210</td>
+                  <td className="px-3 py-2.5 align-top font-normal">JKKN College of Pharmacy, Annai J.K.K. Sampoorani Ammal, Excel, P.G.P., Paavai, Senghundhar, Swamy Vivekanandha</td>
+                </tr>
+                <tr>
+                  <td className="px-3 py-2.5 align-top font-semibold">Erode</td>
+                  <td className="px-3 py-2.5 align-top">6</td>
+                  <td className="px-3 py-2.5 align-top">180</td>
+                  <td className="px-3 py-2.5 align-top">The Erode College of Pharmacy, Nandha, Vellalar, JKK Munirajah, S.S.M., Shree Venkateshwara</td>
+                </tr>
+                <tr>
+                  <td className="px-3 py-2.5 align-top font-semibold">Salem</td>
+                  <td className="px-3 py-2.5 align-top">2</td>
+                  <td className="px-3 py-2.5 align-top">60</td>
+                  <td className="px-3 py-2.5 align-top">Sri Shanmugha College of Pharmacy (Morur), Vivekanandha Pharmacy College for Women (Veerachipalayam)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] sm:text-xs text-gray-500 mt-2">
+            Each of these colleges is sanctioned 30 Pharm.D seats. Salem district has only two, which is
+            why students from the Sankari and Edappadi side often look across the district line. Full
+            district pages: <a href="/erode/" className="text-[#0b6d41] underline">Erode</a>,{' '}
+            <a href="/namakkal/" className="text-[#0b6d41] underline">Namakkal</a>,{' '}
+            <a href="/salem/" className="text-[#0b6d41] underline">Salem</a>.
+          </p>
+
+          {/* Full official list - TNMGRMU Pharm.D list 2025-26 (11.08.2026) + DME 2026-27 round-1 seat matrix
+              (07.09.2026). Data and source notes: lib/pharmd-colleges-tn.ts */}
+          <h3 id="pharmd-colleges-list" className="scroll-mt-28 text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">All 52 Pharm.D Colleges in Tamil Nadu (Official List)</h3>
+          {/* 2026-11-30: "pharm d colleges in tamilnadu list pdf" - people ask for the PDF itself; a Scribd copy ranks #2. */}
+          <p className="mb-3">
+            <a
+              href={TNMGRMU_PHARMD_LIST_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
+            >
+              Download the official Pharm.D college list (TNMGRMU PDF)
+            </a>
+          </p>
+          <div className="flex flex-wrap items-center gap-2 mb-3">
+            <label htmlFor="pd-district" className="text-xs sm:text-sm font-semibold text-[#032816]">District</label>
+            <select
+              id="pd-district"
+              value={pdDistrict}
+              onChange={(e) => setPdDistrict(e.target.value)}
+              className="border border-[#0f8f56] rounded-md px-3 py-2 text-xs sm:text-sm bg-white text-[#032816] min-h-[40px]"
+            >
+              <option value="All">All districts ({PHARMD_COLLEGES_TN.length})</option>
+              {PHARMD_DISTRICTS.map((d) => (
+                <option key={d.name} value={d.name}>{d.name} ({d.count})</option>
+              ))}
+            </select>
+            <span className="text-[11px] sm:text-xs text-gray-600">
+              {pdShown.length} {pdShown.length === 1 ? 'college' : 'colleges'} &middot; {pdShown.reduce((a, c) => a + c.seats, 0)} Pharm.D seats
+            </span>
+          </div>
+          <div className="overflow-x-auto max-h-[480px] overflow-y-auto border border-gray-200 rounded-lg">
+            <table className="min-w-full text-left text-[11px] sm:text-xs bg-white">
+              <thead className="bg-[#0b6d41] text-white sticky top-0">
+                <tr>
+                  <th className="px-3 py-2.5 font-semibold">College</th>
+                  <th className="px-3 py-2.5 font-semibold">District</th>
+                  <th className="px-3 py-2.5 font-semibold">Pharm.D seats</th>
+                  <th className="px-3 py-2.5 font-semibold">Govt-quota seats 2026-27*</th>
+                  <th className="px-3 py-2.5 font-semibold">Since**</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 text-gray-800">
+                {pdShown.map((c) => (
+                  <tr key={c.name} className={c.jkkn ? 'bg-[#FBFBEE] font-semibold' : ''}>
+                    <td className="px-3 py-2 align-top">{c.name}</td>
+                    <td className="px-3 py-2 align-top">{c.district}</td>
+                    <td className="px-3 py-2 align-top">{c.seats}</td>
+                    <td className="px-3 py-2 align-top">{c.gq === null ? 'Not in the round 1 list' : c.gq}</td>
+                    <td className="px-3 py-2 align-top">{c.since}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[11px] sm:text-xs text-gray-500 mt-2">
+            Sources: The Tamil Nadu Dr. M.G.R. Medical University,{' '}
+            <a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">Pharm.D affiliated colleges 2025-26</a>{' '}
+            (dated 11.08.2026) - college, district, seats. *Selection Committee, DME Tamil Nadu, Pharm.D 2026-27 round 1 seat matrix
+            (07.09.2026, 976 seats in 51 colleges) on the{' '}
+            <a href={DME_NOTIFICATIONS_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">notifications page</a>.
+            **The university list&rsquo;s &ldquo;Year of PA issued&rdquo;. The rest of the 30 seats in each college are management quota.
+          </p>
+
+          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">Is there a government Pharm.D college in Tamil Nadu?</h3>
+          <p className="text-xs sm:text-sm text-[#032816] mb-4">
+            No government college is on the university&rsquo;s 2025-26 Pharm.D list, and the Selection Committee&rsquo;s 2026-27 Pharm.D
+            prospectus admits students only to self-financing colleges. &ldquo;Government quota&rdquo; means seats inside these colleges,
+            allotted by the Selection Committee on +2 marks through online counselling, at the government-quota fee (As Per Government Norm). See the{' '}
+            <a href="/blog/campus/pharmd-counselling-tamil-nadu-2026-guide/" className="text-[#0b6d41] underline">Pharm.D counselling guide</a>.
+          </p>
+
+          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-6 mb-3">Is there an official &ldquo;top 10&rdquo; list of Pharm.D colleges?</h3>
+          <p className="text-xs sm:text-sm text-[#032816] mb-2">
+            No. NIRF, the government ranking, ranks pharmacy institutions as a whole, not the Pharm.D course alone, and the
+            &ldquo;top 10&rdquo; pages on listing sites are those sites&rsquo; own picks. Check any college on three official points instead:
+          </p>
+          <ol className="list-decimal pl-5 space-y-1 text-xs sm:text-sm text-[#032816] mb-6">
+            <li><strong>PCI approval</strong> for Pharm.D - the Pharmacy Council of India&rsquo;s approved-institutions list on pci.nic.in.</li>
+            <li><strong>University affiliation</strong> - the college must be on The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s Pharm.D list (the table above).</li>
+            <li><strong>Hospital training</strong> - Pharm.D ends with a one-year internship or residency; ask which hospital and for how long.</li>
+          </ol>
+          <p className="text-xs sm:text-sm text-[#032816] mb-6">
+            How to read each official source:{' '}
+            <a href="/blog/campus/where-the-official-pharm-d-college-list-comes-from/" className="text-[#0b6d41] underline">where the Pharm.D college list comes from</a>.
+          </p>
+
+          {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat far below the colleges list a list-search visitor came for. */}
+          <div className="max-w-xl mx-auto mb-6">
+            <PharmacyEnquiryForm sourcePage="pharm-d-list" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Considering JKKN? Talk to Our Admission Team" />
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="bg-gradient-to-br from-[#d4f1e4] to-[#d4f1e4] rounded-lg shadow-lg p-6 border-l-4 border-[#0b6d41]">
+              <h4 className="text-xs xs:text-sm sm:text-base font-bold text-[#032816] mb-3">JKKN College of Pharmacy, Komarapalayam</h4>
+              <p className="text-xs sm:text-sm text-[#032816] mb-2"><span className="font-semibold">Type:</span> Self-financing, PCI approved, NAAC A Grade</p>
+              <p className="text-xs sm:text-sm text-[#032816] mb-2"><span className="font-semibold">Location:</span> Komarapalayam, Namakkal district, Tamil Nadu</p>
+              <p className="text-xs sm:text-sm text-[#032816] mb-3"><span className="font-semibold">Highlights:</span> Pharm.D 30 seats and Pharm.D (Post Baccalaureate) 10 seats, affiliated to Tamil Nadu Dr. M.G.R. Medical University. Government-quota seats offered in 2026-27 round 1: 15 (Pharm.D) and 5 (Pharm.D PB).</p>
+              <p className="text-xs font-semibold text-[#0b6d41]">Fee: ₹2,75,000/year day scholar, ₹3,25,000/year with hostel (management quota)</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Selecting the Right College */}
+        <div className="bg-white rounded-xl p-6 border-l-4 border-[#0b6d41] mt-6">
+          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#032816] mb-4">Selecting the Right Pharm.D College - Critical Factors</h3>
+
+          <div className="grid md:grid-cols-2 gap-4">
+            <div>
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Hospital Affiliations (Most Important!)</h4>
+              <p className="text-xs sm:text-sm text-[#032816] mb-4">Pharm.D education is 50% learning studio, 50% hospital practice. College must have strong hospital tie-ups for your clinical rotations and internship. Check if college has own hospital or MoUs with reputable multi-specialty hospitals.</p>
+
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">PCI Approval & Accreditation</h4>
+              <p className="text-xs sm:text-sm text-[#032816] mb-4">Verify college is approved by Pharmacy Council of India (PCI) for Pharm.D programme. Check NAAC accreditation grade (A+ or A preferred). Ensures degree recognition nationwide.</p>
+
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Clinical Faculty Expertise</h4>
+              <p className="text-xs sm:text-sm text-[#032816]">Do faculty have real clinical experience? Look for Pharm.D/M.Pharm Clinical Pharmacy qualified teachers. Faculty with hospital pharmacy background provide better clinical mentorship.</p>
+            </div>
+
+            <div>
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Location & Healthcare Ecosystem</h4>
+              <p className="text-xs sm:text-sm text-[#032816] mb-4">Cities with multiple hospitals (metros, tier-2 cities) offer better internship opportunities. Access to diverse patient cases - corporate hospitals, government hospitals, specialty centers. Networking opportunities with healthcare professionals.</p>
+
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Placement Support & Alumni Network</h4>
+              <p className="text-xs sm:text-sm text-[#032816] mb-4">Check placement records for clinical pharmacist positions (not just pharma company jobs). Strong alumni working in hospital pharmacy can open doors. College relationships with hospital chains (Apollo, Fortis, Manipal, etc.).</p>
+
+              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Fee vs Outcomes Balance</h4>
+              <p className="text-xs sm:text-sm text-[#032816]">High fees acceptable if clinical training quality is genuinely superior. Government-quota seats = the government-quota fee, allotted through Selection Committee counselling; management-quota seats = the college fee. Either way, verify hospital training first!</p>
+            </div>
+          </div>
+
+          <div className="mt-6 bg-[#FBFBEE] rounded-lg p-3 border-l-4 border-[#0f8f56]">
+            <p className="font-semibold text-xs sm:text-sm text-[#032816] mb-2">Reality Check:</p>
+            <p className="text-xs sm:text-sm text-[#032816]">A Pharm.D degree from a college with weak hospital affiliations is NOT worth it at any price. Your clinical skills and confidence - which determine your career success - depend entirely on quality of hospital exposure during your training. Choose wisely!</p>
+          </div>
+        </div>
+      </div>
+
       {/* What is Pharm.D Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="bg-white rounded-2xl p-2 sm:p-3 md:p-4 lg:p-6 border-l-4 border-[#0f8f56]">
@@ -84,7 +334,7 @@ export default function PharmDPage() {
 
           <div className="snippet-answer speakable-summary text-xs sm:text-sm text-[#032816] leading-relaxed space-y-4 mb-4">
             <p>
-              Pharm.D (Doctor of Pharmacy) is a professional doctorate programme focusing on clinical pharmacy practice, patient care, and medication therapy management. Unlike research-oriented <Link href="/phd" className="text-[#0b6d41] font-semibold hover:underline">PhD</Link>, Pharm.D emphasizes direct patient interaction, clinical decision-making, and pharmaceutical care in hospital settings. The programme exists in two pathways in India: <span className="text-[#0b6d41] font-semibold">Pharm.D (6 years after 12th standard)</span> comprising 5 years academic coursework and 1 year clinical clerkships in hospitals, and <span className="text-[#0b6d41] font-semibold">Pharm.D (Post Baccalaureate) or Pharm.D (PB) (3 years after <Link href="/b-pharmacy" className="text-[#0b6d41] font-semibold hover:underline">B.Pharm</Link>)</span> comprising 2 years advanced clinical pharmacy coursework and 1 year hospital clerkships. Both pathways lead to the same clinical pharmacist qualification. Graduates work as clinical pharmacists in hospitals providing medication reviews, patient counselling, therapeutic drug monitoring, participation in healthcare teams, adverse drug reaction management, and evidence-based pharmaceutical care. Learners can also pursue advanced specialisation through<Link href="/m-pharmacy" className="text-[#0b6d41] font-semibold hover:underline">M.Pharmacy</Link> programmes. Career opportunities include clinical pharmacist positions in multi-specialty hospitals (₹25,000-60,000/month initially, ₹60,000-1,50,000/month with experience), critical care pharmacy, oncology pharmacy, clinical research, drug information services, and academia.
+              Pharm.D (Doctor of Pharmacy) is a professional doctorate programme focusing on clinical pharmacy practice, patient care, and medication therapy management. Unlike research-oriented <Link href="/phd" className="text-[#0b6d41] font-semibold hover:underline">PhD</Link>, Pharm.D emphasizes direct patient interaction, clinical decision-making, and pharmaceutical care in hospital settings. The programme exists in two pathways in India: <span className="text-[#0b6d41] font-semibold">Pharm.D (6 years after 12th standard)</span> comprising 5 years academic coursework and 1 year clinical clerkships in hospitals, and <span className="text-[#0b6d41] font-semibold">Pharm.D (Post Baccalaureate) or Pharm.D (PB) (3 years after <Link href="/b-pharmacy" className="text-[#0b6d41] font-semibold hover:underline">B.Pharm</Link>)</span> comprising 2 years advanced clinical pharmacy coursework and 1 year hospital clerkships. Both pathways lead to the same clinical pharmacist qualification. Graduates work as clinical pharmacists in hospitals providing medication reviews, patient counselling, therapeutic drug monitoring, participation in healthcare teams, adverse drug reaction management, and evidence-based pharmaceutical care. Learners can also pursue advanced specialisation through <Link href="/m-pharmacy" className="text-[#0b6d41] font-semibold hover:underline">M.Pharmacy</Link> programmes. Career opportunities include clinical pharmacist positions in multi-specialty hospitals, critical care pharmacy, oncology pharmacy, clinical research, drug information services, and academia. The median salary of JKKN Pharm.D graduates placed in 2024-25 was ₹4.42 lakh a year (NIRF 2026 submission).
             </p>
             <p>
               Pharm.D students at JKKN College of Pharmacy train in hospital through the college&apos;s collaboration with Government Headquarters Hospital, Erode.
@@ -123,13 +373,6 @@ export default function PharmDPage() {
               <p className="text-[#032816] font-semibold text-xs sm:text-sm">21 of 28 · NIRF 2026</p>
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat 75.6 of 78.8 screens down. */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
-        <div className="max-w-xl mx-auto">
-          <PharmacyEnquiryForm sourcePage="pharm-d-top" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Pharm.D at JKKN - Talk to Our Admission Team" />
         </div>
       </div>
 
@@ -2327,218 +2570,6 @@ export default function PharmDPage() {
           <div className="mt-6 bg-[#FBFBEE] rounded-xl p-4 border-l-4 border-[#0f8f56]">
             <p className="font-semibold text-xs sm:text-sm text-[#032816] mb-2">Investment Perspective:</p>
             <p className="text-xs sm:text-sm text-[#032816]">Pharm.D is a high-value degree. Starting salaries of ₹3-5 LPA in hospital pharmacy, growing to ₹8-15 LPA with experience, make this a worthwhile investment. Many graduates recover their education costs within 3-5 years of practice.</p>
-          </div>
-        </div>
-      </div>
-
-      {/* Top Institutions Offering Pharm.D Programmes */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="flex items-center gap-3 mb-4">
-          <Building2 className="w-8 h-8 text-[#0b6d41]" />
-          <h2 className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-[#032816]">Pharm.D Colleges in Tamil Nadu: Official List and Seats</h2>
-        </div>
-
-        <div className="bg-white border-l-4 border-[#0b6d41] rounded-lg p-4 mb-6 shadow-sm">
-          <p className="text-xs sm:text-sm text-[#032816]">
-            <strong>Quick answer:</strong> Tamil Nadu has 52 Pharm.D colleges affiliated to The Tamil Nadu Dr. M.G.R. Medical University,
-            with 1,560 sanctioned seats (30 each) in the 2025-26 list. All 52 are self-financing; the list has no government
-            college. In 2026-27, the Selection Committee offered 976 government-quota Pharm.D seats in 51 of them.
-          </p>
-        </div>
-
-        <div className="mb-4">
-          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mb-4">How many Pharm.D colleges are in Tamil Nadu?</h3>
-
-          <p className="text-xs sm:text-sm text-[#032816] mb-4">
-            The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s Pharm.D affiliation list for 2025-26
-            carries <strong>52 colleges and 1,560 sanctioned Pharm.D seats</strong>, and it has no
-            government section &mdash; every affiliated Pharm.D college in the state is self-financing.
-            Deemed universities such as JSS College of Pharmacy (Ooty), SRM and Sri Ramachandra run
-            Pharm.D under their own deemed status and are not on that list. JKKN College of Pharmacy
-            (Komarapalayam, Namakkal district, institute code 32) is on it, with 30 Pharm.D seats.
-            <span className="block mt-2 text-[11px] sm:text-xs text-gray-500">Source: The Tamil Nadu Dr. M.G.R. Medical University,
-            &ldquo;Pharm.D. &mdash; Affiliated Colleges/Institutions for the Academic Year 2025-26&rdquo;, dated 11 August 2026.</span>
-          </p>
-
-          {/* Pharm.D by district - the Kongu belt. Every figure from the TNMGRMU Pharm.D
-              affiliation list 2025-26 (11.08.2026). These three districts are where our
-              students come from, and "pharm d colleges in <district>" had ZERO impressions
-              in 90 days because nothing on the site answered it. */}
-          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">Pharm.D Colleges by District &mdash; the Kongu Belt</h3>
-          <div className="overflow-x-auto">
-            <table className="min-w-full text-left text-[11px] sm:text-xs bg-white rounded-lg border border-gray-200">
-              <thead className="bg-[#0b6d41] text-white">
-                <tr>
-                  <th className="px-3 py-2.5 font-semibold">District</th>
-                  <th className="px-3 py-2.5 font-semibold">Pharm.D colleges</th>
-                  <th className="px-3 py-2.5 font-semibold">Sanctioned seats</th>
-                  <th className="px-3 py-2.5 font-semibold">Who they are</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100 text-gray-800">
-                <tr className="bg-[#FBFBEE] font-semibold">
-                  <td className="px-3 py-2.5 align-top">Namakkal <span className="font-normal">(JKKN&rsquo;s district)</span></td>
-                  <td className="px-3 py-2.5 align-top">7</td>
-                  <td className="px-3 py-2.5 align-top">210</td>
-                  <td className="px-3 py-2.5 align-top font-normal">JKKN College of Pharmacy, Annai J.K.K. Sampoorani Ammal, Excel, P.G.P., Paavai, Senghundhar, Swamy Vivekanandha</td>
-                </tr>
-                <tr>
-                  <td className="px-3 py-2.5 align-top font-semibold">Erode</td>
-                  <td className="px-3 py-2.5 align-top">6</td>
-                  <td className="px-3 py-2.5 align-top">180</td>
-                  <td className="px-3 py-2.5 align-top">The Erode College of Pharmacy, Nandha, Vellalar, JKK Munirajah, S.S.M., Shree Venkateshwara</td>
-                </tr>
-                <tr>
-                  <td className="px-3 py-2.5 align-top font-semibold">Salem</td>
-                  <td className="px-3 py-2.5 align-top">2</td>
-                  <td className="px-3 py-2.5 align-top">60</td>
-                  <td className="px-3 py-2.5 align-top">Sri Shanmugha College of Pharmacy (Morur), Vivekanandha Pharmacy College for Women (Veerachipalayam)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-[11px] sm:text-xs text-gray-500 mt-2">
-            Each of these colleges is sanctioned 30 Pharm.D seats. Salem district has only two, which is
-            why students from the Sankari and Edappadi side often look across the district line. Full
-            district pages: <a href="/erode/" className="text-[#0b6d41] underline">Erode</a>,{' '}
-            <a href="/namakkal/" className="text-[#0b6d41] underline">Namakkal</a>,{' '}
-            <a href="/salem/" className="text-[#0b6d41] underline">Salem</a>.
-          </p>
-
-          {/* Full official list - TNMGRMU Pharm.D list 2025-26 (11.08.2026) + DME 2026-27 round-1 seat matrix
-              (07.09.2026). Data and source notes: lib/pharmd-colleges-tn.ts */}
-          <h3 id="pharmd-colleges-list" className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">All 52 Pharm.D Colleges in Tamil Nadu (Official List)</h3>
-          {/* 2026-11-30: "pharm d colleges in tamilnadu list pdf" - people ask for the PDF itself; a Scribd copy ranks #2. */}
-          <p className="mb-3">
-            <a
-              href={TNMGRMU_PHARMD_LIST_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
-            >
-              Download the official Pharm.D college list (TNMGRMU PDF)
-            </a>
-          </p>
-          <div className="flex flex-wrap items-center gap-2 mb-3">
-            <label htmlFor="pd-district" className="text-xs sm:text-sm font-semibold text-[#032816]">District</label>
-            <select
-              id="pd-district"
-              value={pdDistrict}
-              onChange={(e) => setPdDistrict(e.target.value)}
-              className="border border-[#0f8f56] rounded-md px-3 py-2 text-xs sm:text-sm bg-white text-[#032816] min-h-[40px]"
-            >
-              <option value="All">All districts ({PHARMD_COLLEGES_TN.length})</option>
-              {PHARMD_DISTRICTS.map((d) => (
-                <option key={d.name} value={d.name}>{d.name} ({d.count})</option>
-              ))}
-            </select>
-            <span className="text-[11px] sm:text-xs text-gray-600">
-              {pdShown.length} {pdShown.length === 1 ? 'college' : 'colleges'} &middot; {pdShown.reduce((a, c) => a + c.seats, 0)} Pharm.D seats
-            </span>
-          </div>
-          <div className="overflow-x-auto max-h-[480px] overflow-y-auto border border-gray-200 rounded-lg">
-            <table className="min-w-full text-left text-[11px] sm:text-xs bg-white">
-              <thead className="bg-[#0b6d41] text-white sticky top-0">
-                <tr>
-                  <th className="px-3 py-2.5 font-semibold">College</th>
-                  <th className="px-3 py-2.5 font-semibold">District</th>
-                  <th className="px-3 py-2.5 font-semibold">Pharm.D seats</th>
-                  <th className="px-3 py-2.5 font-semibold">Govt-quota seats 2026-27*</th>
-                  <th className="px-3 py-2.5 font-semibold">Since**</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100 text-gray-800">
-                {pdShown.map((c) => (
-                  <tr key={c.name} className={c.jkkn ? 'bg-[#FBFBEE] font-semibold' : ''}>
-                    <td className="px-3 py-2 align-top">{c.name}</td>
-                    <td className="px-3 py-2 align-top">{c.district}</td>
-                    <td className="px-3 py-2 align-top">{c.seats}</td>
-                    <td className="px-3 py-2 align-top">{c.gq === null ? 'Not in the round 1 list' : c.gq}</td>
-                    <td className="px-3 py-2 align-top">{c.since}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-[11px] sm:text-xs text-gray-500 mt-2">
-            Sources: The Tamil Nadu Dr. M.G.R. Medical University,{' '}
-            <a href={TNMGRMU_PHARMD_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">Pharm.D affiliated colleges 2025-26</a>{' '}
-            (dated 11.08.2026) - college, district, seats. *Selection Committee, DME Tamil Nadu, Pharm.D 2026-27 round 1 seat matrix
-            (07.09.2026, 976 seats in 51 colleges) on the{' '}
-            <a href={DME_NOTIFICATIONS_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">notifications page</a>.
-            **The university list&rsquo;s &ldquo;Year of PA issued&rdquo;. The rest of the 30 seats in each college are management quota.
-          </p>
-
-          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">Is there a government Pharm.D college in Tamil Nadu?</h3>
-          <p className="text-xs sm:text-sm text-[#032816] mb-4">
-            No government college is on the university&rsquo;s 2025-26 Pharm.D list, and the Selection Committee&rsquo;s 2026-27 Pharm.D
-            prospectus admits students only to self-financing colleges. &ldquo;Government quota&rdquo; means seats inside these colleges,
-            allotted by the Selection Committee on +2 marks through online counselling, at the government-quota fee (As Per Government Norm). See the{' '}
-            <a href="/blog/campus/pharmd-counselling-tamil-nadu-2026-guide/" className="text-[#0b6d41] underline">Pharm.D counselling guide</a>.
-          </p>
-
-          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-6 mb-3">Is there an official &ldquo;top 10&rdquo; list of Pharm.D colleges?</h3>
-          <p className="text-xs sm:text-sm text-[#032816] mb-2">
-            No. NIRF, the government ranking, ranks pharmacy institutions as a whole, not the Pharm.D course alone, and the
-            &ldquo;top 10&rdquo; pages on listing sites are those sites&rsquo; own picks. Check any college on three official points instead:
-          </p>
-          <ol className="list-decimal pl-5 space-y-1 text-xs sm:text-sm text-[#032816] mb-6">
-            <li><strong>PCI approval</strong> for Pharm.D - the Pharmacy Council of India&rsquo;s approved-institutions list on pci.nic.in.</li>
-            <li><strong>University affiliation</strong> - the college must be on The Tamil Nadu Dr. M.G.R. Medical University&rsquo;s Pharm.D list (the table above).</li>
-            <li><strong>Hospital training</strong> - Pharm.D ends with a one-year internship or residency; ask which hospital and for how long.</li>
-          </ol>
-          <p className="text-xs sm:text-sm text-[#032816] mb-6">
-            How to read each official source:{' '}
-            <a href="/blog/campus/where-the-official-pharm-d-college-list-comes-from/" className="text-[#0b6d41] underline">where the Pharm.D college list comes from</a>.
-          </p>
-
-          {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat far below the colleges list a list-search visitor came for. */}
-          <div className="max-w-xl mx-auto mb-6">
-            <PharmacyEnquiryForm sourcePage="pharm-d-list" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Considering JKKN? Talk to Our Admission Team" />
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div className="bg-gradient-to-br from-[#d4f1e4] to-[#d4f1e4] rounded-lg shadow-lg p-6 border-l-4 border-[#0b6d41]">
-              <h4 className="text-xs xs:text-sm sm:text-base font-bold text-[#032816] mb-3">JKKN College of Pharmacy, Komarapalayam</h4>
-              <p className="text-xs sm:text-sm text-[#032816] mb-2"><span className="font-semibold">Type:</span> Self-financing, PCI approved, NAAC A Grade</p>
-              <p className="text-xs sm:text-sm text-[#032816] mb-2"><span className="font-semibold">Location:</span> Komarapalayam, Namakkal district, Tamil Nadu</p>
-              <p className="text-xs sm:text-sm text-[#032816] mb-3"><span className="font-semibold">Highlights:</span> Pharm.D 30 seats and Pharm.D (Post Baccalaureate) 10 seats, affiliated to Tamil Nadu Dr. M.G.R. Medical University. Government-quota seats offered in 2026-27 round 1: 15 (Pharm.D) and 5 (Pharm.D PB).</p>
-              <p className="text-xs font-semibold text-[#0b6d41]">Fee: ₹2,75,000/year day scholar, ₹3,25,000/year with hostel (management quota)</p>
-            </div>
-          </div>
-        </div>
-
-        {/* Selecting the Right College */}
-        <div className="bg-white rounded-xl p-6 border-l-4 border-[#0b6d41] mt-6">
-          <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#032816] mb-4">Selecting the Right Pharm.D College - Critical Factors</h3>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            <div>
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Hospital Affiliations (Most Important!)</h4>
-              <p className="text-xs sm:text-sm text-[#032816] mb-4">Pharm.D education is 50% learning studio, 50% hospital practice. College must have strong hospital tie-ups for your clinical rotations and internship. Check if college has own hospital or MoUs with reputable multi-specialty hospitals.</p>
-
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">PCI Approval & Accreditation</h4>
-              <p className="text-xs sm:text-sm text-[#032816] mb-4">Verify college is approved by Pharmacy Council of India (PCI) for Pharm.D programme. Check NAAC accreditation grade (A+ or A preferred). Ensures degree recognition nationwide.</p>
-
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Clinical Faculty Expertise</h4>
-              <p className="text-xs sm:text-sm text-[#032816]">Do faculty have real clinical experience? Look for Pharm.D/M.Pharm Clinical Pharmacy qualified teachers. Faculty with hospital pharmacy background provide better clinical mentorship.</p>
-            </div>
-
-            <div>
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Location & Healthcare Ecosystem</h4>
-              <p className="text-xs sm:text-sm text-[#032816] mb-4">Cities with multiple hospitals (metros, tier-2 cities) offer better internship opportunities. Access to diverse patient cases - corporate hospitals, government hospitals, specialty centers. Networking opportunities with healthcare professionals.</p>
-
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Placement Support & Alumni Network</h4>
-              <p className="text-xs sm:text-sm text-[#032816] mb-4">Check placement records for clinical pharmacist positions (not just pharma company jobs). Strong alumni working in hospital pharmacy can open doors. College relationships with hospital chains (Apollo, Fortis, Manipal, etc.).</p>
-
-              <h4 className="font-bold text-base text-[#0b6d41] mb-3">Fee vs Outcomes Balance</h4>
-              <p className="text-xs sm:text-sm text-[#032816]">High fees acceptable if clinical training quality is genuinely superior. Government-quota seats = the government-quota fee, allotted through Selection Committee counselling; management-quota seats = the college fee. Either way, verify hospital training first!</p>
-            </div>
-          </div>
-
-          <div className="mt-6 bg-[#FBFBEE] rounded-lg p-3 border-l-4 border-[#0f8f56]">
-            <p className="font-semibold text-xs sm:text-sm text-[#032816] mb-2">Reality Check:</p>
-            <p className="text-xs sm:text-sm text-[#032816]">A Pharm.D degree from a college with weak hospital affiliations is NOT worth it at any price. Your clinical skills and confidence - which determine your career success - depend entirely on quality of hospital exposure during your training. Choose wisely!</p>
           </div>
         </div>
       </div>
