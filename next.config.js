@@ -30,6 +30,11 @@ const nextConfig = {
   trailingSlash: true,
   async headers() {
     return [
+      // Given after a 2-box form (lib/pharmd-kit.ts): Google must show the page, not the file.
+      {
+        source: '/pdf/pharmd-counselling-kit-2027.pdf',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
+      },
       {
         source: '/(.*)',
         headers: [

@@ -22,6 +22,7 @@ import {
   Stethoscope,
 } from 'lucide-react'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
+import PharmdKitBox from "@/components/lead/PharmdKitBox";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/pharmacy-programmes";
 import { NEXT_YEAR_FEE_NOTE } from '@/lib/admission-year';
 
@@ -167,6 +168,9 @@ export default function PharmDAdmissionPage() {
               , read 28 December 2026.{' '}
               <a href="#counselling-dates" className="text-[#0b6d41] underline">All dates and rounds</a>
             </p>
+            <a href="#pharmd-kit" className="mt-3 inline-flex min-h-[44px] items-center rounded-md bg-[#0b6d41] px-4 py-2 text-sm font-semibold text-white hover:bg-[#085032]">
+              Last marks of 51 colleges (free PDF)
+            </a>
           </div>
 
           {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat 14.1 of 16.9 screens down. */}
@@ -388,6 +392,11 @@ export default function PharmDAdmissionPage() {
                 </p>
               </div>
             </div>
+          </div>
+
+          {/* Plan step 9 (2026-12-28, user's OK): name + mobile, then the counselling PDF. */}
+          <div className="mb-6 sm:mb-8 md:mb-10">
+            <PharmdKitBox sourcePage="pharmd-pdf-admission" />
           </div>
 
           {/* Important Dates */}

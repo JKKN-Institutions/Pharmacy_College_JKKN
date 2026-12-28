@@ -7,6 +7,7 @@ import { PHARMD_COLLEGES_TN, PHARMD_DISTRICTS, TNMGRMU_PHARMD_LIST_URL, DME_NOTI
 import { AlertTriangle, BookOpen, Briefcase, Building2, Calendar, CheckCircle, ClipboardCheck, ClipboardList, Globe, GraduationCap, IndianRupee, Lightbulb, Pill, Scale, Search, Target, TrendingUp, ChevronDown, ArrowRight } from 'lucide-react'
 import Header from '@/components/Header'
 import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
+import PharmdKitBox from "@/components/lead/PharmdKitBox";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/pharmacy-programmes";
 
 const PHARMD_SEATS_TOTAL = PHARMD_COLLEGES_TN.reduce((sum, c) => sum + c.seats, 0);
@@ -193,12 +194,18 @@ export default function PharmDPage() {
               (07.09.2026). Data and source notes: lib/pharmd-colleges-tn.ts */}
           <h3 id="pharmd-colleges-list" className="scroll-mt-28 text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">All 52 Pharm.D Colleges in Tamil Nadu (Official List)</h3>
           {/* 2026-11-30: "pharm d colleges in tamilnadu list pdf" - people ask for the PDF itself; a Scribd copy ranks #2. */}
-          <p className="mb-3">
+          <p className="mb-3 flex flex-wrap gap-2.5">
+            <a
+              href="#pharmd-kit"
+              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
+            >
+              Last marks 2026 + documents (free PDF)
+            </a>
             <a
               href={TNMGRMU_PHARMD_LIST_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-xs sm:text-sm font-semibold hover:bg-[#085032]"
+              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md border-[1.5px] border-[#0b6d41] bg-white text-[#0b6d41] text-xs sm:text-sm font-semibold hover:bg-[#f1f7f3]"
             >
               Download the official Pharm.D college list (TNMGRMU PDF)
             </a>
@@ -253,6 +260,12 @@ export default function PharmDPage() {
             **The university list&rsquo;s &ldquo;Year of PA issued&rdquo;. The rest of the 30 seats in each college are management quota.
           </p>
 
+          {/* Plan step 9 (2026-12-28, user's OK): the PDF box took the place of the "pharm-d-list" call form, which had
+              brought 0 leads from 13 Nov to 25 Dec 2026. The list above stays free. */}
+          <div className="my-6">
+            <PharmdKitBox sourcePage="pharmd-pdf-list" />
+          </div>
+
           <h3 className="text-sm md:text-base lg:text-lg font-bold text-[#0b6d41] mt-8 mb-3">Is there a government Pharm.D college in Tamil Nadu?</h3>
           <p className="text-xs sm:text-sm text-[#032816] mb-4">
             No government college is on the university&rsquo;s 2025-26 Pharm.D list, and the Selection Committee&rsquo;s 2026-27 Pharm.D
@@ -275,11 +288,6 @@ export default function PharmDPage() {
             How to read each official source:{' '}
             <a href="/blog/campus/where-the-official-pharm-d-college-list-comes-from/" className="text-[#0b6d41] underline">where the Pharm.D college list comes from</a>.
           </p>
-
-          {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat far below the colleges list a list-search visitor came for. */}
-          <div className="max-w-xl mx-auto mb-6">
-            <PharmacyEnquiryForm sourcePage="pharm-d-list" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["pharm-d"]} compact heading="Considering JKKN? Talk to Our Admission Team" />
-          </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             <div className="bg-gradient-to-br from-[#d4f1e4] to-[#d4f1e4] rounded-lg shadow-lg p-6 border-l-4 border-[#0b6d41]">
