@@ -1,29 +1,21 @@
-'use client';
-
-import { useState } from 'react';
-import Header from '@/components/Header';
-import ScrollToTop from '@/components/ScrollToTop';
-import Link from 'next/link';
+// Order changed 2026-12-30: people arrive from "top / best / b pharm colleges in tamilnadu", so the ranked list comes
+// first, then JKKN's fee and the form, then the official 124-college list. Tables became cards on a phone (they were
+// cut on the right). Unsourced fee ranges and average packages are out. sm is 375 px on this site: tablet = md / lg.
+import type { ReactNode } from 'react'
+import Link from 'next/link'
+import { ArrowRight, ChevronDown, Mail, Phone } from 'lucide-react'
+import Header from '@/components/Header'
+import ScrollToTop from '@/components/ScrollToTop'
 import {
   FaqSchema,
   SpeakableWebPageSchema,
   ArticleSchema,
-  BreadcrumbListSchema,
   ItemListSchema,
-} from '@/components/SchemaOrg';
-import {
-  ChevronDown,
-  ChevronUp,
-  MapPin,
-  GraduationCap,
-  Award,
-  TrendingUp,
-  Phone,
-  Mail,
-  ArrowRight,
-} from 'lucide-react';
-import PharmacyEnquiryForm from "@/components/lead/PharmacyEnquiryForm";
-import { BPHARM_COLLEGES_TN, BPHARM_DISTRICTS, TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn';
+} from '@/components/SchemaOrg'
+import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox'
+import EnquiryButton from '@/components/lead/EnquiryButton'
+import { TNMGRMU_BPHARM_LIST_URL } from '@/lib/bpharm-colleges-tn'
+import BPharmList from './BPharmList'
 
 const faqs = [
   {
@@ -123,11 +115,124 @@ const collegeRankings = [
   { rank: 13, name: 'JKKN College of Pharmacy',                       location: 'Komarapalayam, Namakkal', nirf: 'Participating institution', naac: 'A', placement: '78%', usp: 'PCI approved, NAAC A Grade; 78% placed in 2024-25 (97 of 124 who sought placement)' },
 ];
 
-export default function BestPharmacyCollegesTamilNadu() {
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [bpDistrict, setBpDistrict] = useState('All');
-  const bpShown = bpDistrict === 'All' ? BPHARM_COLLEGES_TN : BPHARM_COLLEGES_TN.filter((c) => c.district === bpDistrict);
+// Management quota, 2026-27, a year: same figures as /fee-structure/. Change both together.
+const JKKN_FEES = [
+  { course: 'Pharm.D', note: '6 years, 30 seats', fee: '₹2,75,000' },
+  { course: 'B.Pharm', note: '4 years, 100 seats', fee: '₹1,40,000' },
+  { course: 'M.Pharm', note: '2 years, 90 seats in 6 specialisations', fee: '₹75,000' },
+]
 
+type Row = { head: string; cells: ReactNode[] }
+
+const TYPES: Row[] = [
+  { head: 'Government', cells: ['2 (Madras Medical College, Madurai Medical College; 60 seats each)', 'Selection Committee online counselling on +2 marks', 'As Per Government Norm'] },
+  { head: 'Self-financing, government quota', cells: ['122 on the university list, including JKKN College of Pharmacy (100 seats)', 'Same Selection Committee counselling', 'As Per Government Norm'] },
+  { head: 'Self-financing, management quota', cells: ['The same 122 colleges', 'Apply to the college', 'Set by each college. JKKN: ₹1,40,000'] },
+  { head: 'Deemed / state universities', cells: ['JSS, SRM, Amrita, Sri Ramachandra, Vels, Annamalai and others', "The university's own process", 'Set by the university'] },
+]
+
+const FEES: Row[] = [
+  { head: 'B.Pharm (Bachelor of Pharmacy)', cells: ['4 years', 'As Per Government Norm', 'Set by each college. JKKN: ₹1,40,000 a year'] },
+  { head: 'M.Pharm (Master of Pharmacy)', cells: ['2 years', 'As Per Government Norm', 'Set by each college. JKKN: ₹75,000 a year'] },
+  { head: 'Pharm.D (Doctor of Pharmacy)', cells: ['6 years', 'As Per Government Norm', 'Set by each college. JKKN: ₹2,75,000 a year (day scholar)'] },
+  { head: 'D.Pharm (Diploma in Pharmacy)', cells: ['2 years', 'As Per Government Norm', 'Set by each college'] },
+]
+
+const PLACEMENT = [
+  { value: '78%', label: 'Placed in 2024-25', sub: 'JKKN College of Pharmacy (97 of 124 who sought placement)' },
+  { value: 'Rs 4.4 lakh', label: 'Median Salary, B.Pharm', sub: 'JKKN College of Pharmacy (NIRF 2026)' },
+  { value: 'Rs 6.75 lakh', label: 'Median Salary, M.Pharm', sub: 'JKKN College of Pharmacy (NIRF 2026)' },
+  { value: 'Rs 4.42 lakh', label: 'Median Salary, Pharm.D', sub: 'JKKN College of Pharmacy (NIRF 2026)' },
+]
+
+const STEPS = [
+  {
+    step: '1',
+    title: 'Academic Qualification',
+    text: 'Complete 10+2 with Physics, Chemistry, and Biology or Mathematics (a pass; no minimum percentage).',
+  },
+  {
+    step: '2',
+    title: 'Entrance Exam',
+    text: 'No entrance exam is required for B.Pharm or Pharm.D admission in Tamil Nadu - selection is on +2 marks through Tamil Nadu Selection Committee counselling, or through management quota.',
+  },
+  {
+    step: '3',
+    title: 'Registration',
+    text: 'Register with the TN Selection Committee (tnmedicalselection.net) for government-quota seats, or apply to the college for management quota. In 2026-27 the Selection Committee took applications from its 20.06.2026 prospectus until 12.07.2026 (extended).',
+  },
+  {
+    step: '4',
+    title: 'Counselling',
+    text: 'Attend the Selection Committee online counselling and lock your choices. In 2026-27 the first allotment list came out on 03.09.2026 and the rounds ran into late October; 2027-28 dates are not announced yet.',
+  },
+  {
+    step: '5',
+    title: 'Admission Confirmation',
+    text: 'Pay admission fees, submit original documents, and secure seat. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
+  },
+]
+
+const RELATED = [
+  {
+    title: 'B.Pharm Course at JKKN College of Pharmacy',
+    href: '/b-pharmacy/',
+    desc: 'Complete B.Pharm details — learning framework, eligibility, fees, career paths',
+  },
+  {
+    title: 'M.Pharm with 6 Specialisations',
+    href: '/m-pharmacy/',
+    desc: 'Pharmaceutics, Pharmacology, Pharmaceutical Chemistry, Pharmaceutical Analysis, Pharmacy Practice, Regulatory Affairs',
+  },
+  {
+    title: 'Pharm.D (Doctor of Pharmacy) Program',
+    href: '/pharm-d/',
+    desc: '6-year Pharm.D with clinical clerkship and hospital training',
+  },
+  {
+    title: 'JKKN Placement Records and Recruiter List',
+    href: '/placement-cell/',
+    desc: '78% of placement-seeking graduates placed (2024-25), NIRF-filed median salaries',
+  },
+]
+
+const WRAP = 'mx-auto max-w-[960px] px-4 md:px-6'
+const BAND = 'scroll-mt-24 py-9 lg:py-14'
+const MINT = `bg-[#f1f8f4] ${BAND}`
+const H2 = 'text-balance text-[23px] font-bold leading-[1.28] text-[#0b6d41] lg:text-[31px]'
+const H3 = 'text-[17px] font-semibold leading-snug text-[#032816]'
+const BODY = 'text-[15.5px] leading-[1.65] text-[#46564d] lg:text-base'
+const SMALL = 'text-sm leading-relaxed text-[#46564d]'
+const CARD = 'rounded-2xl border border-[#d9e7df] bg-white p-4 md:p-5'
+const LINK = 'font-semibold text-[#0b6d41] underline underline-offset-2'
+const EXT = { target: '_blank', rel: 'noopener noreferrer' } as const
+
+/** A table on a laptop; on a phone each row is a card and every cell carries its column name. */
+function CardTable({ cols, rows }: { cols: string[]; rows: Row[] }) {
+  return (
+    <div className="mt-4 overflow-hidden rounded-2xl border border-[#d9e7df] bg-white">
+      <table className="w-full border-collapse text-left text-[15px] text-[#46564d] max-md:block">
+        <thead className="bg-[#dff1e7] text-[#064a2a] max-md:sr-only">
+          <tr>{cols.map((c) => <th key={c} scope="col" className="px-4 py-3 font-semibold">{c}</th>)}</tr>
+        </thead>
+        <tbody className="max-md:block">
+          {rows.map((r) => (
+            <tr key={r.head} className="border-t border-[#d9e7df] max-md:block max-md:px-4 max-md:py-3.5 max-md:first:border-t-0">
+              <th scope="row" className="px-4 py-3 align-top font-semibold text-[#032816] max-md:block max-md:p-0">{r.head}</th>
+              {r.cells.map((c, i) => (
+                <td key={i} className="px-4 py-3 align-top max-md:mt-1 max-md:block max-md:p-0">
+                  <span className="font-semibold text-[#0b6d41] md:hidden">{cols[i + 1]}: </span>{c}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+export default function BestPharmacyCollegesTamilNadu() {
   return (
     <main className="min-h-screen bg-white">
       {/* Schema Markup */}
@@ -136,7 +241,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         description="Comprehensive comparison of the top pharmacy colleges in Tamil Nadu (tamilnadu) based on NIRF 2025 rankings, NAAC grades, placement rates, and fees. Includes B.Pharm, M.Pharm, and Pharm.D programs."
         url="https://pharmacy.jkkn.ac.in/blog/best-pharmacy-colleges-tamil-nadu/"
         datePublished="2026-03-18"
-        dateModified="2026-11-30"
+        dateModified="2026-12-30"
         image="https://pharmacy.jkkn.ac.in/images/logo.png"
         wordCount={2200}
       />
@@ -145,7 +250,7 @@ export default function BestPharmacyCollegesTamilNadu() {
         name="Best Pharmacy Colleges in Tamil Nadu 2026 — Rankings, Fees, Placements"
         description="Compare top pharmacy colleges in Tamil Nadu by NIRF ranking, NAAC grade, fees and placements."
         url="https://pharmacy.jkkn.ac.in/blog/best-pharmacy-colleges-tamil-nadu/"
-        dateModified="2026-11-30"
+        dateModified="2026-12-30"
         speakableCssSelectors={[
           '.speakable-summary',
           '.voice-answer',
@@ -169,745 +274,282 @@ export default function BestPharmacyCollegesTamilNadu() {
 
       <Header />
 
-      {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#032816] via-[#085032] to-[#032816] text-white">
-        <div className="absolute inset-0 bg-[url('/images/pattern.svg')] opacity-5" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
-          <div className="flex items-center gap-2 text-[#d4f1e4] text-sm mb-4">
-            <Link href="/" className="hover:text-white transition-colors">
-              Home
-            </Link>
-            <span>/</span>
-            <Link
-              href="/blog"
-              className="hover:text-white transition-colors"
-            >
-              Blog
-            </Link>
-            <span>/</span>
-            <span className="text-white">
-              Best Pharmacy Colleges in Tamil Nadu
-            </span>
-          </div>
-
-          <div className="flex items-center gap-3 mb-6">
-            <span className="px-3 py-1 bg-[#085032]/50 rounded-full text-xs font-medium text-[#d4f1e4]">
-              Pharmacy Rankings
-            </span>
-            <span className="text-[#d4f1e4] text-xs">
-              Updated October 1, 2026 · 10 min read
-            </span>
-          </div>
-
-          {/* H1 — Broader than snippet query */}
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight max-w-4xl">
-            Best Pharmacy Colleges in Tamil Nadu 2026 — Rankings, Fees,
-            Placements, Admission
+      <section className="bg-[#0b6d41] py-5 text-white lg:py-11">
+        <div className={WRAP}>
+          <h1 className="text-balance text-[26px] font-bold leading-[1.22] lg:text-[42px]">
+            Best Pharmacy Colleges in Tamil Nadu 2026 — Rankings, Fees, Placements, Admission
           </h1>
-
-          <p className="mt-6 text-base sm:text-lg text-[#d4f1e4] max-w-3xl leading-relaxed">
-            Comprehensive comparison of top pharmacy colleges in Tamil Nadu
-            based on NIRF 2025 rankings, NAAC accreditation grades, placement
-            rates, and fee structures. Covers B.Pharm, M.Pharm, Pharm.D, and
-            D.Pharm programs, from the 124 B.Pharm colleges on the Tamil Nadu Dr. M.G.R. Medical University’s 2026-27 list to the state’s deemed universities.
-          </p>
+          <p className="mt-2 text-sm lg:text-base">Updated 30 December 2026</p>
+          <nav aria-label="On this page" className="mt-4 flex flex-wrap gap-2">
+            {[
+              ['#ranked', 'Top ranked'],
+              ['#bpharm-colleges-list', 'All 124 colleges'],
+              ['#government', 'Government'],
+              ['#fees', 'Fees'],
+            ].map(([href, label]) => (
+              <a key={href} href={href} className="inline-flex min-h-[44px] items-center rounded-full border border-white/60 px-4 text-[15px] font-semibold hover:bg-white/10">{label}</a>
+            ))}
+          </nav>
+          {/* The form now sits after the list, so this opens it from the first screen. */}
+          <EnquiryButton
+            sourcePage="blog-best-hero-btn"
+            fallbackHref="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=blog-best-pharmacy-colleges-tamil-nadu"
+            fallbackLabel="Start Your Application"
+            className="mt-4 flex min-h-[50px] w-full items-center justify-center rounded-xl bg-[#ffde59] px-6 text-center font-bold text-[#032816] hover:bg-[#e6c64d] md:w-auto"
+          >
+            Get JKKN Pharmacy Fee Details
+          </EnquiryButton>
         </div>
       </section>
 
-      {/* Main Content */}
-      <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        {/* Overview Section */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Overview of Pharmacy Education in Tamil Nadu
-          </h2>
-          <div className="speakable-summary prose prose-lg max-w-none text-gray-700">
-            <p>
-              The Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm
-              affiliation list for 2026-27 carries 124 colleges - 2 government and
-              122 self-financing - and deemed and state universities such as JSS,
-              SRM, Amrita, Sri Ramachandra, Vels and Annamalai run pharmacy
-              programmes of their own. Between them they offer Bachelor of Pharmacy
-              (B.Pharm), Master of Pharmacy (M.Pharm), Doctor of Pharmacy (Pharm.D)
-              and Diploma in Pharmacy (D.Pharm).
+      <article>
+        <section id="ranked" className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>Best Pharmacy Colleges in Tamil Nadu</h2>
+            <p className={`snippet-answer mt-3 ${BODY}`}>
+              NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14).
             </p>
-            <p className="mt-4">
-              The National Institutional Ranking Framework (NIRF) 2025 ranks
-              JSS College of Pharmacy, Ooty at #4 nationally, making it the
-              highest-ranked pharmacy college in Tamil Nadu. JKKN College of
-              Pharmacy, Komarapalayam, Namakkal district, is PCI-approved, NAAC
-              A Grade and affiliated to The Tamil Nadu Dr. M.G.R. Medical
-              University. Pharmacy admission needs 10+2 with Physics, Chemistry,
-              and Biology or Mathematics - NEET is not required - and
-              government-quota seats are allotted by the Tamil Nadu Selection
-              Committee&apos;s online counselling after the +2 results (in 2026:
-              prospectus 20.06.2026, applications closed 12.07.2026 after an extension, first allotment list 03.09.2026).
-            </p>
-          </div>
-        </section>
-
-        {/* Step 4 of the 10,300-lead plan (2026-11-02): a compact form high on the page - on a phone the only form sat 18.2 of 21.2 screens down. */}
-        <div className="max-w-xl mx-auto mb-12">
-          <PharmacyEnquiryForm sourcePage="blog-best-top" compact heading="Pharmacy admission at JKKN - Talk to Our Admission Team" />
-        </div>
-
-        {/* SNIPPET TARGET — Exact Query Match as H2 */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Best Pharmacy Colleges in Tamil Nadu
-          </h2>
-
-          {/* Snippet paragraph — 40-60 word summary for featured snippet extraction */}
-          <p className="snippet-answer text-gray-800 leading-relaxed mb-6">
-            NIRF 2025 ranks eleven Tamil Nadu institutions in Pharmacy, led by JSS College of Pharmacy (Ooty, #4 nationally), SRM Institute of Science and Technology (Chennai, #10) and Amrita Vishwa Vidyapeetham (Coimbatore, #14). The university&apos;s 2026-27 B.Pharm list alone has 124 colleges, so most, including JKKN College of Pharmacy, Komarapalayam, carry no NIRF rank. Rank is one signal; approval, accreditation, seats, fees and placement are the others.
-          </p>
-
-          {/* Snippet-optimized table — immediately below snippet paragraph */}
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm sm:text-base">
-              <caption className="text-left text-xs text-gray-500 mb-2">Table: every Tamil Nadu institution in the NIRF 2025 Pharmacy ranked list (1-100) and its published 102-125 band, in rank order, plus JKKN. Source: <a href="https://www.nirfindia.org/Rankings/2025/PharmacyRanking.html" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">NIRF 2025 Pharmacy ranking</a>, read 23 September 2026.</caption>
-              <thead>
-                <tr className="bg-[#032816] text-white">
-                  <th className="px-3 py-3 text-left font-semibold">
-                    Rank
-                  </th>
-                  <th className="px-3 py-3 text-left font-semibold">
-                    College Name
-                  </th>
-                  <th className="px-3 py-3 text-left font-semibold hidden sm:table-cell">
-                    Location
-                  </th>
-                  <th className="px-3 py-3 text-left font-semibold">
-                    NIRF 2025
-                  </th>
-                  <th className="px-3 py-3 text-left font-semibold">
-                    NAAC
-                  </th>
-                  <th className="px-3 py-3 text-left font-semibold hidden md:table-cell">
-                    Placement
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {collegeRankings.map((college) => (
-                  <tr
-                    key={college.rank}
-                    className={`border-b border-gray-200 ${
-                      college.name === 'JKKN College of Pharmacy'
-                        ? 'bg-[#fbfbee] font-medium'
-                        : 'hover:bg-gray-50'
-                    }`}
-                  >
-                    <td className="px-3 py-3 font-semibold text-[#032816]">
-                      {college.rank}
-                    </td>
-                    <td className="px-3 py-3">
-                      <div className="font-medium text-gray-900">
-                        {college.name}
-                      </div>
-                      <div className="text-xs text-gray-500 sm:hidden">
-                        {college.location}
-                      </div>
-                    </td>
-                    <td className="px-3 py-3 text-gray-600 hidden sm:table-cell">
-                      <div className="flex items-center gap-1">
-                        <MapPin className="w-3 h-3" />
-                        {college.location}
-                      </div>
-                    </td>
-                    <td className="px-3 py-3 font-semibold text-[#085032]">
-                      {college.nirf}
-                    </td>
-                    <td className="px-3 py-3">
-                      <span
-                        className={`px-2 py-0.5 rounded text-xs font-semibold ${
-                          college.naac === 'A++'
-                            ? 'bg-[#d4f1e4] text-[#085032]'
-                            : college.naac === 'A+'
-                              ? 'bg-[#d4f1e4] text-[#085032]'
-                              : college.naac === 'A'
-                                ? 'bg-[#d4f1e4] text-[#085032]'
-                                : 'bg-gray-100 text-gray-600'
-                        }`}
-                      >
-                        {college.naac}
-                      </span>
-                    </td>
-                    <td className="px-3 py-3 text-gray-700 hidden md:table-cell">
-                      {college.placement}
-                    </td>
+            <div className="mt-4 overflow-hidden rounded-2xl border border-[#d9e7df]">
+              <table className="w-full border-collapse text-left text-[15px] text-[#46564d]">
+                <thead className="bg-[#dff1e7] text-[#064a2a]">
+                  <tr>
+                    <th scope="col" className="w-12 py-3 pl-4 font-semibold"><span className="sr-only">Rank in Tamil Nadu</span><span aria-hidden="true">No.</span></th>
+                    <th scope="col" className="px-3 py-3 font-semibold">College</th>
+                    <th scope="col" className="px-3 py-3 font-semibold max-md:hidden">Location</th>
+                    <th scope="col" className="px-3 py-3 font-semibold max-md:hidden">NAAC</th>
+                    <th scope="col" className="py-3 pl-2 pr-4 font-semibold max-md:text-right">NIRF 2025</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          <p className="mt-6 text-gray-700 leading-relaxed">
-            The Tamil Nadu Dr. M.G.R. Medical University lists 124 B.Pharm
-            colleges for 2026-27 (2 government, 122 self-financing). The top pharmacy colleges are ranked by
-            NIRF (National Institutional Ranking Framework) and accredited by
-            NAAC (National Assessment and Accreditation Council). JSS College
-            of Pharmacy in Ooty leads with NIRF #4 nationally, followed by SRM
-            College of Pharmacy at #10.
-          </p>
-        </section>
-
-        {/* B.Pharm colleges in Tamil Nadu (added 2026-10-01, GL6-362) - the B.Pharm slice of this page.
-            "b pharm colleges in tamilnadu" is 606 impressions in 90 days on this page alone, but no block here
-            answered how many B.Pharm colleges there are, how many are government, what they charge, or
-            where the official list is - the questions in Google's People Also Ask and related searches.
-            Sources: TNMGRMU B.Pharm affiliation list AY 2026-27, published September 2026 (124 rows: 2 government,
-            122 self-financing; JKKN = row 23, code 32, PA 1989-90, intake 100; the 2025-26 list had 115) and the DME Selection
-            Committee Prospectus for Paramedical Degree Courses 2025-26, clause 29 (fees not quoted on the site:
-            As Per Government Norm, user 2026-11-13). */}
-        <section id="bpharm-colleges-tamil-nadu" className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            B.Pharm Colleges in Tamil Nadu (tamilnadu) — How Many, Government vs Private, Fees
-          </h2>
-          <p className="snippet-answer text-gray-800 leading-relaxed mb-6">
-            The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2026-27 list carries 124 B.Pharm colleges: 2 government colleges (Madras Medical College and Madurai Medical College, 60 seats each) and 122 self-financing colleges. Government-college fees and government-quota fees in self-financing colleges are As Per Government Norm. Deemed universities admit and charge on their own terms.
-          </p>
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm sm:text-base">
-              <caption className="text-left text-xs text-gray-500 mb-2">
-                Table: B.Pharm in Tamil Nadu by type of college. Sources:{' '}
-                <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">TNMGRMU B.Pharm affiliation list 2026-27</a>{' '}and{' '}
-                <a href="https://tnmedicalselection.net/archives/22052026023111432.pdf" target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">Tamil Nadu Selection Committee prospectus 2025-26</a>, clause 29.
-              </caption>
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">Type</th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">Colleges</th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">How you get a seat</th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">Tuition per year</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-gray-200">
-                  <td className="px-4 py-3 font-medium">Government</td>
-                  <td className="px-4 py-3 text-gray-700">2 (Madras Medical College, Madurai Medical College; 60 seats each)</td>
-                  <td className="px-4 py-3 text-gray-700">Selection Committee online counselling on +2 marks</td>
-                  <td className="px-4 py-3 text-gray-700">As Per Government Norm</td>
-                </tr>
-                <tr className="border-b border-gray-200 bg-gray-50">
-                  <td className="px-4 py-3 font-medium">Self-financing — government quota</td>
-                  <td className="px-4 py-3 text-gray-700" rowSpan={2}>122 on the university list, including JKKN College of Pharmacy (100 seats)</td>
-                  <td className="px-4 py-3 text-gray-700">Same Selection Committee counselling</td>
-                  <td className="px-4 py-3 text-gray-700">As Per Government Norm</td>
-                </tr>
-                <tr className="border-b border-gray-200">
-                  <td className="px-4 py-3 font-medium">Self-financing — management quota</td>
-                  <td className="px-4 py-3 text-gray-700">Apply to the college</td>
-                  <td className="px-4 py-3 text-gray-700">Set by each college — JKKN: Rs 1,40,000</td>
-                </tr>
-                <tr className="border-b border-gray-200 bg-gray-50">
-                  <td className="px-4 py-3 font-medium">Deemed / state universities</td>
-                  <td className="px-4 py-3 text-gray-700">JSS, SRM, Amrita, Sri Ramachandra, Vels, Annamalai and others</td>
-                  <td className="px-4 py-3 text-gray-700">The university&apos;s own process</td>
-                  <td className="px-4 py-3 text-gray-700">Set by the university</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 text-gray-700 leading-relaxed text-sm">
-            Hostel, mess and transport are extra in every row. JKKN College of Pharmacy (row 23 on the university list, first permitted in 1989-90) is in Komarapalayam, Namakkal district —{' '}
-            <Link href="/admissions/b.pharm" className="text-[#0b6d41] font-semibold underline">B.Pharm admission 2027-28</Link>
-            {' '}·{' '}
-            <Link href="/b-pharmacy/" className="text-[#0b6d41] font-semibold underline">B.Pharm course details</Link>.
-          </p>
-        </section>
-
-        {/* Full official B.Pharm list (added 2026-11-30). "b pharm colleges in tamilnadu", "list of pharmacy colleges
-            in tamilnadu pdf" and "government pharmacy colleges in tamilnadu" land on this page; Google's top results for
-            them are full lists and a PDF copy, and this page only gave counts. Data and source notes:
-            lib/bpharm-colleges-tn.ts (TNMGRMU B.Pharm list 2026-27, 124 rows). */}
-        <section id="bpharm-colleges-list" className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-4">
-            All 124 B.Pharm Colleges in Tamil Nadu (tamilnadu) - Official List 2026-27
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Every college on the Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm affiliation list for 2026-27, in
-            the university&apos;s order, with the district printed in its address and its sanctioned seats. Choose a district
-            to see only that district.
-          </p>
-          <p className="mb-4">
-            <a
-              href={TNMGRMU_BPHARM_LIST_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#0b6d41] text-white text-sm font-semibold hover:bg-[#085032]"
-            >
-              Download the official B.Pharm college list (TNMGRMU PDF)
-            </a>
-          </p>
-          <div className="flex flex-wrap items-center gap-2 mb-3">
-            <label htmlFor="bp-district" className="text-sm font-semibold text-gray-800">District</label>
-            <select
-              id="bp-district"
-              value={bpDistrict}
-              onChange={(e) => setBpDistrict(e.target.value)}
-              className="border border-[#0f8f56] rounded-md px-3 py-2 text-sm bg-white text-gray-800 min-h-[40px]"
-            >
-              <option value="All">All districts ({BPHARM_COLLEGES_TN.length})</option>
-              {BPHARM_DISTRICTS.map((d) => (
-                <option key={d.name} value={d.name}>{d.name} ({d.count})</option>
-              ))}
-            </select>
-            <span className="text-xs sm:text-sm text-gray-600">
-              {bpShown.length} {bpShown.length === 1 ? 'college' : 'colleges'} &middot; {bpShown.reduce((a, c) => a + c.seats, 0).toLocaleString('en-IN')} B.Pharm seats
-            </span>
-          </div>
-          <div className="overflow-x-auto max-h-[480px] overflow-y-auto border border-gray-200 rounded-lg">
-            <table className="min-w-full text-left text-xs sm:text-sm bg-white">
-              <thead className="bg-[#0b6d41] text-white sticky top-0">
-                <tr>
-                  <th className="px-3 py-2.5 font-semibold">College</th>
-                  <th className="px-3 py-2.5 font-semibold">District</th>
-                  <th className="px-3 py-2.5 font-semibold">B.Pharm seats</th>
-                  <th className="px-3 py-2.5 font-semibold">Since*</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100 text-gray-800">
-                {bpShown.map((c) => (
-                  <tr key={c.name + c.district} className={c.jkkn ? 'bg-[#FBFBEE] font-semibold' : ''}>
-                    <td className="px-3 py-2 align-top">{c.name}{c.govt ? ' (Government)' : ''}</td>
-                    <td className="px-3 py-2 align-top">{c.district}</td>
-                    <td className="px-3 py-2 align-top">{c.seats}</td>
-                    <td className="px-3 py-2 align-top">{c.since}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-gray-500 mt-2">
-            Source: The Tamil Nadu Dr. M.G.R. Medical University,{' '}
-            <a href={TNMGRMU_BPHARM_LIST_URL} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2026-27</a>{' '}
-            (published September 2026). *The list&apos;s &ldquo;Year of PA issued&rdquo;. Deemed and state universities (JSS, SRM,
-            Amrita, Sri Ramachandra, Vels, Annamalai and others) admit on their own and are not on this list.
-          </p>
-
-          <h3 className="text-lg sm:text-xl font-bold text-[#085032] mt-8 mb-3">Government pharmacy colleges in Tamil Nadu</h3>
-          <p className="text-gray-700 leading-relaxed">
-            For B.Pharm there are two: the College of Pharmacy at Madras Medical College, Chennai and the College of Pharmacy
-            at Madurai Medical College, with 60 sanctioned seats each; their fee is As Per Government Norm. For Pharm.D there
-            are none - the university&apos;s Pharm.D list has no government college (see the{' '}
-            <Link href="/pharm-d/" className="text-[#0b6d41] font-semibold underline">Pharm.D college list</Link>). Annamalai
-            University, a state university, runs its own pharmacy faculty outside these lists. Government-quota seats in the
-            self-financing colleges, JKKN included, are allotted by the Selection Committee at the same As Per Government Norm fee.
-          </p>
-        </section>
-
-        {/* Fees Comparison */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Pharmacy College Fees in Tamil Nadu
-          </h2>
-
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm sm:text-base">
-              <caption className="text-left text-xs text-gray-500 mb-2">Table: Fee comparison for B.Pharm, M.Pharm, Pharm.D, and D.Pharm programs in Tamil Nadu</caption>
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">
-                    Program
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">
-                    Duration
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">
-                    Government
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-gray-800">
-                    Private
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-gray-200">
-                  <td className="px-4 py-3 font-medium">
-                    B.Pharm (Bachelor of Pharmacy)
-                  </td>
-                  <td className="px-4 py-3 text-gray-600">4 years</td>
-                  <td className="px-4 py-3 text-[#085032]">
-                    As Per Government Norm
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    Government quota: As Per Government Norm; management quota set by each college (JKKN ₹1,40,000/year)
-                  </td>
-                </tr>
-                <tr className="border-b border-gray-200 bg-gray-50">
-                  <td className="px-4 py-3 font-medium">
-                    M.Pharm (Master of Pharmacy)
-                  </td>
-                  <td className="px-4 py-3 text-gray-600">2 years</td>
-                  <td className="px-4 py-3 text-[#085032]">
-                    As Per Government Norm
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    ₹1–3 lakh/year
-                  </td>
-                </tr>
-                <tr className="border-b border-gray-200">
-                  <td className="px-4 py-3 font-medium">
-                    Pharm.D (Doctor of Pharmacy)
-                  </td>
-                  <td className="px-4 py-3 text-gray-600">6 years</td>
-                  <td className="px-4 py-3 text-[#085032]">
-                    As Per Government Norm
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    ₹80,000–4 lakh/year
-                  </td>
-                </tr>
-                <tr className="border-b border-gray-200 bg-gray-50">
-                  <td className="px-4 py-3 font-medium">
-                    D.Pharm (Diploma in Pharmacy)
-                  </td>
-                  <td className="px-4 py-3 text-gray-600">2 years</td>
-                  <td className="px-4 py-3 text-[#085032]">
-                    As Per Government Norm
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    ₹40,000–1.5 lakh/year
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        {/* Placement Records */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Placement Records of Top Pharmacy Colleges
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-            {[
-              {
-                label: 'Placed in 2024-25',
-                value: '78%',
-                sub: 'JKKN College of Pharmacy (97 of 124 who sought placement)',
-              },
-              {
-                label: 'Median Salary, B.Pharm',
-                value: 'Rs 4.4 lakh',
-                sub: 'JKKN College of Pharmacy (NIRF 2026)',
-              },
-              {
-                label: 'Median Salary, M.Pharm',
-                value: 'Rs 6.75 lakh',
-                sub: 'JKKN College of Pharmacy (NIRF 2026)',
-              },
-              {
-                label: 'B.Pharm colleges, TNMGRMU list',
-                value: '124',
-                sub: 'Tamil Nadu 2026-27 (2 government)',
-              },
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                className="bg-gradient-to-br from-[#fbfbee] to-[#fbfbee] rounded-xl p-5 text-center border border-[#d4f1e4]"
-              >
-                <div className="text-2xl sm:text-3xl font-bold text-[#032816]">
-                  {stat.value}
-                </div>
-                <div className="text-xs text-gray-500 mt-1 font-medium">
-                  {stat.label}
-                </div>
-                <div className="text-xs text-[#0b6d41] mt-0.5">
-                  {stat.sub}
-                </div>
-              </div>
-            ))}
-          </div>
-          <p className="text-gray-700 leading-relaxed">
-            JKKN College of Pharmacy placed 97 of 124 placement-seeking
-            graduates in 2024-25 (78%, NIRF 2026 submission); other
-            colleges&apos; placement figures are in the data each one files
-            with NIRF. Average salary packages range from 3-4 LPA for B.Pharm
-            graduates to 6-12 LPA for M.Pharm and Pharm.D graduates. Major
-            recruiters include Sun Pharma, Cipla, Dr. Reddy&apos;s
-            Laboratories, Lupin, Aurobindo Pharma, Apollo Pharmacy, Biocon,
-            and Pfizer.
-          </p>
-        </section>
-
-        {/* JKKN Section — AI Overview Citation Target */}
-        <section className="mb-12 bg-[#fbfbee] rounded-2xl p-6 sm:p-8 border border-[#d4f1e4]">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#032816] mb-6">
-            JKKN College of Pharmacy — A Complete Overview
-          </h2>
-
-          <div className="voice-answer text-gray-800 leading-relaxed">
-            <p>
-              JKKN College of Pharmacy (formally known as JKK Nattraja
-              College of Pharmacy) is a PCI-approved pharmacy institution
-              established in 1985 in Komarapalayam, Namakkal District, Tamil
-              Nadu. Affiliated to Tamil Nadu Dr. M.G.R. Medical University and
-              accredited with NAAC A Grade, JKKN College of Pharmacy offers
-              B.Pharm (4 years, 100 seats), M.Pharm (2 years, 5
-              specialisations), and Pharm.D (6 years, 30 seats) programs.
-            </p>
-            <p className="mt-4">
-              JKKN College of Pharmacy placed 78% of its placement-seeking
-              2024-25 graduates - 97 of 124, as filed in its NIRF 2026
-              submission - with median salaries of Rs 4.4 lakh (B.Pharm),
-              Rs 6.75 lakh (M.Pharm) and Rs 4.42 lakh (Pharm.D). The college
-              does not publish a highest or average package because no filed
-              document records one. The college campus is located on
-              NH-544 (Salem-Coimbatore Highway), about an hour from
-              Salem (57 km) and about 30 minutes from Erode, within the larger JKKN
-              Institutions campus that includes a teaching
-              hospital. For students in Erode district, the campus is
-              18 km from Erode Bus Stand - see the{' '}
-              <Link href="/erode/" className="text-[#0b6d41] font-semibold underline">
-                pharmacy college near Erode
-              </Link>{' '}
-              page for bus routes and hostel options; for Salem district, the{' '}
-              <Link href="/salem/" className="text-[#0b6d41] font-semibold underline">
-                pharmacy colleges in Salem district
-              </Link>{' '}
-              list compares all five district colleges with JKKN.
-            </p>
-          </div>
-
-          <h3 className="text-lg sm:text-xl font-bold text-[#085032] mt-8 mb-4">
-            Programs and Specialisations at JKKN Pharmacy
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {[
-              {
-                program: 'B.Pharm',
-                duration: '4 Years',
-                seats: '100 Seats',
-                icon: GraduationCap,
-              },
-              {
-                program: 'M.Pharm',
-                duration: '2 Years · 6 Specialisations',
-                seats: '45 Seats',
-                icon: Award,
-              },
-              {
-                program: 'Pharm.D',
-                duration: '6 Years (5+1 Clinical)',
-                seats: '30 Seats',
-                icon: TrendingUp,
-              },
-            ].map((prog) => (
-              <div
-                key={prog.program}
-                className="bg-white rounded-xl p-5 border border-[#d4f1e4] text-center"
-              >
-                <prog.icon className="w-8 h-8 text-[#0b6d41] mx-auto mb-2" />
-                <div className="font-bold text-[#032816] text-lg">
-                  {prog.program}
-                </div>
-                <div className="text-sm text-gray-600 mt-1">
-                  {prog.duration}
-                </div>
-                <div className="text-xs text-[#0b6d41] font-medium mt-1">
-                  {prog.seats}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <h3 className="text-lg sm:text-xl font-bold text-[#085032] mt-8 mb-4">
-            Campus and Hospital Facilities
-          </h3>
-          <p className="text-gray-700 leading-relaxed">
-            JKKN College of Pharmacy is part of the larger JKKN Institutions
-            campus on NH-544 (Salem-Coimbatore Highway) in Komarapalayam,
-            Namakkal. Pharm.D learners train in hospital through the college's collaboration with Government Headquarters Hospital, Erode. The pharmacy
-            college features dedicated pharmaceutical chemistry, pharmacology,
-            pharmaceutics, and pharmaceutical analysis learning labs. The campus
-            serves learners from Salem, Erode, Namakkal, Tiruchengode, Karur,
-            Tiruppur, and Coimbatore regions. For a district-level view, see{' '}
-            <Link href="/namakkal/" className="text-[#0b6d41] font-semibold underline">
-              pharmacy colleges in Namakkal district
-            </Link>.
-          </p>
-        </section>
-
-        {/* Eligibility and Admission */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Eligibility and Admission Process 2027
-          </h2>
-          <div className="space-y-4">
-            {[
-              {
-                step: '1',
-                title: 'Academic Qualification',
-                text: 'Complete 10+2 with Physics, Chemistry, and Biology or Mathematics (a pass; no minimum percentage).',
-              },
-              {
-                step: '2',
-                title: 'Entrance Exam',
-                text: 'No entrance exam is required for B.Pharm or Pharm.D admission in Tamil Nadu - selection is on +2 marks through Tamil Nadu Selection Committee counselling, or through management quota.',
-              },
-              {
-                step: '3',
-                title: 'Registration',
-                text: 'Register with the TN Selection Committee (tnmedicalselection.net) for government-quota seats, or apply to the college for management quota. In 2026-27 the Selection Committee took applications from its 20.06.2026 prospectus until 12.07.2026 (extended).',
-              },
-              {
-                step: '4',
-                title: 'Counselling',
-                text: 'Attend the Selection Committee online counselling and lock your choices. In 2026-27 the first allotment list came out on 03.09.2026 and the rounds ran into late October; 2027-28 dates are not announced yet.',
-              },
-              {
-                step: '5',
-                title: 'Admission Confirmation',
-                text: 'Pay admission fees, submit original documents, and secure seat. JKKN College of Pharmacy accepts applications at jkkn.ai/apply/jkkn-admission-2026.',
-              },
-            ].map((item) => (
-              <div
-                key={item.step}
-                className="flex gap-4 items-start p-4 bg-gray-50 rounded-xl"
-              >
-                <div className="w-10 h-10 bg-[#032816] text-white rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
-                  {item.step}
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm text-gray-600 mt-1">{item.text}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* FAQ Section — PAA Target */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-3">
-            {faqs.map((faq, index) => (
-              <div
-                key={index}
-                className="border border-gray-200 rounded-xl overflow-hidden"
-              >
-                <button
-                  onClick={() =>
-                    setOpenFaq(openFaq === index ? null : index)
-                  }
-                  className="w-full flex items-center justify-between p-4 sm:p-5 text-left bg-white hover:bg-gray-50 transition-colors"
-                >
-                  <h3 className="font-semibold text-gray-900 text-sm sm:text-base pr-4">
-                    {faq.question}
-                  </h3>
-                  {openFaq === index ? (
-                    <ChevronUp className="w-5 h-5 text-[#0b6d41] flex-shrink-0" />
-                  ) : (
-                    <ChevronDown className="w-5 h-5 text-gray-400 flex-shrink-0" />
-                  )}
-                </button>
-                  <div hidden={openFaq !== index} className="voice-answer px-4 sm:px-5 pb-4 sm:pb-5 text-sm sm:text-base text-gray-700 leading-relaxed bg-gray-50 border-t border-gray-100">
-                    {faq.answer}
-                  </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Related Resources — Internal Linking Hub */}
-        <section className="mb-12">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-6">
-            Related Resources
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              {
-                title: 'B.Pharm Course at JKKN College of Pharmacy',
-                href: '/b-pharmacy/',
-                desc: 'Complete B.Pharm details — learning framework, eligibility, fees, career paths',
-              },
-              {
-                title: 'M.Pharm with 6 Specialisations',
-                href: '/m-pharmacy/',
-                desc: 'Pharmaceutics, Pharmacology, Pharm Chemistry, Pharm Analysis, Practice',
-              },
-              {
-                title: 'Pharm.D (Doctor of Pharmacy) Program',
-                href: '/pharm-d/',
-                desc: '6-year Pharm.D with clinical clerkship and hospital training',
-              },
-              {
-                title: 'JKKN Placement Records and Recruiter List',
-                href: '/placement-cell/',
-                desc: '78% of placement-seeking graduates placed (2024-25), NIRF-filed median salaries',
-              },
-            ].map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="group flex items-start gap-3 p-4 bg-gray-50 rounded-xl hover:bg-[#fbfbee] transition-colors border border-gray-200 hover:border-[#d4f1e4]"
-              >
-                <ArrowRight className="w-5 h-5 text-[#0b6d41] mt-0.5 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
-                <div>
-                  <div className="font-semibold text-gray-900 text-sm group-hover:text-[#085032]">
-                    {link.title}
-                  </div>
-                  <div className="text-xs text-gray-500 mt-1">
-                    {link.desc}
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="bg-gradient-to-br from-[#032816] via-[#085032] to-[#032816] rounded-2xl p-8 sm:p-10 text-center text-white">
-          <p className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4" role="heading" aria-level={2}>
-            Enquire — Pharmacy Admission 2027-28
-          </p>
-          <p className="text-[#d4f1e4] text-base sm:text-lg max-w-2xl mx-auto mb-8">
-            Join JKKN College of Pharmacy — PCI approved, NAAC A Grade, 78%
-            placement rate (2024-25). Enquiries for 2027-28 are open for B.Pharm, M.Pharm, and
-            Pharm.D programs.
-          </p>
-          <div className="flex flex-col items-center justify-center gap-4">
-            {/* One column at every width (2026-10-22): this site's sm is 375 px, so sm:flex-row put the
-                form beside the Apply button on a phone - 79 px wide, 34 px boxes, page 410+ px wide. */}
-
-            {/* DEP-34 - enquiry form. Posts to the CRM from the server; a browser
-                cannot POST there directly - the endpoint sends no CORS header. */}
-            <div className="w-full max-w-2xl mx-auto mb-8 text-left">
-              <PharmacyEnquiryForm sourcePage="blog-best" />
+                </thead>
+                <tbody>
+                  {collegeRankings.map((c) => {
+                    const ranked = c.nirf.startsWith('#')
+                    const jkkn = c.name === 'JKKN College of Pharmacy'
+                    return (
+                      <tr key={c.rank} className={`border-t border-[#d9e7df] ${jkkn ? 'bg-[#dff1e7]' : 'bg-white'}`}>
+                        <td className="py-2.5 pl-4 align-top font-semibold text-[#032816]">{ranked ? c.rank : <span aria-label="not ranked">–</span>}</td>
+                        <th scope="row" className="px-3 py-2.5 align-top font-semibold leading-snug text-[#032816]">
+                          {c.name}
+                          <span className="mt-0.5 block text-sm font-normal text-[#46564d] md:hidden">{c.location}{c.naac !== '—' ? `, NAAC ${c.naac}` : ''}</span>
+                        </th>
+                        <td className="px-3 py-2.5 align-top max-md:hidden">{c.location}</td>
+                        <td className="px-3 py-2.5 align-top max-md:hidden">{c.naac}</td>
+                        <td className={`py-2.5 pl-2 pr-4 align-top max-md:text-right ${ranked ? 'text-[17px] font-bold text-[#0b6d41]' : 'max-w-[112px] text-sm'}`}>{jkkn ? 'Not ranked' : c.nirf}</td>
+                      </tr>
+                    )
+                  })}
+                </tbody>
+              </table>
             </div>
-            <a
-              href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=blog-best-pharmacy-colleges-tamil-nadu"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-3 bg-white text-[#032816] font-bold rounded-xl hover:bg-[#fbfbee] transition-colors text-base"
-            >
-              Start Your Application
-            </a>
-            <a
-              href="tel:+919345855001"
-              className="flex items-center gap-2 px-6 py-3 border-2 border-white/30 rounded-xl hover:bg-white/10 transition-colors text-sm"
-            >
-              <Phone className="w-4 h-4" />
-              +91 93458 55001
-            </a>
-            <a
-              href="mailto:pharmacy@jkkn.ac.in"
-              className="flex items-center gap-2 px-6 py-3 border-2 border-white/30 rounded-xl hover:bg-white/10 transition-colors text-sm"
-            >
-              <Mail className="w-4 h-4" />
-              pharmacy@jkkn.ac.in
-            </a>
+            <p className={`mt-3 ${SMALL}`}>
+              Every Tamil Nadu institution in the NIRF 2025 Pharmacy list, in rank order, plus JKKN, which took part. Source: <a href="https://www.nirfindia.org/Rankings/2025/PharmacyRanking.html" {...EXT} className={LINK}>NIRF 2025 Pharmacy ranking</a>, read 23 September 2026. Most of the 124 B.Pharm colleges carry no rank, so compare approval, seats, fees and placement too.
+            </p>
+          </div>
+        </section>
+
+        <section id="jkkn-fee" className={MINT}>
+          <div className={`${WRAP} lg:grid lg:grid-cols-[1fr_minmax(0,460px)] lg:gap-12`}>
+            <div>
+              <h2 className={H2}>JKKN College of Pharmacy: Fee 2026-27</h2>
+              <ul className="mt-4 overflow-hidden rounded-2xl border border-[#d9e7df] bg-white">
+                {JKKN_FEES.map((f) => (
+                  <li key={f.course} className="flex items-center justify-between gap-4 border-t border-[#d9e7df] px-4 py-3 first:border-t-0">
+                    <span><strong className={`block ${H3}`}>{f.course}</strong><span className="text-sm text-[#46564d]">{f.note}</span></span>
+                    <span className="shrink-0 text-right"><strong className="block text-[18px] font-bold text-[#0b6d41]">{f.fee}</strong><span className="text-sm text-[#46564d]">a year</span></span>
+                  </li>
+                ))}
+              </ul>
+              <p className={`mt-3 ${SMALL}`}>Management quota, day scholar. Government quota: As Per Government Norm. PCI approved, NAAC A Grade, since 1985.</p>
+            </div>
+            <div className="mt-5 lg:mt-0 [&>aside]:my-0 [&>aside]:max-w-none">
+              <BlogEnquiryBox sourcePage="blog-best-top" />
+            </div>
+          </div>
+        </section>
+
+        {/* Data and source notes: lib/bpharm-colleges-tn.ts (TNMGRMU B.Pharm list 2026-27, 124 rows). */}
+        <section id="bpharm-colleges-list" className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>All 124 B.Pharm Colleges in Tamil Nadu (tamilnadu) - Official List 2026-27</h2>
+            <p className={`mt-3 ${BODY}`}>
+              Every college on the Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm affiliation list for 2026-27, in the university&apos;s order, with the district printed in its address and its sanctioned seats.
+            </p>
+            <BPharmList />
+            <p className="mt-3">
+              <a href={TNMGRMU_BPHARM_LIST_URL} {...EXT} className={`inline-flex min-h-[44px] items-center ${LINK}`}>Download the official B.Pharm college list (TNMGRMU PDF)</a>
+            </p>
+            <p className={`mt-1 ${SMALL}`}>
+              Source: The Tamil Nadu Dr. M.G.R. Medical University, B.Pharmacy - Affiliated Colleges/Institutions for the Academic Year 2026-27 (published September 2026). *The list&apos;s &ldquo;Year of PA issued&rdquo;. Deemed and state universities (JSS, SRM, Amrita, Sri Ramachandra, Vels, Annamalai and others) admit on their own and are not on this list.
+            </p>
+
+            <h3 id="government" className="mt-8 scroll-mt-24 text-[19px] font-bold text-[#0b6d41] lg:text-[23px]">Government pharmacy colleges in Tamil Nadu</h3>
+            <p className={`mt-2 ${BODY}`}>
+              For B.Pharm there are two: the College of Pharmacy at Madras Medical College, Chennai and the College of Pharmacy at Madurai Medical College, with 60 sanctioned seats each; their fee is As Per Government Norm. For Pharm.D there are none - the university&apos;s Pharm.D list has no government college (see the{' '}
+              <Link href="/pharm-d/" className={LINK}>Pharm.D college list</Link>). Annamalai University, a state university, runs its own pharmacy faculty outside these lists. Government-quota seats in the self-financing colleges, JKKN included, are allotted by the Selection Committee at the same As Per Government Norm fee.
+            </p>
+          </div>
+        </section>
+
+        {/* Sources: TNMGRMU B.Pharm list 2026-27 and the DME Selection Committee prospectus 2025-26, clause 29 (fees not
+            quoted on the site: As Per Government Norm, user 2026-11-13). */}
+        <section id="bpharm-colleges-tamil-nadu" className={MINT}>
+          <div className={WRAP}>
+            <h2 className={H2}>B.Pharm Colleges in Tamil Nadu (tamilnadu) — How Many, Government vs Private, Fees</h2>
+            <p className={`snippet-answer mt-3 ${BODY}`}>
+              The Tamil Nadu Dr. M.G.R. Medical University&apos;s 2026-27 list carries 124 B.Pharm colleges: 2 government colleges (Madras Medical College and Madurai Medical College, 60 seats each) and 122 self-financing colleges. Government-college fees and government-quota fees in self-financing colleges are As Per Government Norm. Deemed universities admit and charge on their own terms.
+            </p>
+            <CardTable cols={['Type', 'Colleges', 'How you get a seat', 'Tuition a year']} rows={TYPES} />
+            <p className={`mt-3 ${SMALL}`}>
+              Hostel, mess and transport are extra in every row. Sources: <a href={TNMGRMU_BPHARM_LIST_URL} {...EXT} className={LINK}>TNMGRMU B.Pharm affiliation list 2026-27</a> and <a href="https://tnmedicalselection.net/archives/22052026023111432.pdf" {...EXT} className={LINK}>Tamil Nadu Selection Committee prospectus 2025-26</a>, clause 29. JKKN College of Pharmacy (row 23 on the university list, first permitted in 1989-90) is in Komarapalayam, Namakkal district. <Link href="/admissions/b.pharm" className={LINK}>B.Pharm admission 2027-28</Link>, <Link href="/b-pharmacy/" className={LINK}>B.Pharm course details</Link>.
+            </p>
+          </div>
+        </section>
+
+        <section id="fees" className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>Pharmacy College Fees in Tamil Nadu</h2>
+            <CardTable cols={['Program', 'Duration', 'Government quota', 'Management quota']} rows={FEES} />
+            <p className={`mt-3 ${SMALL}`}>JKKN fees are for 2026-27: <Link href="/fee-structure/" className={LINK}>full fee structure</Link>.</p>
+          </div>
+        </section>
+
+        <section className={MINT}>
+          <div className={WRAP}>
+            <h2 className={H2}>Overview of Pharmacy Education in Tamil Nadu</h2>
+            <div className={`speakable-summary mt-3 grid gap-3 ${BODY}`}>
+              <p>
+                The Tamil Nadu Dr. M.G.R. Medical University&apos;s B.Pharm affiliation list for 2026-27 carries 124 colleges - 2 government and 122 self-financing - and deemed and state universities such as JSS, SRM, Amrita, Sri Ramachandra, Vels and Annamalai run pharmacy programmes of their own. Between them they offer Bachelor of Pharmacy (B.Pharm), Master of Pharmacy (M.Pharm), Doctor of Pharmacy (Pharm.D) and Diploma in Pharmacy (D.Pharm).
+              </p>
+              <p>
+                The National Institutional Ranking Framework (NIRF) 2025 ranks JSS College of Pharmacy, Ooty at #4 nationally, making it the highest-ranked pharmacy college in Tamil Nadu. JKKN College of Pharmacy, Komarapalayam, Namakkal district, is PCI-approved, NAAC A Grade and affiliated to The Tamil Nadu Dr. M.G.R. Medical University. Pharmacy admission needs 10+2 with Physics, Chemistry, and Biology or Mathematics - NEET is not required - and government-quota seats are allotted by the Tamil Nadu Selection Committee&apos;s online counselling after the +2 results (in 2026: prospectus 20.06.2026, applications closed 12.07.2026 after an extension, first allotment list 03.09.2026).
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>Eligibility and Admission Process 2027</h2>
+            <ol className="mt-4 grid gap-3 md:grid-cols-2">
+              {STEPS.map((s) => (
+                <li key={s.step} className={`${CARD} flex gap-3.5`}>
+                  <span aria-hidden="true" className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0b6d41] font-bold text-white">{s.step}</span>
+                  <div className="min-w-0">
+                    <h3 className={H3}>{s.title}</h3>
+                    <p className={`mt-1 break-words ${BODY}`}>{s.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className={MINT}>
+          <div className={WRAP}>
+            <h2 className={H2}>Placement Records of Top Pharmacy Colleges</h2>
+            <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+              {PLACEMENT.map((p) => (
+                <li key={p.label} className={`${CARD} !p-4`}>
+                  <strong className="block text-xl font-bold leading-tight text-[#0b6d41] lg:text-2xl">{p.value}</strong>
+                  <span className="mt-1 block text-[15px] font-semibold leading-snug text-[#032816]">{p.label}</span>
+                  <span className="mt-1 block text-sm leading-snug text-[#46564d]">{p.sub}</span>
+                </li>
+              ))}
+            </ul>
+            <p className={`mt-4 ${BODY}`}>
+              JKKN College of Pharmacy placed 97 of 124 placement-seeking graduates in 2024-25 (78%, NIRF 2026 submission); other colleges&apos; placement figures are in the data each one files with NIRF.
+            </p>
+          </div>
+        </section>
+
+        <section className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>JKKN College of Pharmacy — A Complete Overview</h2>
+            <div className={`voice-answer mt-3 grid gap-3 ${BODY}`}>
+              <p>
+                JKKN College of Pharmacy (formally known as JKK Nattraja College of Pharmacy) is a PCI-approved pharmacy institution established in 1985 in Komarapalayam, Namakkal District, Tamil Nadu. Affiliated to Tamil Nadu Dr. M.G.R. Medical University and accredited with NAAC A Grade, JKKN College of Pharmacy offers B.Pharm (4 years, 100 seats), M.Pharm (2 years, 6 specialisations, 90 seats), and Pharm.D (6 years, 30 seats) programs.
+              </p>
+              <p>
+                JKKN College of Pharmacy placed 78% of its placement-seeking 2024-25 graduates - 97 of 124, as filed in its NIRF 2026 submission - with median salaries of Rs 4.4 lakh (B.Pharm), Rs 6.75 lakh (M.Pharm) and Rs 4.42 lakh (Pharm.D). The college does not publish a highest or average package because no filed document records one. The college campus is located on NH-544 (Salem-Coimbatore Highway), about an hour from Salem (57 km) and about 30 minutes from Erode, within the larger JKKN Institutions campus that includes a teaching hospital. For students in Erode district, the campus is 18 km from Erode Bus Stand - see the{' '}
+                <Link href="/erode/" className={LINK}>pharmacy college near Erode</Link> page for bus routes and hostel options; for Salem district, the{' '}
+                <Link href="/salem/" className={LINK}>pharmacy colleges in Salem district</Link> list compares all five district colleges with JKKN.
+              </p>
+            </div>
+            <h3 className="mt-6 text-[19px] font-bold text-[#0b6d41] lg:text-[23px]">Campus and Hospital Facilities</h3>
+            <p className={`mt-2 ${BODY}`}>
+              JKKN College of Pharmacy is part of the larger JKKN Institutions campus on NH-544 (Salem-Coimbatore Highway) in Komarapalayam, Namakkal. Pharm.D learners train in hospital through the college&apos;s collaboration with Government Headquarters Hospital, Erode. The pharmacy college features dedicated pharmaceutical chemistry, pharmacology, pharmaceutics, and pharmaceutical analysis learning labs. The campus serves learners from Salem, Erode, Namakkal, Tiruchengode, Karur, Tiruppur, and Coimbatore regions. For a district-level view, see <Link href="/namakkal/" className={LINK}>pharmacy colleges in Namakkal district</Link>.
+            </p>
+          </div>
+        </section>
+
+        <section id="faq" className={MINT}>
+          <div className={WRAP}>
+            <h2 className={H2}>Frequently Asked Questions</h2>
+            <div className="mt-2">
+              {faqs.map((f) => (
+                <details key={f.question} className="group border-b border-[#d9e7df]">
+                  <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-2 [&::-webkit-details-marker]:hidden">
+                    <h3 className="text-[15.5px] font-semibold leading-snug text-[#032816] lg:text-base">{f.question}</h3>
+                    <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 text-[#0b6d41] transition-transform group-open:rotate-180" />
+                  </summary>
+                  <div className={`voice-answer pb-4 ${BODY}`}>{f.answer}</div>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className={BAND}>
+          <div className={WRAP}>
+            <h2 className={H2}>Related Resources</h2>
+            <div className="mt-4 grid gap-3 md:grid-cols-2">
+              {RELATED.map((l) => (
+                <Link key={l.href} href={l.href} className={`${CARD} flex items-start gap-3 hover:border-[#0b6d41]`}>
+                  <ArrowRight aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#0b6d41]" />
+                  <span><strong className={`block ${H3}`}>{l.title}</strong><span className="mt-1 block text-sm text-[#46564d]">{l.desc}</span></span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="mt-9 grid gap-6 rounded-[20px] bg-[#0b6d41] px-5 py-7 text-white md:px-8 lg:grid-cols-[1fr_auto] lg:items-center lg:px-10 lg:py-10">
+              <div>
+                <h2 className="text-balance text-[23px] font-bold leading-[1.28] lg:text-[31px]">Enquire — Pharmacy Admission 2027-28</h2>
+                <p className="mt-2 text-[15.5px] leading-relaxed lg:text-base">
+                  JKKN College of Pharmacy: PCI approved, NAAC A Grade, 78% placement rate (2024-25). Enquiries for 2027-28 are open for B.Pharm, M.Pharm, and Pharm.D programs.
+                </p>
+                <ul className="mt-1 text-[15.5px] lg:text-base">
+                  <li className="flex items-center gap-2.5">
+                    <Phone aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-[#ffde59]" />
+                    <a href="tel:+919345855001" className="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-2">+91 93458 55001</a>
+                  </li>
+                  <li className="flex items-center gap-2.5">
+                    <Mail aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-[#ffde59]" />
+                    <a href="mailto:pharmacy@jkkn.ac.in" className="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-2">pharmacy@jkkn.ac.in</a>
+                  </li>
+                </ul>
+              </div>
+              <div className="grid gap-3 lg:w-[300px]">
+                <EnquiryButton
+                  sourcePage="blog-best"
+                  fallbackHref="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=blog-best-pharmacy-colleges-tamil-nadu"
+                  fallbackLabel="Start Your Application"
+                  className="flex min-h-[52px] items-center justify-center rounded-xl bg-[#ffde59] px-5 text-center font-bold text-[#032816] hover:bg-[#e6c64d]"
+                >
+                  Get Fee &amp; Admission Details
+                </EnquiryButton>
+                <a
+                  href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=pharmacy.jkkn.ac.in&utm_campaign=blog-best-pharmacy-colleges-tamil-nadu"
+                  {...EXT}
+                  className="flex min-h-[48px] items-center justify-center rounded-xl border border-white px-5 text-center font-semibold hover:bg-white/10"
+                >
+                  Start Your Application
+                </a>
+              </div>
+            </div>
           </div>
         </section>
       </article>
 
       <ScrollToTop />
     </main>
-  );
+  )
 }
