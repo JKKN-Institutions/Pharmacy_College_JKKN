@@ -9,7 +9,7 @@ import { createServerClient } from '@supabase/ssr'
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
-  // Block old WordPress paths - redirect to 404
+  // Block old WordPress paths - answer 410 Gone
   const blockedPaths = [
     '/wp-content/',
     '/wp-includes/',
@@ -32,9 +32,13 @@ export async function middleware(request: NextRequest) {
     pathname.startsWith(blockedPath)
   )
 
-  if (isBlockedPath) {
-    // Redirect to 404 page
-    return NextResponse.redirect(new URL('/404', request.url), 301)
+  // The lab page moved to /laboratories/ on 2026-12-31. The old address answers 410 Gone on purpose (not a redirect):
+  // Google keeps matching it to an unrelated gambling query, and a redirect would carry that match to the new address.
+  const isOldLabPath = pathname === '/lab' || pathname === '/lab/'
+
+  if (isBlockedPath || isOldLabPath) {
+    // 410 Gone: these URLs belonged to the old WordPress site and will not come back
+    return new NextResponse(null, { status: 410 })
   }
 
   // Faculty slug redirect (old_slug → new_slug)

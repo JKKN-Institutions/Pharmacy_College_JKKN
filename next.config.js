@@ -103,10 +103,8 @@ const nextConfig = {
       { source: '/blog/campus/d-pharm-what-it-is-and-where-it-leads/', destination: '/blog/campus/dpharm-to-bpharm-lateral-entry-guide', permanent: true },
 
       // ── WordPress security blocks ─────────────────────────────────────────
-      { source: '/wp-includes/:path*', destination: '/', permanent: true },
-      { source: '/wp-admin/:path*', destination: '/', permanent: true },
-      { source: '/wp-json/:path*', destination: '/', permanent: true },
-      { source: '/xmlrpc.php', destination: '/', permanent: true },
+      // Old WordPress paths (wp-content, wp-includes, wp-admin, wp-json, xmlrpc.php) are no longer redirected to the
+      // homepage. middleware.ts answers them with 410 Gone (2026-12-31) so they stop pointing at the homepage.
 
       // ── PDF redirects (server-side) ───────────────────────────────────────
       { source: '/administration/', destination: '/pdf/Administration.pdf', permanent: true },
@@ -124,7 +122,6 @@ const nextConfig = {
       { source: '/various-committees/', destination: '/pdf/Various-Committees.pdf', permanent: true },
 
       // ── GROUP 1: Old WordPress PDF uploads → homepage ────────────────────
-      { source: '/wp-content/:path*', destination: '/', permanent: true },
 
       // ── GROUP 2: Faculty profile pages → /faculty/ ───────────────────────
       { source: '/dr-alwin-simon-m/', destination: '/faculty/', permanent: true },

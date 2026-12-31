@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   title: 'Pharmacy Laboratories | Advanced Equipment | JKKN College',
   description: 'Well-equipped pharmacy laboratories at JKKN College of Pharmacy. Pharmaceutics, pharmacology, chemistry, and analysis labs with modern instruments.',
   alternates: {
-    canonical: 'https://pharmacy.jkkn.ac.in/lab/',
+    canonical: 'https://pharmacy.jkkn.ac.in/laboratories/',
   },
   openGraph: {
     type: 'website',
     siteName: 'JKKN College of Pharmacy',
     locale: 'en_IN',
-    url: 'https://pharmacy.jkkn.ac.in/lab/',
+    url: 'https://pharmacy.jkkn.ac.in/laboratories/',
     title: 'Pharmacy Laboratories | Advanced Equipment | JKKN College',
     description: 'Well-equipped pharmacy laboratories at JKKN College of Pharmacy. Pharmaceutics, pharmacology, chemistry, and analysis labs with modern instruments.',
     images: [

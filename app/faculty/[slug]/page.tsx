@@ -452,7 +452,7 @@ export default async function FacultyProfilePage({
                             )}
                             {pub.pubmed_url && (
                               <a href={pub.pubmed_url} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-[#0b6d41] hover:underline flex items-center gap-0.5">
-                                PUBMED <ExternalLink className="w-3 h-3" />
+                                View paper <ExternalLink className="w-3 h-3" />
                               </a>
                             )}
                           </div>

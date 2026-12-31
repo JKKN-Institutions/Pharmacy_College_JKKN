@@ -197,7 +197,7 @@ This file does not list individual faculty other than the Principal. The directo
 
 | Facility | Page |
 |---|---|
-| Laboratories | https://pharmacy.jkkn.ac.in/lab/ |
+| Laboratories | https://pharmacy.jkkn.ac.in/laboratories/ |
 | Library | https://pharmacy.jkkn.ac.in/library/ |
 | Drug Information Centre | https://pharmacy.jkkn.ac.in/drug-information-center/ |
 | Central facilities | https://pharmacy.jkkn.ac.in/central-facilities/ |

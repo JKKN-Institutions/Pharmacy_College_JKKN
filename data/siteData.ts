@@ -131,7 +131,7 @@ export const topMenuItems: NavItem[] = [
     submenu: [
       { label: "Learning Studio", href: "/class-room" },
       { label: "Seminar Hall", href: "/seminar-hall" },
-      { label: "Learning Lab", href: "/lab" },
+      { label: "Learning Lab", href: "/laboratories" },
       { label: "Central Facilities", href: "/central-facilities" },
       { label: "Library", href: "/library" },
       { label: "Internship opportunities for learners", href: "/internship-opportunities" },
